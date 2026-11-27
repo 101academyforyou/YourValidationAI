@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.board{background:#fff;border-radius:36px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.board svg{display:block}
+.hand{font-family:'LXGW WenKai TC',cursive;font-weight:700}
+.toolbar{display:flex;gap:10px;justify-content:center;padding:16px;border-bottom:2px solid #f0ebff;font-size:30px}
+.toolbar span{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#f6f2ff}
+.toolbar span.on{background:#e3d8ff}
+.code{font-size:34px}
+.note{background:#fff;border-radius:36px;padding:36px 40px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+.note h4{font-size:40px;margin-bottom:14px}
+.note p{font-size:32px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.uses .card{padding:36px 34px;text-align:center}
+.uses .e{font-size:72px}
+.uses b{display:block;font-size:38px;margin-top:10px}
+.uses small{display:block;font-size:28px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:28px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #03</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Excalidraw</span><br>在筆記裡畫<br><span class="hl">手繪風圖解</span> 🎨</h1>
+  <p style="margin-top:40px;font-size:44px">不會畫畫也能<br>把想法畫出來</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">安裝教學在最後</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記<span style="color:var(--pur)">全是文字</span><br>回頭看就頭暈 😵</h2>
+  <div class="pain">
+    <div class="card">📄 一大段文字，抓不到重點</div>
+    <div class="card">🧠 想畫心智圖，要另外開軟體</div>
+    <div class="card">📂 畫好的圖跟筆記分散兩地</div>
+  </div>
+  <div class="tip">💡 Excalidraw 讓你<b>直接在 Obsidian 裡畫圖</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>一塊<span style="color:var(--pur)">手繪風白板</span></h2>
+  <div class="board">
+    <div class="toolbar"><span>✋</span><span class="on">▭</span><span>◯</span><span>➝</span><span>✏️</span><span>T</span><span>🖼️</span></div>
+    <svg id="b1" width="912" height="560" viewBox="0 0 912 560"></svg>
+  </div>
+  <p style="margin-top:30px">方塊、箭頭、手寫線條<b>拖一拖就完成</b>，<br>歪歪的手繪感，反而更有溫度 ✨</p>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Embed -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>畫好的圖<br><span style="color:var(--pur)">直接放進筆記裡</span></h2>
+  <div class="code"><span class="c">在筆記中輸入：</span><br><span class="k">![[</span>晨間習慣.excalidraw<span class="k">]]</span></div>
+  <div class="arrow" style="font-size:60px;text-align:center;color:var(--pur);margin:14px 0">↓</div>
+  <div class="note">
+    <h4>📄 晨間習慣</h4>
+    <p>今天整理了早上的流程：</p>
+    <svg id="b2" width="832" height="200" viewBox="0 0 832 200" style="margin-top:16px;background:#fbf9ff;border-radius:20px"></svg>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Link -->
+<section class="s mid">
+  <span class="step">功能 02 ⭐ 超好用</span>
+  <h2>圖上的方塊<br><span style="color:var(--pur)">可以連到筆記</span></h2>
+  <div class="board"><svg id="b3" width="912" height="520" viewBox="0 0 912 520"></svg></div>
+  <div class="tip">🔗 在文字裡打 <b>[[筆記名稱]]</b>，點一下就跳過去<br>一張圖就是你的<b>知識地圖</b> 🗺️</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">用途靈感</span>
+  <h2>可以拿來<br><span style="color:var(--pur)">畫什麼？</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🧠</div><b>心智圖</b><small>發想、整理想法</small></div>
+    <div class="card"><div class="e">🔀</div><b>流程圖</b><small>工作步驟一目了然</small></div>
+    <div class="card"><div class="e">📚</div><b>讀書圖解</b><small>一本書畫成一張圖</small></div>
+    <div class="card"><div class="e">📱</div><b>圖卡草稿</b><small>IG 貼文先打草稿</small></div>
+  </div>
+  <div class="tip">💡 還能<b>匯出 PNG / SVG</b>，直接拿去簡報、貼文用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始畫</span>
+  <h2>5 步驟<br><span style="color:var(--pur)">畫出第一張圖</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>設定 → 社群外掛 → 瀏覽<br>搜尋 <b>Excalidraw</b>（作者 <b>Zsolt Viczián</b>）</p></div>
+    <div class="card"><div class="num">2</div><p>按「<b>安裝</b>」→「<b>啟用</b>」</p></div>
+    <div class="card"><div class="num">3</div><p>按 <kbd>Ctrl/⌘</kbd> + <kbd>P</kbd>，搜尋 <b>Excalidraw</b><small>選「新增繪圖」（Create new drawing）</small></p></div>
+    <div class="card"><div class="num">4</div><p>用上方工具列畫方塊、箭頭、寫字</p></div>
+    <div class="card"><div class="num">5</div><p>自動儲存在筆記庫裡，完成 🎉</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一張圖<br>勝過千字筆記 🎨</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Templater 一鍵套用範本 📋</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來畫</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想畫什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+<script>
+// Tiny "rough" renderer: double-stroked wobbly lines for a hand-drawn look.
+let seed = 7;
+const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - 0.5; };
+const NS = 'http://www.w3.org/2000/svg';
+function wob(x1, y1, x2, y2, j = 3) {
+  const mx = (x1 + x2) / 2 + rnd() * j * 2, my = (y1 + y2) / 2 + rnd() * j * 2;
+  return `M${x1 + rnd() * j} ${y1 + rnd() * j} Q${mx} ${my} ${x2 + rnd() * j} ${y2 + rnd() * j}`;
+}
+function path(svg, d, stroke, w = 3, fill = 'none') {
+  const p = document.createElementNS(NS, 'path');
+  p.setAttribute('d', d); p.setAttribute('stroke', stroke); p.setAttribute('stroke-width', w);
+  p.setAttribute('fill', fill); p.setAttribute('stroke-linecap', 'round'); svg.appendChild(p);
+}
+function rect(svg, x, y, w, h, stroke, fill, label, fs = 34, color = '#2a2140') {
+  // hachure-ish fill
+  const f = document.createElementNS(NS, 'rect');
+  Object.entries({x: x + 4, y: y + 4, width: w - 8, height: h - 8, rx: 10, fill}).forEach(([k, v]) => f.setAttribute(k, v));
+  svg.appendChild(f);
+  for (let k = 0; k < 2; k++) {
+    path(svg, wob(x, y, x + w, y), stroke); path(svg, wob(x + w, y, x + w, y + h), stroke);
+    path(svg, wob(x + w, y + h, x, y + h), stroke); path(svg, wob(x, y + h, x, y), stroke);
+  }
+  if (label) text(svg, x + w / 2, y + h / 2 + fs * 0.35, label, fs, color);
+}
+function ellipse(svg, cx, cy, rx, ry, stroke, fill, label, fs = 36) {
+  for (let k = 0; k < 2; k++) {
+    const pts = [];
+    for (let a = 0; a <= 360; a += 30) {
+      const r = a * Math.PI / 180;
+      pts.push([cx + Math.cos(r) * (rx + rnd() * 6), cy + Math.sin(r) * (ry + rnd() * 6)]);
+    }
+    path(svg, 'M' + pts.map(p => p.join(' ')).join(' L'), stroke, 3, k ? 'none' : fill);
+  }
+  if (label) text(svg, cx, cy + fs * 0.35, label, fs);
+}
+function arrow(svg, x1, y1, x2, y2, stroke = '#2a2140') {
+  path(svg, wob(x1, y1, x2, y2, 4), stroke); path(svg, wob(x1, y1, x2, y2, 4), stroke);
+  const a = Math.atan2(y2 - y1, x2 - x1), L = 22;
+  [0.5, -0.5].forEach(s => path(svg, wob(x2, y2, x2 - L * Math.cos(a + s), y2 - L * Math.sin(a + s), 1.5), stroke));
+}
+function text(svg, x, y, t, fs = 34, color = '#2a2140', anchor = 'middle') {
+  const e = document.createElementNS(NS, 'text');
+  Object.entries({x, y, 'font-size': fs, fill: color, 'text-anchor': anchor, 'class': 'hand'}).forEach(([k, v]) => e.setAttribute(k, v));
+  e.textContent = t; svg.appendChild(e);
+}
+
+// Board 1: mind map
+const b1 = document.getElementById('b1');
+ellipse(b1, 456, 280, 150, 70, '#7c4dff', '#efe8ff', '第二大腦', 44);
+rect(b1, 60, 60, 220, 90, '#e8590c', '#fff1e6', '讀書筆記');
+rect(b1, 632, 60, 220, 90, '#2f9e44', '#ebfbee', '工作專案');
+rect(b1, 60, 410, 220, 90, '#1971c2', '#e7f5ff', '生活日記');
+rect(b1, 632, 410, 220, 90, '#c2255c', '#fff0f6', '靈感收集');
+arrow(b1, 330, 240, 250, 160); arrow(b1, 590, 240, 670, 160);
+arrow(b1, 330, 320, 250, 400); arrow(b1, 590, 320, 670, 400);
+
+// Board 2: embedded flow
+const b2 = document.getElementById('b2');
+rect(b2, 30, 50, 200, 100, '#1971c2', '#e7f5ff', '起床喝水', 32);
+rect(b2, 316, 50, 200, 100, '#2f9e44', '#ebfbee', '晨間日記', 32);
+rect(b2, 602, 50, 200, 100, '#e8590c', '#fff1e6', '列待辦', 32);
+arrow(b2, 240, 100, 306, 100); arrow(b2, 526, 100, 592, 100);
+
+// Board 3: linked notes
+const b3 = document.getElementById('b3');
+text(b3, 456, 70, '📖 原子習慣 讀書圖解', 40);
+rect(b3, 320, 130, 272, 100, '#7c4dff', '#efe8ff', '[[原子習慣]]', 34, '#7c4dff');
+rect(b3, 40, 340, 250, 100, '#2f9e44', '#ebfbee', '[[晨間例行]]', 32, '#2f9e44');
+rect(b3, 331, 340, 250, 100, '#1971c2', '#e7f5ff', '[[1% 法則]]', 32, '#1971c2');
+rect(b3, 622, 340, 250, 100, '#e8590c', '#fff1e6', '[[身分認同]]', 32, '#e8590c');
+arrow(b3, 400, 240, 190, 330); arrow(b3, 456, 240, 456, 330); arrow(b3, 512, 240, 740, 330);
+</script>
+</body></html>
