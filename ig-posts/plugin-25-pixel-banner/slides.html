@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:30px;line-height:1.75;padding:26px 34px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .t{color:#ffd479}.code .g{color:#8ce99a}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.note{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden;position:relative}
+.note .bn{height:200px;position:relative}
+.note .bn svg{display:block;width:100%;height:100%}
+.note .ic{position:absolute;left:30px;font-size:64px;background:#fff;border-radius:20px;width:96px;height:96px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.note .bd{padding:24px 32px 28px}
+.note h4{font-size:36px;color:var(--ink);margin-bottom:10px}
+.note .ln{height:14px;border-radius:7px;background:#f1edfb;margin:12px 0}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mini{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(124,77,255,.12)}
+.mini .bn{height:110px}
+.mini .bn svg{display:block;width:100%;height:100%}
+.mini p{font-size:28px;font-weight:700;color:var(--ink);padding:14px 20px}
+.fold{display:flex;flex-direction:column;gap:16px}
+.fold .card{display:flex;align-items:center;gap:20px;padding:22px 30px;font-size:32px;color:var(--ink)}
+.fold .sw{width:120px;height:56px;border-radius:12px;flex:none;overflow:hidden}
+.fold .sw svg{display:block;width:100%;height:100%}
+.fold .ar{color:var(--pur2)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- reusable scenes -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="mtn" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice">
+      <rect width="900" height="200" fill="url(#sky)"/>
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b197fc"/><stop offset="1" stop-color="#ffd8a8"/></linearGradient></defs>
+      <circle cx="680" cy="70" r="34" fill="#fff3bf"/>
+      <path d="M0 200 L170 70 L300 160 L430 50 L600 170 L720 100 L900 190 L900 200Z" fill="#7048e8"/>
+      <path d="M0 200 L120 140 L260 190 L400 120 L560 200Z" fill="#5f3dc4"/>
+    </symbol>
+    <symbol id="sea" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice">
+      <rect width="900" height="200" fill="#a5d8ff"/>
+      <circle cx="200" cy="80" r="30" fill="#fff9db"/>
+      <path d="M0 130 Q 110 110 225 130 T 450 130 T 675 130 T 900 130 V200 H0Z" fill="#4dabf7"/>
+      <path d="M0 160 Q 110 140 225 160 T 450 160 T 675 160 T 900 160 V200 H0Z" fill="#1c7ed6"/>
+    </symbol>
+    <symbol id="forest" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice">
+      <rect width="900" height="200" fill="#d3f9d8"/>
+      <g fill="#2f9e44"><path d="M80 200 L130 80 L180 200Z"/><path d="M200 200 L260 60 L320 200Z"/><path d="M380 200 L430 90 L480 200Z"/><path d="M560 200 L620 50 L680 200Z"/><path d="M720 200 L770 100 L820 200Z"/></g>
+      <g fill="#51cf66"><path d="M140 200 L190 110 L240 200Z"/><path d="M460 200 L520 100 L580 200Z"/><path d="M800 200 L850 120 L900 200Z"/></g>
+    </symbol>
+    <symbol id="night" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice">
+      <rect width="900" height="200" fill="#3b3550"/>
+      <circle cx="720" cy="60" r="30" fill="#fff3bf"/><circle cx="735" cy="52" r="26" fill="#3b3550"/>
+      <g fill="#fff"><circle cx="100" cy="40" r="3"/><circle cx="220" cy="80" r="2"/><circle cx="350" cy="30" r="3"/><circle cx="480" cy="70" r="2"/><circle cx="600" cy="40" r="2"/><circle cx="820" cy="110" r="3"/></g>
+      <path d="M0 200 L0 160 L140 150 L260 170 L420 140 L560 165 L720 150 L900 170 V200Z" fill="#25213a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #25</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Pixel Banner</span><br>幫筆記加上<br><span class="hl">封面圖</span> 🖼️</h1>
+  <p style="margin-top:40px;font-size:44px">像 Notion 一樣<br>每篇筆記都有門面</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">一行設定就搞定</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>每篇筆記<br><span style="color:var(--pur)">看起來都一樣</span> 😐</h2>
+  <div class="pain">
+    <div class="card">📄 一打開全是文字，沒有一點感覺</div>
+    <div class="card">👀 筆記很多，看一眼分不出是哪篇</div>
+    <div class="card">✨ 羨慕 Notion 頁面有漂亮封面</div>
+  </div>
+  <div class="tip">💡 Pixel Banner 讓筆記<b>有封面、有個性</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>加上封面<br><span style="color:var(--pur)">質感瞬間提升</span></h2>
+  <div class="lbl" style="color:var(--sub)">😐 原本</div>
+  <div class="note"><div class="bd"><h4>2026 旅行計畫</h4><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div></div>
+  <div class="arrow">↓</div>
+  <div class="lbl" style="color:var(--pur)">😍 加上 Pixel Banner</div>
+  <div class="note">
+    <div class="bn"><svg><use href="#mtn"/></svg></div>
+    <div class="ic" style="top:150px">🏔️</div>
+    <div class="bd" style="padding-top:56px"><h4>2026 旅行計畫</h4><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Property -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 超簡單</span>
+  <h2>一行屬性<br><span style="color:var(--pur)">封面就出現</span></h2>
+  <div class="code"><span style="color:#7f7699">---</span>
+<span class="k">banner:</span> <span class="g">"[[海邊.jpg]]"</span>
+<span style="color:#7f7699">---</span></div>
+  <div class="arrow">↓</div>
+  <div class="note"><div class="bn"><svg><use href="#sea"/></svg></div><div class="bd"><h4>夏日海邊日記</h4><div class="ln" style="width:70%"></div></div></div>
+  <div class="tip">💡 可以用<b>筆記庫裡的圖片</b>，也可以貼<b>圖片網址</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Icon -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>加上圖示<br><span style="color:var(--pur)">還能調整位置</span></h2>
+  <div class="code"><span style="color:#7f7699">---</span>
+<span class="k">banner:</span> <span class="g">"[[森林.jpg]]"</span>
+<span class="k">banner-icon:</span> 📚
+<span style="color:#7f7699">---</span></div>
+  <div class="arrow">↓</div>
+  <div class="note">
+    <div class="bn"><svg><use href="#forest"/></svg></div>
+    <div class="ic" style="top:150px">📚</div>
+    <div class="bd" style="padding-top:56px"><h4>2026 讀書清單</h4><div class="ln" style="width:75%"></div></div>
+  </div>
+  <div class="tip">✨ 封面高度、圖片顯示的位置，都能在設定裡調整</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Folder -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>資料夾預設封面<br><span style="color:var(--pur)">不用每篇設定</span></h2>
+  <div class="fold">
+    <div class="card"><span>📁 日記</span><span class="ar">→</span><div class="sw"><svg><use href="#night"/></svg></div><span style="color:var(--sub);font-size:28px">夜空</span></div>
+    <div class="card"><span>📁 讀書</span><span class="ar">→</span><div class="sw"><svg><use href="#forest"/></svg></div><span style="color:var(--sub);font-size:28px">森林</span></div>
+    <div class="card"><span>📁 旅行</span><span class="ar">→</span><div class="sw"><svg><use href="#mtn"/></svg></div><span style="color:var(--sub);font-size:28px">山景</span></div>
+  </div>
+  <div class="tip">💡 同一個資料夾的筆記<b>自動套用同一張封面</b>，<br>一看封面就知道是哪一類筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記換上封面</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Pixel Banner</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>把喜歡的圖片<b>拖進筆記庫</b></p></div>
+    <div class="card"><div class="num">3</div><p>在筆記屬性加上 <b>banner</b><small>值填圖片連結，例如 "[[海邊.jpg]]"</small></p></div>
+    <div class="card"><div class="num">4</div><p>封面出現，筆記變漂亮 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#16 Style Settings</b> 調主題顏色，<br>整個筆記庫風格更一致！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">漂亮的筆記<br>才會想一直寫 🖼️</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Recent Files 最近開過的筆記 🕒</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來換</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想用什麼封面</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
