@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.panel{background:#fff;border-radius:32px;padding:20px 34px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+.panel .grp{font-size:24px;font-weight:900;color:var(--sub);letter-spacing:1px;margin:18px 0 6px}
+.row{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:32px;color:var(--ink)}
+.row:last-child{border-bottom:0}
+.sw{width:84px;height:46px;border-radius:999px;background:var(--pur);position:relative}
+.sw::after{content:"";position:absolute;right:5px;top:5px;width:36px;height:36px;border-radius:50%;background:#fff}
+.sw.off{background:#ddd8ea}.sw.off::after{right:auto;left:5px}
+.swatch{display:flex;gap:10px}
+.swatch i{width:40px;height:40px;border-radius:50%;display:block}
+.swatch i.on{outline:4px solid var(--ink);outline-offset:2px}
+.slider{width:240px;height:10px;border-radius:999px;background:linear-gradient(90deg,var(--pur) 60%,#e6e0f5 60%);position:relative}
+.slider::after{content:"";position:absolute;left:60%;top:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;border:4px solid var(--pur)}
+.sel{font-size:28px;border:3px solid #e3d8ff;border-radius:14px;padding:6px 18px;color:var(--ink)}
+.ba{display:flex;gap:20px}
+.ba>div{flex:1}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.note{border-radius:26px;padding:26px 26px;box-shadow:0 12px 40px rgba(124,77,255,.15);min-height:430px}
+.note h4{font-size:38px;margin-bottom:12px}
+.note h5{font-size:30px;margin:16px 0 8px}
+.note p{font-size:25px;line-height:1.65}
+.note a{font-weight:700;text-decoration:none}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.items .card{text-align:center;padding:28px 14px}
+.items .e{font-size:54px}
+.items b{display:block;font-size:30px;margin-top:8px;color:var(--ink)}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.themes .card{padding:26px 28px;display:flex;align-items:center;gap:18px}
+.themes .sw2{width:72px;height:72px;border-radius:20px;flex:none}
+.themes b{display:block;font-size:34px;color:var(--ink)}
+.themes small{display:block;font-size:26px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #16</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Style Settings</span><br>主題細節<br><span class="hl">自己調</span> 🎨</h1>
+  <p style="margin-top:40px;font-size:44px">不會寫程式<br>也能打造專屬風格</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">推薦主題在後面</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>喜歡這個主題<br>但<span style="color:var(--pur)">細節不太滿意</span> 🤏</h2>
+  <div class="pain">
+    <div class="card">🎨 整體很美，就是顏色不喜歡</div>
+    <div class="card">🔠 想換字體、調大小，不知道從哪改</div>
+    <div class="card">💻 網路教學都叫你寫 CSS…</div>
+  </div>
+  <div class="tip">💡 Style Settings 讓你<b>用點的就能調</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>開關、滑桿、色票<br><span style="color:var(--pur)">點一點就完成</span></h2>
+  <div class="panel">
+    <div class="grp">🎨 顏色</div>
+    <div class="row">重點色<div class="swatch"><i style="background:#7c4dff" class="on"></i><i style="background:#e8590c"></i><i style="background:#2f9e44"></i><i style="background:#1971c2"></i><i style="background:#c2255c"></i></div></div>
+    <div class="row">彩色標題<div class="sw"></div></div>
+    <div class="grp">🔠 文字與版面</div>
+    <div class="row">字體大小<div class="slider"></div></div>
+    <div class="row">內文寬度<div class="sel">適中 ▾</div></div>
+    <div class="row">彩色資料夾<div class="sw off"></div></div>
+  </div>
+  <div class="tip">✨ 調完<b>馬上看到效果</b>，不喜歡隨時改回來</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Before/After -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>同一篇筆記<br><span style="color:var(--pur)">換個風格超有感</span></h2>
+  <div class="ba">
+    <div><div class="lbl" style="color:var(--sub)">調整前</div>
+      <div class="note" style="background:#fff;color:#333">
+        <h4>原子習慣</h4><p style="color:#555">每天進步 1%，一年後會進步 37 倍。</p>
+        <h5>重點整理</h5><p style="color:#555">好習慣要讓它<a style="color:#555">容易做到</a>，壞習慣要讓它難以做到。</p></div></div>
+    <div><div class="lbl" style="color:var(--pur)">調整後</div>
+      <div class="note" style="background:#fdfaff;color:#2a2140">
+        <h4 style="color:#7c4dff">原子習慣</h4><p style="color:#6b6385;font-size:27px">每天進步 1%，一年後會進步 37 倍。</p>
+        <h5 style="color:#e8590c">重點整理</h5><p style="color:#6b6385;font-size:27px">好習慣要讓它<a style="color:#7c4dff">容易做到</a>，壞習慣要讓它難以做到。</p></div></div>
+  </div>
+  <div class="tip">🎨 改了<b>重點色、標題顏色、字體大小</b>，<br>整個筆記庫風格立刻不同！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Items -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>可以調什麼？<br><span style="color:var(--pur)">細節多到調不完</span></h2>
+  <div class="items">
+    <div class="card"><div class="e">🎨</div><b>重點色</b></div>
+    <div class="card"><div class="e">🔠</div><b>字體大小</b></div>
+    <div class="card"><div class="e">🏷️</div><b>標題樣式</b></div>
+    <div class="card"><div class="e">↔️</div><b>內文寬度</b></div>
+    <div class="card"><div class="e">📂</div><b>彩色資料夾</b></div>
+    <div class="card"><div class="e">🌗</div><b>深淺色細節</b></div>
+  </div>
+  <div class="tip">💡 能調哪些項目<b>由主題決定</b>，<br>每個主題的選項都不太一樣</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Themes -->
+<section class="s mid">
+  <span class="step">重要提醒 ⚠️</span>
+  <h2>要搭配<br><span style="color:var(--pur)">有支援的主題</span></h2>
+  <p style="margin-bottom:28px">Style Settings 本身沒有選項，<br>要裝<b>支援它的主題</b>才會出現設定。</p>
+  <div class="themes">
+    <div class="card"><div class="sw2" style="background:linear-gradient(135deg,#f5f5f5,#d9d9d9)"></div><div><b>Minimal</b><small>簡約乾淨，最多人用</small></div></div>
+    <div class="card"><div class="sw2" style="background:linear-gradient(135deg,#f5c2e7,#cba6f7)"></div><div><b>AnuPpuccin</b><small>粉嫩馬卡龍色系</small></div></div>
+    <div class="card"><div class="sw2" style="background:linear-gradient(135deg,#a5d8ff,#4dabf7)"></div><div><b>Blue Topaz</b><small>選項超多可玩</small></div></div>
+    <div class="card"><div class="sw2" style="background:linear-gradient(135deg,#fff3bf,#ffd43b)"></div><div><b>Things</b><small>清爽舒服好閱讀</small></div></div>
+  </div>
+  <div class="tip">💾 調好的設定可以<b>匯出備份</b>，換電腦也能一鍵還原</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">打造專屬風格</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Style Settings</b><small>作者 mgmeyers → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定 → 外觀 → 主題 → <b>管理</b><small>安裝並套用一個支援的主題，例如 Minimal</small></p></div>
+    <div class="card"><div class="num">3</div><p>設定 → <b>Style Settings</b><small>就會看到這個主題的所有選項</small></p></div>
+    <div class="card"><div class="num">4</div><p>開始調整，打造你的風格 🎉</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">喜歡的樣子<br>才會天天想打開 🎨</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Spaced Repetition 間隔複習 🔁</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>推薦主題</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用哪個主題</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
