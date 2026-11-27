@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:26px;line-height:1.7;padding:22px 28px;white-space:pre-wrap;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .h{color:#ffd479}.code .k{color:#c3a6ff}.code .sel{background:rgba(168,139,255,.4);border-radius:4px}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.split{display:flex;gap:16px;align-items:center}
+.big{flex:1;background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(124,77,255,.15);padding:20px 22px}
+.big h5{font-size:26px;color:var(--ink);margin-bottom:10px}
+.big .ln{height:10px;border-radius:5px;background:#ece6ff;margin:8px 0}
+.big .lk{font-size:22px;color:var(--pur);font-weight:700;margin:8px 0}
+.smalls{flex:1;display:flex;flex-direction:column;gap:12px}
+.sm{background:#fff;border-radius:16px;box-shadow:0 8px 22px rgba(124,77,255,.12);padding:14px 18px;font-size:24px;font-weight:700;color:var(--ink);border-left:6px solid var(--pur2)}
+.sm .ln{height:8px;border-radius:4px;background:#f1edfb;margin-top:8px}
+.files{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.files .card{padding:20px 14px;text-align:center;font-size:24px;font-weight:700;color:var(--ink)}
+.files .card span{display:block;font-size:40px;margin-bottom:6px}
+.set{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:12px 30px}
+.set .row{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:2px solid #f6f2ff;font-size:29px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set .val{font-family:'JetBrains Mono','Noto Sans TC',monospace;font-size:25px;border:3px solid #e3d8ff;border-radius:12px;padding:6px 14px;color:var(--pur)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #45</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Note Refactor</span><br>長筆記<br><span class="hl">一鍵拆成多篇</span> ✂️</h1>
+  <p style="margin-top:40px;font-size:44px">一篇一個想法<br>連結自動幫你建好</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">原子筆記神器</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>一篇筆記<br><span style="color:var(--pur)">越寫越長、越來越亂</span> 📜</h2>
+  <div class="pain">
+    <div class="card">📏 會議、靈感、待辦全塞在同一篇</div>
+    <div class="card">✂️ 拆一段出來，要複製、新建再貼上</div>
+    <div class="card">🔗 拆完還要自己手動加連結</div>
+  </div>
+  <div class="tip">💡 Note Refactor <b>一個指令就拆好、連好</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>一篇大雜燴<br><span style="color:var(--pur)">變成好幾篇小筆記</span></h2>
+  <div class="split">
+    <div class="big"><h5>📄 讀書會紀錄</h5>
+      <div class="ln" style="width:85%"></div>
+      <div class="lk">→ [[原子習慣的 4 大法則]]</div>
+      <div class="ln" style="width:70%"></div>
+      <div class="lk">→ [[身分認同的力量]]</div>
+      <div class="ln" style="width:80%"></div>
+      <div class="lk">→ [[下次讀書會待辦]]</div>
+    </div>
+    <div style="font-size:50px;color:var(--pur)">→</div>
+    <div class="smalls">
+      <div class="sm">📄 原子習慣的 4 大法則<div class="ln"></div></div>
+      <div class="sm">📄 身分認同的力量<div class="ln"></div></div>
+      <div class="sm">📄 下次讀書會待辦<div class="ln"></div></div>
+    </div>
+  </div>
+  <div class="tip">✨ 原本那篇留下<b>連結</b>，新筆記各自獨立，<br>每篇都短短的、<b>一篇一個重點</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Extract -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用</span>
+  <h2>選一段文字<br><span style="color:var(--pur)">抽出變新筆記</span></h2>
+  <div class="lbl" style="color:var(--sub)">① 選取要拆出去的段落</div>
+  <div class="code"><span class="h"># 讀書會紀錄</span>
+今天討論了《原子習慣》。
+<span class="sel">身分認同的力量
+真正的改變，是從「我是怎樣的人」開始。</span></div>
+  <div class="arrow">↓ 執行 Note Refactor</div>
+  <div class="lbl" style="color:var(--pur)">② 原處自動變成連結</div>
+  <div class="code"><span class="h"># 讀書會紀錄</span>
+今天討論了《原子習慣》。
+<span class="k">[[身分認同的力量]]</span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Split by headings -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>依標題<br><span style="color:var(--pur)">一次拆成好幾篇</span></h2>
+  <div class="code"><span class="h">## 第 1 堂：Obsidian 是什麼</span>
+…
+<span class="h">## 第 2 堂：建立 Vault</span>
+…
+<span class="h">## 第 3 堂：雙向連結</span>
+…</div>
+  <div class="arrow">↓ 依 H2 標題拆分</div>
+  <div class="files">
+    <div class="card"><span>📄</span>第 1 堂</div>
+    <div class="card"><span>📄</span>第 2 堂</div>
+    <div class="card"><span>📄</span>第 3 堂</div>
+  </div>
+  <div class="tip">💡 一份長長的課程講義，<b>一鍵變成每堂課一篇</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Settings -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>拆出來的筆記<br><span style="color:var(--pur)">放哪、怎麼連都能設</span></h2>
+  <div class="set">
+    <div class="row">新筆記存到<span class="val">筆記/</span></div>
+    <div class="row">原處留下<span class="val">[[連結]]</span></div>
+    <div class="row">或改成嵌入顯示<span class="val">![[嵌入]]</span></div>
+  </div>
+  <div class="tip">🧠 這就是「<b>原子筆記</b>」的概念：<br>一篇只寫一個想法，再用連結串起來，<br>知識更好重複使用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">拆出第一篇筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Note Refactor</b><small>作者 James Lynch → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>選取想拆出去的段落</p></div>
+    <div class="card"><div class="num">3</div><p><kbd>Ctrl/⌘</kbd>+<kbd>P</kbd> 搜尋 <b>Note Refactor</b><small>選「Extract selection…」</small></p></div>
+    <div class="card"><div class="num">4</div><p>新筆記建好，連結也加好 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 常用的話，到設定 → 快捷鍵<br>幫它設一組，<b>拆筆記更快</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一篇一個想法<br>知識自然串起來 ✂️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Strange New Worlds<br>看見每個連結被用幾次 🌍</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最長的筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

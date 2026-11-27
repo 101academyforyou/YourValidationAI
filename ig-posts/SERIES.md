@@ -46,7 +46,8 @@
 | #42 | Better Word Count | 字數統計更清楚 | ✅ 完成 |
 | #43 | Smart Composer | AI 寫作助手 | ✅ 完成 |
 | #44 | Folder Notes | 資料夾也能寫筆記 | ✅ 完成 |
-| #45 | Note Refactor | 長筆記一鍵拆成多篇 | 待製作 |
+| #45 | Note Refactor | 長筆記一鍵拆成多篇 | ✅ 完成 |
+| #46 | Strange New Worlds | 看見連結被用幾次 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
