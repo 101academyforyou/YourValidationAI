@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+/* chat mock */
+.chat{background:#fff;border-radius:36px;padding:30px 34px 34px;box-shadow:0 12px 40px rgba(124,77,255,.15);display:flex;flex-direction:column;gap:22px}
+.chat-h{display:flex;align-items:center;gap:14px;font-size:30px;font-weight:700;color:var(--ink);padding-bottom:18px;border-bottom:2px solid #eee8ff}
+.chat-h .pill{margin-left:auto;font-size:24px;background:#eee8ff;color:var(--pur);padding:6px 16px;border-radius:999px}
+.me,.ai{max-width:84%;font-size:32px;line-height:1.55;padding:22px 28px;border-radius:28px}
+.me{align-self:flex-end;background:var(--pur);color:#fff;border-bottom-right-radius:8px}
+.ai{align-self:flex-start;background:#f3efff;color:var(--ink);border-bottom-left-radius:8px}
+.src{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.src span{font-size:24px;background:#fff;border:2px solid #d9cffa;color:var(--pur);padding:4px 14px;border-radius:12px;font-weight:700}
+.cmds{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cmds .card{padding:32px 34px;font-size:36px;font-weight:700;color:var(--ink)}
+.cmds small{display:block;font-size:28px;font-weight:400;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:28px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+.warn{display:flex;flex-direction:column;gap:22px}
+.warn .card{display:flex;gap:26px;align-items:flex-start;padding:32px 38px}
+.warn .ico{width:84px;height:84px;font-size:44px;border-radius:24px}
+.warn p{font-size:34px;line-height:1.55}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #02</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Copilot</span><br>讓 AI<br><span class="hl">讀懂你的筆記</span> 🤖</h1>
+  <p style="margin-top:40px;font-size:44px">直接跟你的筆記<br>聊天、問問題</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">設定教學在最後</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記存了一大堆<br>卻<span style="color:var(--pur)">很少再打開</span> 🫠</h2>
+  <div class="pain">
+    <div class="card">🔍 記得寫過，但忘記寫在哪篇</div>
+    <div class="card">📚 想複習，沒時間一篇篇重讀</div>
+    <div class="card">🔁 每次都要複製筆記貼去 ChatGPT</div>
+  </div>
+  <div class="tip">💡 Copilot 把 AI 直接搬進 Obsidian！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>側邊欄多一個<br><span style="color:var(--pur)">AI 聊天室</span></h2>
+  <div class="chat">
+    <div class="chat-h">🤖 Copilot <span class="pill">Chat</span></div>
+    <div class="me">幫我把這篇讀書筆記整理成 3 個重點</div>
+    <div class="ai">好的！這篇《原子習慣》的重點是：<br>1️⃣ 每天進步 1%<br>2️⃣ 改變身分認同<br>3️⃣ 讓好習慣「容易做到」</div>
+  </div>
+  <p style="margin-top:30px">不用切換視窗、不用複製貼上，<br><b>邊寫筆記邊問 AI</b>。</p>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Vault QA -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最強</span>
+  <h2>問整個筆記庫<br><span style="color:var(--pur)">AI 幫你翻筆記</span></h2>
+  <div class="chat">
+    <div class="chat-h">🤖 Copilot <span class="pill">Vault QA</span></div>
+    <div class="me">我之前寫過哪些關於「晨間習慣」的想法？</div>
+    <div class="ai">你提過 3 個做法：早起寫晨間日記、起床先喝水、前一晚列好待辦。
+      <div class="src"><span>📄 晨間例行</span><span>📄 原子習慣</span><span>📄 2026-11-20</span></div></div>
+  </div>
+  <div class="tip">✨ 回答會<b>附上來源筆記</b>，點一下就能打開確認</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Commands -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>選取文字<br><span style="color:var(--pur)">一鍵請 AI 處理</span></h2>
+  <div class="cmds">
+    <div class="card">📝 摘要<small>長文變重點</small></div>
+    <div class="card">🌏 翻譯<small>英文文章秒懂</small></div>
+    <div class="card">✏️ 改寫<small>更通順好讀</small></div>
+    <div class="card">✅ 修正<small>錯字、文法</small></div>
+  </div>
+  <div class="tip">💡 按 <kbd>Ctrl/⌘</kbd> + <kbd>P</kbd> 搜尋「Copilot」<br>就能看到所有指令，<b>還能自訂自己的提示詞</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>5 步驟<br><span style="color:var(--pur)">開始跟筆記聊天</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>設定 → 社群外掛 → 瀏覽<br>搜尋 <b>Copilot</b>（作者 <b>Logan Yang</b>）</p></div>
+    <div class="card"><div class="num">2</div><p>按「<b>安裝</b>」→「<b>啟用</b>」</p></div>
+    <div class="card"><div class="num">3</div><p>到 Copilot 設定頁，貼上 <b>API Key</b><small>OpenAI、Claude、Gemini 等都支援</small></p></div>
+    <div class="card"><div class="num">4</div><p>選一個你想用的 <b>AI 模型</b></p></div>
+    <div class="card"><div class="num">5</div><p>點左側欄的 <b>Copilot 圖示</b>，開始聊天 🎉</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Notes -->
+<section class="s mid">
+  <span class="step">Salima 小提醒</span>
+  <h2>使用前<br><span style="color:var(--pur)">先知道這 3 件事</span></h2>
+  <div class="warn">
+    <div class="card"><div class="ico" style="background:var(--yel)">💰</div><p><b>外掛免費，AI 用量另計</b><br>API 依使用量向 AI 公司付費，<br>日常用通常花費不高</p></div>
+    <div class="card"><div class="ico" style="background:var(--pink)">🔒</div><p><b>筆記會傳給 AI 服務商</b><br>密碼、個資等敏感內容<br>建議不要放進對話</p></div>
+    <div class="card"><div class="ico" style="background:var(--mint)">🏠</div><p><b>想完全不上傳？</b><br>可以接 Ollama 等<b>本機模型</b>，<br>資料只留在自己電腦</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">讓 AI 成為<br>你的筆記小助理 🤖</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Excalidraw 手繪圖解 🎨</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等設定</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想問 AI 什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
