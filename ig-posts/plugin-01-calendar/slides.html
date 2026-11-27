@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.big{font-size:44px;line-height:1.6;color:var(--ink)}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+/* calendar mock */
+.cal{background:#fff;border-radius:36px;padding:36px 40px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+.cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.cal-h b{font-size:40px}.cal-h span{font-size:30px;color:var(--sub)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.grid .w{font-size:24px;color:var(--sub);font-weight:700;padding-bottom:8px}
+.d{font-size:30px;font-weight:500;height:76px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink)}
+.d.today{background:var(--pur);color:#fff;font-weight:700}
+.d.sel{outline:4px solid var(--pur2)}
+.dots{display:flex;gap:4px;height:9px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--pur2)}
+.d.today .dots i{background:#fff}
+.file{font-family:'JetBrains Mono',monospace;background:#1f1a2e;color:#e8e2ff;border-radius:28px;padding:34px 40px;font-size:34px;line-height:1.7}
+.file .k{color:#c3a6ff}.file .c{color:#7f7699}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:28px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+.arrow{font-size:60px;text-align:center;color:var(--pur);margin:14px 0}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #01</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Calendar</span><br>點一下就能<br><span class="hl">寫日記</span> ✍️</h1>
+  <p style="margin-top:40px;font-size:44px">寫日記這件事<br>終於能每天做到了</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">安裝教學在最後</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想每天寫日記<br>卻<span style="color:var(--pur)">三天就放棄</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📝 每天都要手動新增檔案</div>
+    <div class="card">🔤 檔名要打日期，好麻煩</div>
+    <div class="card">🔍 想看上週寫了什麼，找半天</div>
+  </div>
+  <div class="tip">💡 Calendar 外掛一次解決這 3 件事！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>側邊欄多一個<br><span style="color:var(--pur)">月曆</span></h2>
+  <div class="cal" id="cal1"></div>
+  <p style="margin-top:30px">裝好後，月曆就固定在<b>右側欄</b>，<br>打開 Obsidian 隨時看得到。</p>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Click to create -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>點一下日期<br><span style="color:var(--pur)">當天的筆記就建好了</span></h2>
+  <div class="card" style="text-align:center;padding:36px"><p class="big">👆 點「<b style="color:var(--pur)">27</b>」</p></div>
+  <div class="arrow">↓</div>
+  <div class="file">
+    <span class="c">📄</span> <span class="k">2026-11-27.md</span><br>
+    <span class="c">— 自動建立、自動命名 —</span>
+  </div>
+  <div class="tip">✨ 那天已經有筆記？點一下就<b>直接打開</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Dots -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>小圓點<br><span style="color:var(--pur)">一眼看出你寫了多少</span></h2>
+  <div class="cal" id="cal2"></div>
+  <div class="tip">● 日期下面的<b>圓點越多 = 那天寫得越多</b><br>看著圓點連成一排，超有成就感 🔥</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Install -->
+<section class="s mid">
+  <span class="step">安裝教學</span>
+  <h2>5 步驟<br><span style="color:var(--pur)">把 Calendar 裝起來</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>打開左下角 ⚙️ <b>設定</b></p></div>
+    <div class="card"><div class="num">2</div><p>點「<b>社群外掛</b>」<small>第一次用要先按「開啟社群外掛」</small></p></div>
+    <div class="card"><div class="num">3</div><p>點「<b>瀏覽</b>」，搜尋 <b>Calendar</b></p></div>
+    <div class="card"><div class="num">4</div><p>選作者 <b>Liam Cain</b> 的那個 → <b>安裝</b></p></div>
+    <div class="card"><div class="num">5</div><p>按「<b>啟用</b>」，完成 🎉</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Tips -->
+<section class="s mid">
+  <span class="step">Salima 小技巧</span>
+  <h2>搭配「每日筆記」<br><span style="color:var(--pur)">效果加倍</span></h2>
+  <div class="card">
+    <p>Calendar 建的筆記，會照<b>核心外掛「每日筆記」</b>的設定：</p>
+    <p style="margin-top:20px">📁 <b>存放資料夾</b>：例如「日記」<br>📋 <b>範本</b>：每天自動帶入固定格式<br>🔢 <b>日期格式</b>：預設 YYYY-MM-DD</p>
+  </div>
+  <div class="tip">💡 範本可以放：今日感恩、待辦、心情<br>每天打開就有題目，<b>不怕沒話寫</b> ✍️</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">今天就裝起來<br>寫下第一篇日記 ✨</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">讓 AI 讀懂你的筆記 🤖</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最愛的外掛</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+<script>
+// November 2026 starts on Sunday, 30 days. dots = notes written that day.
+const dots = {2:1,3:2,4:1,5:3,6:1,9:2,10:2,11:1,12:3,13:2,16:1,17:3,18:2,19:2,20:1,23:2,24:3,25:2,26:3,27:2};
+function cal(id, showDots){
+  const el = document.getElementById(id);
+  let h = '<div class="cal-h"><b>2026 年 11 月</b><span>‹ 今天 ›</span></div><div class="grid">';
+  '日一二三四五六'.split('').forEach(w => h += `<div class="w">${w}</div>`);
+  for (let d = 1; d <= 30; d++) {
+    const n = showDots ? (dots[d] || 0) : 0;
+    h += `<div class="d${d===27?' today':''}"><span>${d}</span><span class="dots">${'<i></i>'.repeat(n)}</span></div>`;
+  }
+  for (let i = 0; i < 5; i++) h += '<div></div>';
+  el.innerHTML = h + '</div>';
+}
+cal('cal1', true); cal('cal2', true);
+</script>
+</body></html>
