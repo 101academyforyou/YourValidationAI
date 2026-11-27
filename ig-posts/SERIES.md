@@ -18,7 +18,8 @@
 | #14 | Remotely Save | 免費同步筆記 | ✅ 完成 |
 | #15 | Linter | 一鍵整理筆記格式 | ✅ 完成 |
 | #16 | Style Settings | 主題細節自己調 | ✅ 完成 |
-| #17 | Spaced Repetition | 間隔複習，記得更牢 | 待製作 |
+| #17 | Spaced Repetition | 間隔複習，記得更牢 | ✅ 完成 |
+| #18 | PDF++ | 讀 PDF 做筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:30px;line-height:1.7;padding:26px 34px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .t{color:#ffd479}.code .g{color:#8ce99a}.code .m{background:rgba(255,212,121,.3);border-radius:6px;color:#ffd479}
+.syn{display:flex;flex-direction:column;gap:18px}
+.syn .row{display:flex;gap:18px;align-items:stretch}
+.syn .tag3{flex:none;width:170px;background:var(--pur);color:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;text-align:center;line-height:1.3}
+.syn .code{flex:1;margin:0}
+.chart{background:#fff;border-radius:32px;padding:24px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+.flash{background:#fff;border-radius:32px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.flash .deck{background:#f3efff;padding:18px 30px;font-size:26px;font-weight:700;color:var(--pur);display:flex;justify-content:space-between}
+.flash .q{padding:40px 36px 20px;font-size:40px;font-weight:900;color:var(--ink);text-align:center}
+.flash .hr{height:3px;background:#f0ebff;margin:0 36px}
+.flash .a{padding:24px 36px 36px;font-size:36px;color:var(--pur);font-weight:700;text-align:center}
+.btns{display:flex;gap:14px;padding:0 30px 30px}
+.btns div{flex:1;border-radius:18px;padding:18px 8px;text-align:center;font-size:28px;font-weight:900}
+.btns small{display:block;font-size:22px;font-weight:500;margin-top:4px;opacity:.85}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #17</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Spaced Repetition</span><br>筆記變成<br><span class="hl">記憶卡</span> 🔁</h1>
+  <p style="margin-top:40px;font-size:44px">讀過的東西<br>這次真的記得住</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">卡片語法直接抄</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記抄得很認真<br><span style="color:var(--pur)">過幾天就忘光</span> 😭</h2>
+  <div class="pain">
+    <div class="card">📖 讀完一本書，一週後只記得書名</div>
+    <div class="card">🤷 想複習，不知道該從哪裡開始</div>
+    <div class="card">🃏 做記憶卡又要另外開 App 重打</div>
+  </div>
+  <div class="tip">💡 Spaced Repetition 讓筆記<b>直接變成記憶卡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Theory -->
+<section class="s mid">
+  <span class="step">為什麼有效？</span>
+  <h2>在<span style="color:var(--pur)">快忘記的時候</span><br>剛好複習一次</h2>
+  <div class="chart">
+    <svg width="864" height="420" viewBox="0 0 864 420">
+      <line x1="70" y1="360" x2="840" y2="360" stroke="#d9cffa" stroke-width="3"/>
+      <line x1="70" y1="20" x2="70" y2="360" stroke="#d9cffa" stroke-width="3"/>
+      <text x="20" y="200" font-size="24" fill="#6b6385" font-family="Noto Sans TC" transform="rotate(-90 30 200)">記憶程度</text>
+      <text x="780" y="398" font-size="24" fill="#6b6385" font-family="Noto Sans TC">時間 →</text>
+      <!-- no review curve -->
+      <path d="M70 50 C 150 230, 260 320, 830 345" stroke="#d6d1e3" stroke-width="5" fill="none" stroke-dasharray="12 10"/>
+      <text x="830" y="300" font-size="24" fill="#a9a3bd" font-family="Noto Sans TC" text-anchor="end">沒複習：一直忘</text>
+      <!-- with review -->
+      <path d="M70 50 C 110 150, 150 180, 180 190 L180 50 C 240 130, 300 150, 340 155 L340 50 C 430 110, 500 125, 540 128 L540 50 C 650 90, 760 100, 830 103" stroke="#7c4dff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+      <g fill="#ffd43b" stroke="#7c4dff" stroke-width="4"><circle cx="180" cy="190" r="12"/><circle cx="340" cy="155" r="12"/><circle cx="540" cy="128" r="12"/></g>
+      <g font-size="24" fill="#7c4dff" font-weight="700" font-family="Noto Sans TC" text-anchor="middle"><text x="128" y="222">複習</text><text x="340" y="195">複習</text><text x="540" y="168">複習</text></g>
+      <text x="830" y="34" font-size="24" fill="#7c4dff" font-weight="700" font-family="Noto Sans TC" text-anchor="end">有複習：越記越牢 ✨</text>
+    </svg>
+  </div>
+  <div class="tip">💡 每次複習後，下次間隔會<b>越拉越長</b>，<br>外掛會<b>自動幫你算好</b>哪天該複習</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Syntax -->
+<section class="s mid">
+  <span class="step">功能 01 · 收藏這頁 🔖</span>
+  <h2>在筆記裡<br><span style="color:var(--pur)">直接做卡片</span></h2>
+  <div class="code" style="margin-bottom:18px"><span class="t">#flashcards</span>  <span style="color:#7f7699">← 筆記要加這個標籤</span></div>
+  <div class="syn">
+    <div class="row"><div class="tag3">單行卡</div><div class="code">apple<span class="t">::</span>蘋果</div></div>
+    <div class="row"><div class="tag3">雙向卡</div><div class="code">apple<span class="t">:::</span>蘋果</div></div>
+    <div class="row"><div class="tag3">多行卡</div><div class="code">原子習慣的核心是？
+<span class="t">?</span>
+每天進步 1%</div></div>
+  </div>
+  <div class="tip">💡 <b>::</b> 正面問、背面答；<b>:::</b> 正反兩面都會考</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Cloze -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>畫重點<br><span style="color:var(--pur)">自動變成挖空題</span></h2>
+  <div class="code">《原子習慣》建議每天進步 <span class="m">==1%==</span>，
+一年後會進步 <span class="m">==37 倍==</span>。</div>
+  <div class="arrow" style="font-size:50px;text-align:center;color:var(--pur);margin:10px 0">↓ 複習時變成</div>
+  <div class="card" style="font-size:36px;line-height:1.7;color:var(--ink);padding:34px 40px">《原子習慣》建議每天進步 <b style="background:#efe8ff;color:var(--pur);padding:2px 14px;border-radius:10px">[...]</b>，一年後會進步 37 倍。</div>
+  <div class="tip">✨ 用 <b>==螢光筆==</b> 標起來的地方就是考題，<br>讀書筆記<b>畫完重點就順便做好卡片</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Review -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>每天複習<br><span style="color:var(--pur)">像在玩翻卡遊戲</span></h2>
+  <div class="flash">
+    <div class="deck"><span>🃏 英文單字</span><span>今日剩 12 張</span></div>
+    <div class="q">apple</div>
+    <div class="hr"></div>
+    <div class="a">蘋果</div>
+    <div class="btns">
+      <div style="background:#ffe3e3;color:#c92a2a">Hard<small>困難</small></div>
+      <div style="background:#e7f5ff;color:#1971c2">Good<small>普通</small></div>
+      <div style="background:#d3f9d8;color:#2b8a3e">Easy<small>簡單</small></div>
+    </div>
+  </div>
+  <div class="tip">💡 依照你記得的程度按按鈕，<br>越熟的卡片<b>越久才出現</b>，不熟的會<b>常常出現</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">開始複習</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Spaced Repetition</b><small>作者 st3v3nmw → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在筆記加上 <b>#flashcards</b> 標籤</p></div>
+    <div class="card"><div class="num">3</div><p>用 <b>::</b> 或 <b>==重點==</b> 寫卡片</p></div>
+    <div class="card"><div class="num">4</div><p>點側邊欄的卡片圖示，開始複習 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 用 <b>#flashcards/英文</b>、<b>#flashcards/讀書</b><br>就能分成不同牌組，分開複習</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫下來，也要記下來<br>每天 5 分鐘就夠 🔁</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">PDF++ 讀 PDF 做筆記 📑</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>卡片語法</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想記住什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
