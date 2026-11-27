@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:29px;line-height:1.75;padding:26px 34px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .t{color:#ffd479}.code .h{color:#c3a6ff}
+.tl{background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:20px 24px 20px 10px;position:relative}
+.tl .hr{display:flex;align-items:flex-start;height:76px;border-top:2px solid #f3efff}
+.tl .hr span{width:96px;font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--sub);text-align:right;padding-right:16px;margin-top:-14px;background:#fff}
+.blk{position:absolute;left:120px;right:24px;border-radius:14px;padding:8px 16px;font-size:26px;font-weight:700;color:var(--ink);border-left:8px solid;overflow:hidden}
+.blk small{display:block;font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:500;color:var(--sub)}
+.now{position:absolute;left:96px;right:14px;height:4px;background:#f03e3e;border-radius:2px}
+.now::before{content:"";position:absolute;left:-8px;top:-6px;width:16px;height:16px;border-radius:50%;background:#f03e3e}
+.now b{position:absolute;right:0;top:-34px;font-size:22px;color:#f03e3e;background:#fff;padding:0 8px}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.status{display:flex;justify-content:flex-end;align-items:center;gap:16px;background:#3b3550;color:#e8e2ff;border-radius:16px;padding:14px 22px;font-size:26px;margin-top:20px}
+.bar{width:180px;height:12px;background:#5a5370;border-radius:6px;overflow:hidden}
+.bar i{display:block;width:60%;height:100%;background:#69db7c}
+.tips{display:flex;flex-direction:column;gap:16px}
+.tips .card{display:flex;align-items:center;gap:22px;padding:22px 30px;font-size:31px;color:var(--ink)}
+.tips .e{font-size:42px;flex:none}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #28</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Day Planner</span><br>把一天排進<br><span class="hl">時間軸</span> ⏰</h1>
+  <p style="margin-top:40px;font-size:44px">待辦變成行程<br>今天真的做得完</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">時間區塊法教學</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>待辦列了一長串<br><span style="color:var(--pur)">一天過完都沒做</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📝 只寫「要做什麼」，沒寫「什麼時候做」</div>
+    <div class="card">⏳ 每件事都以為很快，結果超時</div>
+    <div class="card">🌀 被雜事打斷，重要的事一直延後</div>
+  </div>
+  <div class="tip">💡 Day Planner 幫你用<b>時間區塊</b>排好一天！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>日記裡寫時間<br><span style="color:var(--pur)">自動變成時間軸</span></h2>
+  <div class="tl" id="tl1" style="height:560px"></div>
+  <div class="tip">✨ 一整天怎麼安排，<b>一眼就看得懂</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Syntax -->
+<section class="s mid">
+  <span class="step">功能 01 · 收藏這頁 🔖</span>
+  <h2>寫法超簡單<br><span style="color:var(--pur)">時間 + 要做的事</span></h2>
+  <div class="code"><span class="h"># 2026-11-27</span>
+
+- [ ] <span class="t">09:00 - 10:30</span> 做外掛圖卡
+- [ ] <span class="t">10:30 - 11:00</span> 回覆留言
+- [ ] <span class="t">12:00 - 13:00</span> 午餐休息
+- [ ] <span class="t">14:00 - 15:30</span> 錄製課程
+- [ ] <span class="t">16:00 - 16:30</span> 寫日記</div>
+  <div class="tip">💡 寫在<b>今天的日記</b>裡就好，<br>就是普通的待辦清單，前面多加時間而已</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Now line + status -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>現在該做什麼<br><span style="color:var(--pur)">紅線告訴你</span></h2>
+  <div class="tl" id="tl2" style="height:400px"></div>
+  <div class="status">⏰ 錄製課程 · 還剩 35 分鐘 <span class="bar"><i></i></span></div>
+  <div class="tip">✨ 紅線是<b>現在時間</b>，<br>狀態列顯示<b>目前任務和剩餘時間</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Tips -->
+<section class="s mid">
+  <span class="step">功能 03 · 時間區塊法</span>
+  <h2>拖一拖就能改<br><span style="color:var(--pur)">排程更有彈性</span></h2>
+  <div class="card" style="padding:26px 32px;margin-bottom:24px;font-size:32px;color:var(--ink)">🖱️ 在時間軸上<b>拖曳區塊</b>就能改時間、調長短，<br>日記裡的時間也會跟著更新</div>
+  <div class="tips">
+    <div class="card"><span class="e">🌅</span>最重要的事，排在<b>精神最好的時段</b></div>
+    <div class="card"><span class="e">🧘</span>區塊之間<b>留 15 分鐘緩衝</b></div>
+    <div class="card"><span class="e">📦</span>雜事集中成一塊，<b>一次處理</b></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">排好今天的行程</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Day Planner</b><small>作者 Ivan Lednev → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開<b>今天的日記</b></p></div>
+    <div class="card"><div class="num">3</div><p>用「時間 + 待辦」寫下行程</p></div>
+    <div class="card"><div class="num">4</div><p>點側邊欄的時間軸圖示 🎉<small>或 Ctrl/⌘+P 搜尋 Day Planner</small></p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#01 Calendar</b> 開日記、<b>#20 Tasks</b> 管待辦，<br>每天的計畫就完整了！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">掌握時間<br>就是掌握生活 ⏰</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Editing Toolbar 編輯工具列 🛠️</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>時間區塊法</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你幾點最有精神</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+<script>
+function timeline(id,start,end,blocks,now){
+  const el=document.getElementById(id), H=76; let h='';
+  for(let t=start;t<end;t++) h+=`<div class="hr"><span>${String(t).padStart(2,'0')}:00</span></div>`;
+  const y=v=>20+(v-start)*H;
+  blocks.forEach(b=>{const short=(b[1]-b[0])<=0.5;
+    const inner=short?`<span style="font-size:22px">${b[2]}</span> <small style="display:inline;font-size:18px">${fmt(b[0])} - ${fmt(b[1])}</small>`:`${b[2]}<small>${fmt(b[0])} - ${fmt(b[1])}</small>`;
+    h+=`<div class="blk" style="top:${y(b[0])+3}px;height:${(b[1]-b[0])*H-6}px;background:${b[3]}22;border-color:${b[3]};${short?'padding:0 14px;line-height:32px;display:flex;align-items:center;gap:8px':''}">${inner}</div>`;});
+  if(now!=null) h+=`<div class="now" style="top:${y(now)}px"><b>現在 ${fmt(now)}</b></div>`;
+  el.innerHTML=h;
+}
+function fmt(v){const hh=Math.floor(v),mm=Math.round((v-hh)*60);return String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0');}
+const B=[[9,10.5,'做外掛圖卡','#7c4dff'],[10.5,11,'回覆留言','#1971c2'],[12,13,'午餐休息','#2f9e44'],[14,15.5,'錄製課程','#e8590c'],[16,16.5,'寫日記','#c2255c']];
+timeline('tl1',9,16,B.filter(b=>b[1]<=16),null);
+timeline('tl2',13,18,B.filter(b=>b[0]>=13),14.92);
+</script>
+</body></html>
