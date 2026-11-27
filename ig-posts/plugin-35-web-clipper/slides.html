@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:27px;line-height:1.7;padding:24px 32px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .h{color:#ffd479}.code .c{color:#7f7699}
+.br{background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(124,77,255,.18);overflow:hidden;position:relative;height:500px}
+.br .top{background:#f1f0f4;height:62px;display:flex;align-items:center;gap:12px;padding:0 18px}
+.br .top i{width:14px;height:14px;border-radius:50%;background:#d6d1e3;display:block}
+.br .url{flex:1;background:#fff;border-radius:999px;height:38px;display:flex;align-items:center;padding:0 18px;font-size:22px;color:var(--sub);font-family:'JetBrains Mono',monospace}
+.br .ext{width:40px;height:40px;border-radius:10px;background:var(--pur);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 0 0 4px #e3d8ff}
+.br .page{padding:30px 34px}
+.br .page h4{font-size:34px;color:var(--ink);margin-bottom:14px}
+.br .page .ln{height:14px;border-radius:7px;background:#f1edfb;margin:14px 0}
+.br .page mark{background:#fff3bf;border-radius:4px;padding:2px 4px;font-size:26px;color:var(--ink)}
+.pop{position:absolute;right:16px;top:74px;width:450px;background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(42,33,64,.3);border:2px solid #e3d8ff;padding:20px 22px}
+.pop .t{font-size:24px;font-weight:900;color:var(--ink);margin-bottom:12px}
+.pop .row{display:flex;justify-content:space-between;font-size:20px;color:var(--sub);padding:7px 0;border-bottom:1px solid #f3efff}
+.pop .row b{color:var(--ink);font-weight:500;max-width:250px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pop .prev{background:#f6f2ff;border-radius:12px;padding:12px;font-size:19px;color:var(--sub);margin:12px 0;line-height:1.5}
+.pop .btn{background:var(--pur);color:#fff;text-align:center;border-radius:12px;padding:12px;font-size:24px;font-weight:900}
+.pop .sel{display:flex;justify-content:space-between;font-size:20px;color:var(--ink);margin-bottom:10px}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.web{background:#fff;border-radius:24px;padding:28px 32px;box-shadow:0 12px 40px rgba(124,77,255,.15);font-size:28px;line-height:1.9;color:#555}
+.web mark{background:#fff3bf;color:var(--ink);font-weight:700;border-radius:4px;padding:2px 4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.badge{display:inline-block;align-self:flex-start;background:#d3f9d8;color:#2b8a3e;font-weight:900;font-size:28px;padding:8px 20px;border-radius:999px;margin-bottom:18px}
+.brs{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.brs span{background:#fff;border-radius:999px;padding:10px 20px;font-size:26px;font-weight:700;color:var(--ink);box-shadow:0 4px 14px rgba(124,77,255,.12)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用工具 #35</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Web Clipper</span><br>好文章<br><span class="hl">一鍵存進筆記</span> ✂️</h1>
+  <p style="margin-top:40px;font-size:44px">官方瀏覽器擴充功能<br>還能 AI 自動摘要</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">免費又好用</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>看到好文章<br><span style="color:var(--pur)">存了卻再也沒看</span> 😅</h2>
+  <div class="pain">
+    <div class="card">🔖 書籤越存越多，從來沒打開過</div>
+    <div class="card">📋 複製貼上到筆記，格式全亂掉</div>
+    <div class="card">🤔 存下來的重點，忘了出自哪裡</div>
+  </div>
+  <div class="tip">💡 Web Clipper 讓網頁<b>直接變成一篇筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>點一下瀏覽器圖示<br><span style="color:var(--pur)">整篇存進 Obsidian</span></h2>
+  <div class="br">
+    <div class="top"><i></i><i></i><i></i><div class="url">example.com/atomic-habits</div><div class="ext">💜</div></div>
+    <div class="page"><h4>每天進步 1% 的力量</h4><div class="ln" style="width:40%"></div><div class="ln" style="width:45%"></div><div class="ln" style="width:38%"></div><div class="ln" style="width:42%"></div><div class="ln" style="width:35%"></div><div class="ln" style="width:44%"></div></div>
+    <div class="pop">
+      <div class="t">💜 Obsidian Web Clipper</div>
+      <div class="row">title<b>每天進步 1% 的力量</b></div>
+      <div class="row">source<b>example.com/atomic-habits</b></div>
+      <div class="row">created<b>2026-11-27</b></div>
+      <div class="prev">習慣是自我提升的複利。如果你每天進步 1%，一年後……</div>
+      <div class="sel"><span>📁 稍後閱讀</span><span>▾</span></div>
+      <div class="btn">Add to Obsidian</div>
+    </div>
+  </div>
+  <div class="tip">✨ 選好要存的資料夾，<b>按一下就存進筆記庫</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Saved note -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最基本也最好用</span>
+  <h2>存下來的筆記<br><span style="color:var(--pur)">乾淨又有出處</span></h2>
+  <div class="code"><span class="c">---</span>
+<span class="k">title:</span> 每天進步 1% 的力量
+<span class="k">source:</span> <span class="g">https://example.com/atomic-habits</span>
+<span class="k">author:</span> 王小明
+<span class="k">created:</span> 2026-11-27
+<span class="k">tags:</span> clippings
+<span class="c">---</span>
+<span class="h">## 習慣是自我提升的複利</span>
+如果你每天進步 1%，一年後……</div>
+  <div class="tip">✨ 自動去掉廣告和側邊欄，只留<b>文章內容</b>，<br>還會記下<b>網址、作者、存檔日期</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Highlighter -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>先劃重點<br><span style="color:var(--pur)">只存你要的部分</span></h2>
+  <div class="lbl" style="color:var(--sub)">🖍️ 在網頁上劃線</div>
+  <div class="web">習慣的養成需要時間。<mark>每天進步 1%，一年後會進步 37 倍</mark>。很多人放棄，是因為一開始看不到成果。<mark>好習慣要讓它容易做到</mark>，壞習慣則要讓它難以開始。</div>
+  <div class="arrow">↓ 存進 Obsidian</div>
+  <div class="code"><span class="h">## 重點</span>
+- 每天進步 1%，一年後會進步 37 倍
+- 好習慣要讓它容易做到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Templates + AI -->
+<section class="s mid">
+  <span class="step">功能 03 · AI 加持 🤖</span>
+  <h2>自訂範本<br><span style="color:var(--pur)">還能 AI 自動摘要</span></h2>
+  <div class="code"><span class="h">## 📌 三句話摘要</span>
+<span class="g">{{"用繁體中文，三點摘要這篇文章"}}</span>
+
+<span class="h">## 📄 原文</span>
+<span class="k">{{content}}</span></div>
+  <div class="tip">🤖 範本裡寫一句提示，存檔時 <b>AI 自動幫你摘要</b><br><span style="font-size:28px;color:var(--sub)">需要自己的 AI 服務 API Key（例如 Claude、OpenAI）</span></div>
+  <div class="tip" style="margin-top:16px">💡 YouTube、新聞、食譜…<b>自動套用不同範本</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <span class="badge">✅ Obsidian 官方出品・免費</span>
+  <h2 style="margin-top:0">4 步驟<br><span style="color:var(--pur)">開始收藏網頁</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>到 <b>obsidian.md/clipper</b><small>選你用的瀏覽器下載</small></p></div>
+    <div class="card"><div class="num">2</div><p>安裝到瀏覽器，釘選圖示</p></div>
+    <div class="card"><div class="num">3</div><p>看到好文章，點 <b>Web Clipper 圖示</b></p></div>
+    <div class="card"><div class="num">4</div><p>按「<b>Add to Obsidian</b>」🎉</p></div>
+  </div>
+  <div class="brs"><span>Chrome</span><span>Safari</span><span>Edge</span><span>Firefox</span><span>Arc</span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">好文章不再石沉大海<br>全部變成你的知識 ✂️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Kindle Highlights<br>電子書劃線自動匯入 📚</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都存什麼文章</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個工具</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
