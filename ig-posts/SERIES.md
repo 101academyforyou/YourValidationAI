@@ -27,7 +27,8 @@
 | #23 | Mind Map | 大綱一鍵變心智圖 | ✅ 完成 |
 | #24 | Tag Wrangler | 標籤大整理 | ✅ 完成 |
 | #25 | Pixel Banner | 筆記加封面圖 | ✅ 完成 |
-| #26 | Recent Files | 最近開過的筆記 | 待製作 |
+| #26 | Recent Files | 最近開過的筆記 | ✅ 完成 |
+| #27 | Periodic Notes | 週記、月記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

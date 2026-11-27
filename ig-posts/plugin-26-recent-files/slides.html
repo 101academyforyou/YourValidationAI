@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.app{display:flex;gap:0;background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden;height:500px}
+.side{width:380px;background:#faf8ff;border-right:2px solid #f0ebff;padding:20px 16px}
+.side h5{font-size:26px;color:var(--pur);margin:0 8px 14px;display:flex;align-items:center;gap:10px}
+.side .f{display:flex;justify-content:space-between;align-items:center;font-size:28px;color:var(--ink);padding:12px 14px;border-radius:12px}
+.side .f.on{background:#efe8ff;color:var(--pur);font-weight:700}
+.side .f span{font-size:22px;color:#c9c2dd}
+.main{flex:1;padding:28px 30px}
+.main h4{font-size:34px;color:var(--ink);margin-bottom:14px}
+.main .ln{height:14px;border-radius:7px;background:#f1edfb;margin:14px 0}
+.list{background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px}
+.list .f{display:flex;align-items:center;gap:16px;font-size:30px;color:var(--ink);padding:14px 16px;border-radius:14px}
+.list .f .n{width:44px;height:44px;border-radius:50%;background:#efe8ff;color:var(--pur);font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center;flex:none}
+.list .f.top{background:#f3efff}
+.list .f .x{margin-left:auto;color:#c9c2dd;font-size:26px}
+.list .f.rm{opacity:.35;text-decoration:line-through}
+.set{background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:14px 32px}
+.set .row{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:2px solid #f6f2ff;font-size:30px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set .val{font-family:'JetBrains Mono','Noto Sans TC',monospace;font-size:27px;border:3px solid #e3d8ff;border-radius:12px;padding:6px 16px;color:var(--pur)}
+.cmp{display:flex;gap:22px}
+.cmp .card{flex:1;padding:30px 28px}
+.cmp h3{font-size:34px;margin-bottom:6px}
+.cmp .sub{font-size:27px;font-weight:700;margin-bottom:14px}
+.cmp li{font-size:28px;list-style:none;line-height:1.6;color:var(--ink);margin-bottom:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #26</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Recent Files</span><br>最近開過的筆記<br><span class="hl">一鍵回去</span> 🕒</h1>
+  <p style="margin-top:40px;font-size:44px">「剛剛那篇叫什麼？」<br>再也不用想</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">簡單但超常用</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>剛剛才開過的筆記<br><span style="color:var(--pur)">一下就找不到</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">💭「剛剛那篇叫什麼名字？」</div>
+    <div class="card">🔁 在好幾篇筆記之間切來切去</div>
+    <div class="card">📂 檔案總管要一層一層點進去</div>
+  </div>
+  <div class="tip">💡 Recent Files 幫你<b>記住最近開過的筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>側邊欄多一個<br><span style="color:var(--pur)">最近檔案清單</span></h2>
+  <div class="app">
+    <div class="side"><h5>🕒 Recent Files</h5>
+      <div class="f on">週會紀錄<span>✕</span></div>
+      <div class="f">IG 經營計畫<span>✕</span></div>
+      <div class="f">原子習慣<span>✕</span></div>
+      <div class="f">2026-11-27<span>✕</span></div>
+      <div class="f">靈感收集<span>✕</span></div>
+      <div class="f">讀書清單<span>✕</span></div>
+    </div>
+    <div class="main"><h4>📄 週會紀錄</h4><div class="ln" style="width:85%"></div><div class="ln" style="width:65%"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:50%"></div><div class="ln" style="width:75%"></div><div class="ln" style="width:60%"></div></div>
+  </div>
+  <div class="tip">✨ 開過的筆記<b>自動記下來</b>，什麼都不用設定</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Order -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用</span>
+  <h2>最新的在最上面<br><span style="color:var(--pur)">點一下就回去</span></h2>
+  <div class="list">
+    <div class="f top"><span class="n">1</span>週會紀錄<span class="x" style="font-size:24px;color:var(--pur)">剛剛</span></div>
+    <div class="f"><span class="n">2</span>IG 經營計畫<span class="x" style="font-size:24px">5 分鐘前</span></div>
+    <div class="f"><span class="n">3</span>原子習慣<span class="x" style="font-size:24px">20 分鐘前</span></div>
+    <div class="f"><span class="n">4</span>2026-11-27<span class="x" style="font-size:24px">1 小時前</span></div>
+  </div>
+  <div class="tip">✨ 清單<b>一直待在側邊欄</b>，不用搜尋、不用記檔名，<br>在幾篇筆記之間來回切換超方便</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Settings -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不想看到的<br><span style="color:var(--pur)">可以排除</span></h2>
+  <div class="set">
+    <div class="row">清單顯示幾篇<span class="val">50</span></div>
+    <div class="row">排除的資料夾<span class="val">範本/</span></div>
+    <div class="row">排除的資料夾<span class="val">附件/</span></div>
+  </div>
+  <div class="tip">💡 把<b>範本、附件</b>這類資料夾排除，<br>清單只留下你真正在寫的筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">常見問題</span>
+  <h2>跟內建 <span style="font-family:'JetBrains Mono',monospace">Ctrl+O</span><br><span style="color:var(--pur)">差在哪？</span></h2>
+  <div class="cmp">
+    <div class="card"><h3>⌨️ 快速切換</h3><div class="sub" style="color:var(--sub)">內建 Ctrl/⌘+O</div><ul>
+      <li>✅ 不用另外安裝</li><li>✅ 打字搜尋很快</li><li>😐 要按快捷鍵才出現</li></ul></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><h3>🕒 Recent Files</h3><div class="sub" style="color:var(--pur)">社群外掛</div><ul>
+      <li>✅ 一直顯示在側邊欄</li><li>✅ 用滑鼠點就好</li><li>✅ 可以排除、移除</li></ul></div>
+  </div>
+  <div class="tip">💡 兩個可以一起用：<b>知道檔名</b>用 Ctrl+O，<br><b>想不起來</b>就看 Recent Files</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">馬上就能用</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Recent Files</b><small>作者 Tony Grosinger → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>側邊欄出現 <b>Recent Files</b> 分頁<small>沒看到就 Ctrl/⌘+P 搜尋「Recent Files: Open」</small></p></div>
+    <div class="card"><div class="num">3</div><p>正常寫筆記，清單自動記錄 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 不想留在清單裡的筆記，點旁邊的 <b>✕</b> 就能移除</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">小外掛<br>每天幫你省時間 🕒</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Periodic Notes 週記、月記 🗓️</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常開的筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
