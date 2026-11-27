@@ -21,7 +21,8 @@
 | #17 | Spaced Repetition | 間隔複習，記得更牢 | ✅ 完成 |
 | #18 | PDF++ | 讀 PDF 做筆記 | ✅ 完成 |
 | #19 | Hover Editor | 懸浮視窗編輯 | ✅ 完成 |
-| #20 | Tasks | 進階待辦管理 | 待製作 |
+| #20 | Tasks | 進階待辦管理 | ✅ 完成 |
+| #21 | Natural Language Dates | 打「明天」自動變日期 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
