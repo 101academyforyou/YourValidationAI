@@ -1,0 +1,23 @@
+:root{--ink:#2a2140;--sub:#6b6385;--pur:#7c4dff;--pur2:#a88bff;--bg:#f6f2ff;--card:#fff;--pink:#ffd6e3;--yel:#fff2b8;--mint:#d7f5ea;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans TC','WenQuanYi Zen Hei',sans-serif;color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);padding:90px 84px;display:flex;flex-direction:column;margin-bottom:20px}
+.s::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#e3d8ff 0%,transparent 70%);top:-220px;right:-220px}
+.s>*{position:relative}
+.tag{display:inline-block;background:var(--pur);color:#fff;font-weight:700;font-size:30px;padding:10px 26px;border-radius:999px;align-self:flex-start}
+.step{font-family:'JetBrains Mono',monospace;font-size:34px;font-weight:700;color:var(--pur)}
+h1{font-size:96px;font-weight:900;line-height:1.2;letter-spacing:1px}
+h2{font-size:72px;font-weight:900;line-height:1.25;margin:18px 0 34px}
+p,li{font-size:38px;line-height:1.65;color:var(--sub)}
+b{color:var(--ink)}
+.hl{background:linear-gradient(transparent 58%,var(--yel) 58%)}
+.card{background:var(--card);border-radius:36px;padding:44px 48px;box-shadow:0 12px 40px rgba(124,77,255,.12)}
+.code{font-family:'JetBrains Mono','WenQuanYi Zen Hei Mono',monospace;background:#1f1a2e;color:#e8e2ff;border-radius:28px;padding:40px 44px;font-size:36px;line-height:1.8}
+.code .k{color:#c3a6ff}.code .c{color:#7f7699}
+.foot{position:absolute;left:84px;right:84px;bottom:56px;display:flex;justify-content:space-between;font-size:28px;color:var(--sub);font-weight:500}
+.foot .h{color:var(--pur);font-weight:700}
+.row{display:flex;gap:28px;align-items:center}
+.ico{width:96px;height:96px;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:52px;flex:none}
+.tip{background:var(--yel);border-radius:28px;padding:30px 38px;font-size:34px;line-height:1.6;color:var(--ink);margin-top:34px}
+.av{width:300px;height:300px;border-radius:50%;background:#fff url(avatar.png) center/cover;border:8px solid #fff;box-shadow:0 12px 40px rgba(124,77,255,.25)}
+kbd{font-family:'JetBrains Mono',monospace;background:#fff;border:3px solid #d9cffa;border-bottom-width:7px;border-radius:14px;padding:4px 16px;font-size:34px;color:var(--ink);font-weight:700}
