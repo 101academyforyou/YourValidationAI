@@ -14,7 +14,8 @@
 | #10 | Smart Connections | AI 幫你找相關筆記 | ✅ 完成 |
 | #11 | Outliner | 大綱整理更順手 | ✅ 完成 |
 | #12 | Homepage | 打開 Obsidian 就是你的首頁 | ✅ 完成 |
-| #13 | Commander | 自訂快捷按鈕 | 待製作 |
+| #13 | Commander | 自訂快捷按鈕 | ✅ 完成 |
+| #14 | Remotely Save | 免費同步筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
