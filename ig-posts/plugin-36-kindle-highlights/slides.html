@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:27px;line-height:1.7;padding:24px 32px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .h{color:#ffd479}.code .c{color:#7f7699}
+.duo{display:flex;align-items:center;gap:20px}
+.kindle{width:300px;height:420px;border-radius:30px;background:#2b2b2b;padding:26px 20px 50px;flex:none;box-shadow:0 16px 40px rgba(0,0,0,.25)}
+.kindle .scr{background:#f4f1ea;height:100%;border-radius:8px;padding:18px 16px;font-size:19px;line-height:1.75;color:#444;font-family:'Noto Sans TC',serif}
+.kindle .scr u{text-decoration:none;background:#ffe066}
+.mid-ar{font-size:60px;color:var(--pur)}
+.book{flex:1;background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 26px}
+.book .hd{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+.book .cv{width:72px;height:104px;border-radius:6px;background:linear-gradient(135deg,#ffd43b,#f08c00);flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;text-align:center;line-height:1.2;padding:6px}
+.book h4{font-size:28px;color:var(--ink)}
+.book small{font-size:21px;color:var(--sub)}
+.book .q{border-left:5px solid #ffd43b;padding:6px 12px;font-size:21px;color:var(--ink);margin:10px 0;line-height:1.5;background:#fff9db;border-radius:0 8px 8px 0}
+.ways{display:flex;flex-direction:column;gap:22px}
+.ways .card{padding:30px 34px}
+.ways h4{font-size:34px;color:var(--ink);margin-bottom:8px}
+.ways p{font-size:29px}
+.ways .tagx{display:inline-block;font-size:22px;font-weight:900;padding:4px 12px;border-radius:10px;margin-left:10px;vertical-align:middle}
+.combo{display:flex;flex-direction:column;gap:16px}
+.combo .card{display:flex;align-items:center;gap:20px;padding:22px 30px;font-size:30px;color:var(--ink)}
+.combo .e{font-size:42px;flex:none}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #36</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Kindle Highlights</span><br>電子書劃線<br><span class="hl">自動匯入</span> 📚</h1>
+  <p style="margin-top:40px;font-size:44px">讀過的重點<br>不再鎖在 Kindle 裡</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛讀書的人必裝</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>Kindle 劃了一堆重點<br><span style="color:var(--pur)">卻從來沒回顧</span> 📖</h2>
+  <div class="pain">
+    <div class="card">🔒 劃線都鎖在 Kindle 裡，很少打開看</div>
+    <div class="card">✍️ 想整理成筆記，只能一句句手抄</div>
+    <div class="card">📚 讀過很多本書，重點散在各處</div>
+  </div>
+  <div class="tip">💡 Kindle Highlights 讓劃線<b>自動變成讀書筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>Kindle 上的劃線<br><span style="color:var(--pur)">同步進 Obsidian</span></h2>
+  <div class="duo">
+    <div class="kindle"><div class="scr">習慣是自我提升的複利。<u>每天進步 1%，一年後你會進步 37 倍。</u>很多人放棄，是因為一開始看不到成果。<u>改變習慣最有效的方式，是改變身分認同。</u></div></div>
+    <div class="mid-ar">→</div>
+    <div class="book">
+      <div class="hd"><div class="cv">原子<br>習慣</div><div><h4>原子習慣</h4><small>James Clear</small></div></div>
+      <div class="q">每天進步 1%，一年後你會進步 37 倍。</div>
+      <div class="q">改變習慣最有效的方式，是改變身分認同。</div>
+    </div>
+  </div>
+  <div class="tip">✨ 每本書自動建立一篇筆記，<b>連書封、作者都幫你填好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Ways -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>兩種同步方式<br><span style="color:var(--pur)">挑適合你的</span></h2>
+  <div class="ways">
+    <div class="card" style="outline:4px solid var(--pur2)"><h4>☁️ 登入 Amazon 帳號<span class="tagx" style="background:#efe8ff;color:var(--pur)">推薦</span></h4><p>在 Amazon 買的電子書，劃線<b>自動從雲端同步</b>，不用接線</p></div>
+    <div class="card"><h4>🔌 匯入 My Clippings.txt</h4><p>用傳輸線接上 Kindle，匯入裡面的劃線檔<br>自己傳進去的文件也能匯入</p></div>
+  </div>
+  <div class="tip">💡 之後再同步，只會<b>加入新的劃線</b>，不會重複</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Output -->
+<section class="s mid">
+  <span class="step">功能 02 ⭐ 超省時</span>
+  <h2>每本書一篇<br><span style="color:var(--pur)">整理好的讀書筆記</span></h2>
+  <div class="code"><span class="c">---</span>
+<span class="k">title:</span> 原子習慣
+<span class="k">author:</span> James Clear
+<span class="k">highlights:</span> 24
+<span class="c">---</span>
+<span class="h"># 原子習慣</span>
+
+<span class="g">&gt;</span> 每天進步 1%，一年後你會進步 37 倍。
+<span class="c">— 位置 312</span>
+
+<span class="g">&gt;</span> 改變習慣最有效的方式，是改變身分認同。
+<span class="c">— 位置 587</span></div>
+  <div class="tip">✨ 劃線、你寫的註記、位置都會一起匯入</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Combo -->
+<section class="s mid">
+  <span class="step">功能 03 · 搭配其他外掛</span>
+  <h2>讀書筆記<br><span style="color:var(--pur)">升級成知識庫</span></h2>
+  <div class="combo">
+    <div class="card"><span class="e">📋</span>範本可以自訂，筆記長成你喜歡的樣子</div>
+    <div class="card"><span class="e">🔁</span>搭配 <b>#17 Spaced Repetition</b>，劃線變記憶卡</div>
+    <div class="card"><span class="e">🧠</span>搭配 <b>#10 Smart Connections</b>，找出不同書的共同觀點</div>
+    <div class="card"><span class="e">📊</span>搭配 <b>#06 Dataview</b>，自動列出讀過的書單</div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">劃線搬進筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Kindle Highlights</b><small>作者 Hady Osman → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在設定選擇 <b>Amazon 地區</b><small>台灣多數人用 amazon.com</small></p></div>
+    <div class="card"><div class="num">3</div><p>登入 Amazon，或匯入 My Clippings.txt</p></div>
+    <div class="card"><div class="num">4</div><p>按同步，讀書筆記出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 只支援 <b>Kindle</b>，Kobo、Readmoo 等<br>其他電子書平台的劃線無法用這個外掛匯入</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">讀過的每一句<br>都留在你的筆記裡 📚</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Book Search<br>搜尋書籍、建立書單 🔍</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最近在讀什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

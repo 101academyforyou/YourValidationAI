@@ -37,7 +37,8 @@
 | #33 | Paste Image Rename | 貼上圖片自動命名 | ✅ 完成 |
 | #34 | Importer | 從 Notion、Evernote 搬家 | ✅ 完成 |
 | #35 | Web Clipper（官方擴充功能） | 網頁一鍵存進 Obsidian | ✅ 完成 |
-| #36 | Kindle Highlights | 電子書劃線自動匯入 | 待製作 |
+| #36 | Kindle Highlights | 電子書劃線自動匯入 | ✅ 完成 |
+| #37 | Book Search | 搜尋書籍、建立書單 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
