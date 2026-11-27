@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:30px;line-height:1.75;padding:26px 34px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .c{color:#7f7699}
+.ed{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:30px 34px;position:relative;min-height:380px}
+.ed .ln{font-size:34px;color:var(--ink);line-height:1.7}
+.ed .typed{color:var(--pur);font-weight:700}
+.ed .typed::after{content:"|";color:var(--pur);font-weight:400}
+.sug{position:absolute;left:150px;top:96px;width:560px;background:#fff;border-radius:18px;box-shadow:0 20px 50px rgba(42,33,64,.22);border:2px solid #e3d8ff;overflow:hidden}
+.sug div{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;font-size:30px;color:var(--ink)}
+.sug div span{font-size:22px;color:var(--sub);background:#f3efff;padding:2px 10px;border-radius:8px}
+.sug div.on{background:var(--pur);color:#fff}
+.sug div.on span{background:rgba(255,255,255,.2);color:#fff}
+.src{display:flex;flex-direction:column;gap:16px}
+.src .card{display:flex;align-items:center;gap:20px;padding:24px 30px;font-size:31px;color:var(--ink)}
+.src .e{font-size:42px;flex:none}
+.src small{display:block;font-size:25px;color:var(--sub)}
+.keys{display:flex;gap:14px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+.keys .card{padding:18px 24px;font-size:28px;color:var(--ink);text-align:center}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #40</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Various Complements</span><br>打字<br><span class="hl">自動補全</span> ⌨️</h1>
+  <p style="margin-top:36px;font-size:44px">打幾個字<br>剩下的它幫你接</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">連結也能自動補</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>同樣的詞<br><span style="color:var(--pur)">每天打好幾十次</span> 😩</h2>
+  <div class="pain">
+    <div class="card">⌨️ 專有名詞又長又難打，還常拼錯</div>
+    <div class="card">🔗 想連到某篇筆記，記不清楚檔名</div>
+    <div class="card">🐢 打字速度跟不上思考速度</div>
+  </div>
+  <div class="tip">💡 Various Complements 讓你<b>打一半就完成</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>邊打字<br><span style="color:var(--pur)">邊跳出建議</span></h2>
+  <div class="ed">
+    <div class="ln">今天學了 <span class="typed">Obsi</span></div>
+    <div class="sug">
+      <div class="on">Obsidian<span>筆記內</span></div>
+      <div>Obsidian 外掛<span>筆記內</span></div>
+      <div>[[Obsidian 入門]]<span>連結</span></div>
+    </div>
+  </div>
+  <div class="keys"><div class="card"><kbd>↑</kbd> <kbd>↓</kbd> 選擇</div><div class="card"><kbd>Tab</kbd> / <kbd>Enter</kbd> 確定</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Sources -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>建議從哪裡來？<br><span style="color:var(--pur)">你寫過的字都算</span></h2>
+  <div class="src">
+    <div class="card"><span class="e">📄</span><div>這篇筆記裡的字<small>同一篇裡重複的詞，馬上補全</small></div></div>
+    <div class="card"><span class="e">🗂️</span><div>整個筆記庫的字<small>以前寫過的專有名詞都記得</small></div></div>
+    <div class="card"><span class="e">🔗</span><div>筆記名稱<small>打檔名直接變成連結</small></div></div>
+    <div class="card"><span class="e">📖</span><div>自訂字典<small>常用詞彙自己加進去</small></div></div>
+  </div>
+  <div class="tip">✨ 用越久，<b>建議越準確</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Links -->
+<section class="s mid">
+  <span class="step">功能 02 ⭐ 最實用</span>
+  <h2>打筆記名稱<br><span style="color:var(--pur)">自動變成連結</span></h2>
+  <div class="lbl" style="color:var(--sub)">你打的</div>
+  <div class="ed" style="min-height:0;padding:24px 30px"><div class="ln">這個方法來自 <span class="typed">原子</span></div></div>
+  <div class="arrow">↓ 選擇建議</div>
+  <div class="lbl" style="color:var(--pur)">自動變成</div>
+  <div class="ed" style="min-height:0;padding:24px 30px"><div class="ln">這個方法來自 <b style="color:var(--pur)">[[原子習慣]]</b></div></div>
+  <div class="tip">🔗 不用記完整檔名，打幾個字就能連，<br><b>雙向連結建立得更快</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Dictionary -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>自訂字典<br><span style="color:var(--pur)">常用詞一次搞定</span></h2>
+  <div class="lbl" style="color:var(--sub)">📄 我的字典.md（一行一個詞）</div>
+  <div class="code">Obsidian
+第二大腦
+雙向連結
+Markdown
+知識管理
+<span class="c">…</span></div>
+  <div class="tip">💡 把<b>工作上常用的專有名詞</b>放進去，<br>打一兩個字就跳出來，再也不會拼錯</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">打字快一倍</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Various Complements</b><small>作者 tadashi-aikawa → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定裡選擇<b>斷詞方式</b><small>中文筆記多的話，選 Chinese</small></p></div>
+    <div class="card"><div class="num">3</div><p>開啟想要的建議來源<small>筆記庫的字、筆記名稱、自訂字典</small></p></div>
+    <div class="card"><div class="num">4</div><p>開始打字，建議自動出現 🎉</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">少打一點字<br>多想一點事 ⌨️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Typewriter Mode<br>打字機模式專心寫作 ✍️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常打的詞</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
