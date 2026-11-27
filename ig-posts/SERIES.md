@@ -45,7 +45,8 @@
 | #41 | Typewriter Mode | 打字機模式專心寫作 | ✅ 完成 |
 | #42 | Better Word Count | 字數統計更清楚 | ✅ 完成 |
 | #43 | Smart Composer | AI 寫作助手 | ✅ 完成 |
-| #44 | Folder Notes | 資料夾也能寫筆記 | 待製作 |
+| #44 | Folder Notes | 資料夾也能寫筆記 | ✅ 完成 |
+| #45 | Note Refactor | 長筆記一鍵拆成多篇 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

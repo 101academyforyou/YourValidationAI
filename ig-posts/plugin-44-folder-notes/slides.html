@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.app{display:flex;background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden;height:520px}
+.side{width:340px;background:#faf8ff;border-right:2px solid #f0ebff;padding:20px 14px}
+.side .f{font-size:26px;color:var(--ink);padding:10px 12px;border-radius:10px;display:flex;align-items:center;gap:10px}
+.side .f.fn{text-decoration:underline;text-decoration-color:var(--pur2);text-underline-offset:6px;font-weight:700}
+.side .f.on{background:#efe8ff;color:var(--pur)}
+.side .f.k{padding-left:42px;color:var(--sub);font-size:24px}
+.main{flex:1;padding:26px 28px}
+.main h4{font-size:32px;color:var(--ink);margin-bottom:12px}
+.main p{font-size:24px;line-height:1.7;color:var(--ink)}
+.main .tag3{display:inline-block;font-size:20px;background:#efe8ff;color:var(--pur);padding:2px 10px;border-radius:8px;margin-bottom:10px}
+.flow{display:flex;flex-direction:column;gap:0}
+.flow .card{display:flex;align-items:center;gap:22px;padding:26px 32px;font-size:31px;color:var(--ink)}
+.flow .e{font-size:46px;flex:none}
+.flow .ar{text-align:center;font-size:40px;color:var(--pur);line-height:1.2}
+.ov{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px}
+.ov h4{font-size:32px;color:var(--ink);margin-bottom:10px}
+.ov .it{display:flex;align-items:center;gap:14px;font-size:27px;color:var(--pur);font-weight:700;padding:10px 0;border-bottom:2px solid #f6f2ff}
+.ov .it:last-child{border-bottom:0}
+.ov .it small{margin-left:auto;font-size:22px;color:var(--sub);font-weight:500}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:52px}
+.uses b{display:block;font-size:30px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #44</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Folder Notes</span><br>資料夾<br><span class="hl">也能寫筆記</span> 📁</h1>
+  <p style="margin-top:40px;font-size:44px">點一下資料夾<br>就打開它的說明頁</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">做專案首頁超好用</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>資料夾<br><span style="color:var(--pur)">只是個空殼</span> 📂</h2>
+  <div class="pain">
+    <div class="card">🤔 資料夾裡放了什麼？要點開才知道</div>
+    <div class="card">📝 想寫專案介紹，不知道該放哪</div>
+    <div class="card">🗂️ 點資料夾只會展開，沒有任何說明</div>
+  </div>
+  <div class="tip">💡 Folder Notes 讓資料夾<b>有自己的筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>有底線的資料夾<br><span style="color:var(--pur)">點下去就是說明頁</span></h2>
+  <div class="app">
+    <div class="side">
+      <div class="f fn on">📁 IG 經營</div>
+      <div class="f k">📄 內容規劃</div>
+      <div class="f k">📄 發文紀錄</div>
+      <div class="f fn">📁 線上課程</div>
+      <div class="f">📁 日記</div>
+      <div class="f fn">📁 讀書筆記</div>
+    </div>
+    <div class="main"><span class="tag3">📁 資料夾筆記</span><h4>IG 經營</h4>
+      <p>🎯 目標：一年內粉絲破 1,000<br>⏰ 節奏：每週 2 篇圖卡<br>🔗 重要筆記：[[內容規劃]]</p></div>
+  </div>
+  <div class="tip">✨ 資料夾名稱有<b>底線</b>，代表它有自己的筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Click -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>點資料夾<br><span style="color:var(--pur)">直接打開說明</span></h2>
+  <div class="flow">
+    <div class="card"><span class="e">👆</span>在側邊欄點一下資料夾</div>
+    <div class="ar">↓</div>
+    <div class="card"><span class="e">📄</span>打開這個資料夾的筆記</div>
+    <div class="ar">↓</div>
+    <div class="card"><span class="e">🎯</span>專案目標、進度、重要連結一次看到</div>
+  </div>
+  <div class="tip">💡 資料夾就像一本書，<b>資料夾筆記就是封面和目錄</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Overview -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自動列出<br><span style="color:var(--pur)">資料夾裡的筆記</span></h2>
+  <div class="code"><span style="color:#7f7699">```</span><span style="color:#c3a6ff">folder-overview</span>
+<span style="color:#7f7699">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="ov"><h4>📁 線上課程</h4>
+    <div class="it">📄 第 1 堂：Obsidian 是什麼<small>11/20</small></div>
+    <div class="it">📄 第 2 堂：建立第一個 Vault<small>11/24</small></div>
+    <div class="it">📄 第 3 堂：雙向連結<small>11/27</small></div>
+  </div>
+  <div class="tip">✨ 新增筆記到資料夾，目錄<b>自動更新</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 用途靈感</span>
+  <h2>資料夾筆記<br><span style="color:var(--pur)">可以拿來做什麼？</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🗂️</div><b>專案首頁</b><small>目標、進度、連結</small></div>
+    <div class="card"><div class="e">🎓</div><b>課程目錄</b><small>每堂課一覽</small></div>
+    <div class="card"><div class="e">📚</div><b>分類說明</b><small>這類筆記放什麼</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行總覽</b><small>行程、預算、清單</small></div>
+  </div>
+  <div class="tip">💡 資料夾筆記在側邊欄<b>可以自動隱藏</b>，<br>不會多一個重複的檔案</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">建立資料夾筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Folder Notes</b><small>作者 Lost Paul → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在資料夾上按<b>右鍵</b></p></div>
+    <div class="card"><div class="num">3</div><p>選「<b>Create folder note</b>」</p></div>
+    <div class="card"><div class="num">4</div><p>寫下說明，之後點資料夾就打開 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#07 Iconize</b> 幫資料夾加圖示，<br>側邊欄又漂亮又好找！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每個資料夾<br>都有自己的故事 📁</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Note Refactor<br>長筆記一鍵拆成多篇 ✂️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有幾個資料夾</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
