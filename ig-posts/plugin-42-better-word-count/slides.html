@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.win{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.win .bd{padding:28px 32px;font-size:28px;line-height:1.85;color:var(--ink);min-height:300px}
+.win .bd h4{font-size:34px;margin-bottom:8px}
+.win .bd .sel{background:#d0bfff;border-radius:4px}
+.sb{display:flex;justify-content:flex-end;gap:22px;background:#f6f2ff;border-top:2px solid #ece6ff;padding:14px 22px;font-size:24px;color:var(--sub);font-family:'Noto Sans TC',sans-serif}
+.sb b{color:var(--pur)}
+.sb .hl{background:var(--pur);color:#fff;border-radius:8px;padding:2px 12px}
+.sb .hl b{color:#fff}
+.opts{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:12px 30px}
+.opts .row{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:29px;color:var(--ink)}
+.opts .row:last-child{border-bottom:0}
+.chk{width:40px;height:40px;border-radius:10px;border:3px solid var(--pur2);display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;font-weight:900}
+.chk.on{background:var(--pur);border-color:var(--pur)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stats .card{padding:28px 24px;text-align:center}
+.stats b{display:block;font-size:52px;color:var(--pur);font-family:'JetBrains Mono','Noto Sans TC',monospace}
+.stats small{font-size:26px;color:var(--sub)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #42</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Better Word Count</span><br>字數統計<br><span class="hl">更清楚</span> 🔢</h1>
+  <p style="margin-top:40px;font-size:44px">字數、字元、句子<br>選一段就算一段</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫 IG 文案超實用</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>寫東西<br><span style="color:var(--pur)">常常要算字數</span> 🧮</h2>
+  <div class="pain">
+    <div class="card">📱 IG 文案有字數上限，寫到一半怕超過</div>
+    <div class="card">📝 報告、投稿規定字數，要貼去別處算</div>
+    <div class="card">✂️ 只想知道某一段有多少字，沒辦法算</div>
+  </div>
+  <div class="tip">💡 Better Word Count 讓字數<b>一直顯示在下方</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>下方狀態列<br><span style="color:var(--pur)">即時顯示統計</span></h2>
+  <div class="win">
+    <div class="bd"><h4>📄 IG 文案草稿</h4>筆記越寫越多，卻越來越連不起來？半年前寫的早就忘光、新筆記不知道該連到哪……今天介紹一個讓 AI 幫你找出相關筆記的外掛。</div>
+    <div class="sb"><span>字數 <b>78</b></span><span>字元 <b>86</b></span><span>句子 <b>3</b></span></div>
+  </div>
+  <div class="tip">✨ 邊寫邊看，<b>不用另外開工具算字數</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Selection -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>選一段文字<br><span style="color:var(--pur)">就算那一段</span></h2>
+  <div class="win">
+    <div class="bd"><h4>📄 期末報告</h4>第一章介紹研究背景。<span class="sel">第二章說明研究方法，包括問卷設計與資料分析流程，並比較不同方法的優缺點。</span>第三章為研究結果。</div>
+    <div class="sb"><span class="hl">已選取 <b>38</b> 字</span><span>全文 <b>2,416</b> 字</span></div>
+  </div>
+  <div class="tip">💡 反白一段文字，狀態列馬上顯示<b>選取範圍的字數</b>，<br>每個章節有多長一目了然</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Custom -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自訂狀態列<br><span style="color:var(--pur)">只顯示你要的</span></h2>
+  <div class="opts">
+    <div class="row">字數<div class="chk on">✓</div></div>
+    <div class="row">字元數<div class="chk on">✓</div></div>
+    <div class="row">句子數<div class="chk"></div></div>
+    <div class="row">今天打了幾個字<div class="chk on">✓</div></div>
+    <div class="row">整個筆記庫總字數<div class="chk"></div></div>
+  </div>
+  <div class="tip">✨ 還能自訂前後文字，<br>例如「今天寫了 <b>850</b> 字 💪」</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Stats -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>寫作統計<br><span style="color:var(--pur)">看見自己的累積</span></h2>
+  <div class="stats">
+    <div class="card"><b>850</b><small>今天打的字</small></div>
+    <div class="card"><b>326</b><small>筆記總數</small></div>
+    <div class="card"><b>18.6 萬</b><small>筆記庫總字數</small></div>
+    <div class="card"><b>42</b><small>這篇的句子</small></div>
+  </div>
+  <div class="tip">📱 小提醒：IG 文案上限是 <b>2,200 字元</b>，<br>寫文案時看「字元數」最準！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">字數一直看得到</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Better Word Count</b><small>作者 Luke Leppan → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在設定選擇<b>狀態列要顯示的項目</b></p></div>
+    <div class="card"><div class="num">3</div><p>開始寫作，字數即時更新 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 搭配 <b>#41 Typewriter Mode</b>，<br>專心寫作的同時還能掌握進度</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每一個字<br>都是你的累積 🔢</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Smart Composer<br>AI 寫作助手 🤖</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你一天寫幾個字</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
