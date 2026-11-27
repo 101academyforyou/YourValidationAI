@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.code{font-family:'JetBrains Mono','Noto Sans TC',monospace;font-size:30px;line-height:1.7;padding:28px 36px;white-space:pre}
+.code .p{color:#c3a6ff}
+.code,.code *{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.at{display:block;white-space:nowrap}
+.at .c{display:inline-block;overflow:hidden;vertical-align:top;color:#e8e2ff}
+.at .d{color:#c3a6ff}
+.code.messy{color:#cfc8e6}
+.arrow{font-size:52px;text-align:center;color:var(--pur);margin:8px 0}
+.keys{display:flex;flex-direction:column;gap:20px}
+.keys .card{display:flex;align-items:center;gap:26px;padding:28px 36px}
+.keys .k{flex:none;width:250px;display:flex;gap:8px;align-items:center}
+.keys p{font-size:34px;color:var(--ink)}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tools .card{text-align:center;padding:30px 16px}
+.tools .e{font-size:56px}
+.tools b{display:block;font-size:30px;margin-top:8px;color:var(--ink)}
+.out{background:#fff;border-radius:28px;padding:22px 30px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+table{width:100%;border-collapse:collapse;font-size:32px}
+th{text-align:left;color:var(--sub);font-weight:700;padding:12px 14px;border-bottom:3px solid #eee8ff}
+td{padding:12px 14px;border-bottom:2px solid #f6f2ff;color:var(--ink)}
+td.n,th.n{text-align:right}
+tr.sum td{font-weight:900;color:var(--pur);border-bottom:0;background:#f6f2ff}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:24px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #09</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur);font-size:84px">Advanced Tables</span><br>Markdown 表格<br><span class="hl">輕鬆做</span> 📐</h1>
+  <p style="margin-top:40px;font-size:44px">按 Tab 就自動對齊<br>還能算加總</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">快捷鍵必收</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>做 Markdown 表格<br><span style="color:var(--pur)">做到崩潰</span> 🤯</h2>
+  <div class="pain">
+    <div class="card">⌨️ 一直打 | 和 ---，打到眼花</div>
+    <div class="card">📏 欄位歪七扭八，根本看不懂</div>
+    <div class="card">➕ 想加一欄，每一列都要改</div>
+  </div>
+  <div class="tip">💡 Advanced Tables 幫你<b>自動排好</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>按一下 Tab<br><span style="color:var(--pur)">表格自動對齊</span> ✨</h2>
+  <div class="lbl" style="color:var(--sub)">😵 原本</div>
+  <div class="code messy">| 書名|作者 | 評分|
+|---|---|--|
+|原子習慣 | James Clear|5|
+| 深度工作力|Cal Newport | 4 |</div>
+  <div class="arrow">↓ 按 Tab</div>
+  <div class="lbl" style="color:var(--pur)">😍 自動變成</div>
+  <div class="code" id="t1"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Keys -->
+<section class="s mid">
+  <span class="step">功能 01 · 收藏這頁 🔖</span>
+  <h2>3 個按鍵<br><span style="color:var(--pur)">表格打到飛起來</span></h2>
+  <div class="keys">
+    <div class="card"><div class="k"><kbd>Tab</kbd></div><p>跳到<b>下一格</b>，順便自動對齊</p></div>
+    <div class="card"><div class="k"><kbd>Shift</kbd>+<kbd>Tab</kbd></div><p>回到<b>上一格</b></p></div>
+    <div class="card"><div class="k"><kbd>Enter</kbd></div><p>跳到<b>下一列</b>，沒有就自動新增</p></div>
+  </div>
+  <div class="tip">💡 打字的手<b>完全不用離開鍵盤</b>，<br>做表格就跟填 Excel 一樣順</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Toolbar -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>表格工具列<br><span style="color:var(--pur)">點一下就搞定</span></h2>
+  <div class="tools">
+    <div class="card"><div class="e">➕</div><b>新增列／欄</b></div>
+    <div class="card"><div class="e">🗑️</div><b>刪除列／欄</b></div>
+    <div class="card"><div class="e">↕️</div><b>移動位置</b></div>
+    <div class="card"><div class="e">🔤</div><b>依欄位排序</b></div>
+    <div class="card"><div class="e">↔️</div><b>靠左／置中／靠右</b></div>
+    <div class="card"><div class="e">📤</div><b>匯出 CSV</b></div>
+  </div>
+  <div class="tip">💡 按 <kbd>Ctrl/⌘</kbd> + <kbd>P</kbd> 搜尋「<b>Advanced Tables</b>」<br>就能找到工具列和所有功能</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Formula -->
+<section class="s mid">
+  <span class="step">功能 03 ⭐ 隱藏版</span>
+  <h2>表格也能<br><span style="color:var(--pur)">自動算加總</span> 🧮</h2>
+  <div class="code" id="t2" style="font-size:28px"></div>
+  <div class="arrow">↓ 執行公式</div>
+  <div class="out"><table>
+    <tr><th>項目</th><th class="n">金額</th></tr>
+    <tr><td>書</td><td class="n">350</td></tr>
+    <tr><td>課程</td><td class="n">1200</td></tr>
+    <tr><td>咖啡</td><td class="n">150</td></tr>
+    <tr class="sum"><td>合計</td><td class="n">1700</td></tr>
+  </table></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">做出第一個表格</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Advanced Tables</b><small>作者 Tony Grosinger → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>輸入 <b style="font-family:'JetBrains Mono',monospace">| 書名 | 作者</b></p></div>
+    <div class="card"><div class="num">3</div><p>按 <kbd>Tab</kbd>，表格自動成形 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:28px;font-size:32px">💡 Obsidian 內建表格編輯也越來越好用，<br>Advanced Tables 強在<b>鍵盤快速操作、排序、公式</b>，<br>常做表格的人一定要裝！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">表格不再歪七扭八<br>整整齊齊好清爽 📐</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Smart Connections<br>AI 幫你找相關筆記 🧠</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>快捷鍵</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用表格做什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+<script>
+// Render a pipe table with fixed pixel-width cells so CJK text lines up.
+function tbl(id, widths, rows, align, extra){
+  const el=document.getElementById(id); let h='';
+  const pipe='<span class="p">|</span>';
+  rows.forEach(r=>{
+    h+='<span class="at">'+pipe;
+    if(r==='-'){
+      widths.forEach((w,i)=>{h+=`<span class="c d" style="width:${w}px;color:#c3a6ff;display:inline-flex"><span style="flex:1;overflow:hidden">${'-'.repeat(40)}</span>${align&&align[i]==='r'?':':''}</span>`+pipe;});
+    } else {
+      r.forEach((t,i)=>{h+=`<span class="c" style="width:${widths[i]}px;text-align:${align&&align[i]==='r'?'right':'left'};padding:0 ${'0.5ch'}">&nbsp;${t}&nbsp;</span>`+pipe;});
+    }
+    h+='</span>';
+  });
+  el.innerHTML=h+(extra||'');
+}
+tbl('t1',[190,230,100],[['書名','作者','評分'],'-',['原子習慣','James Clear','5'],['深度工作力','Cal Newport','4']]);
+tbl('t2',[130,130],[['項目','金額'],'-',['書','350'],['課程','1200'],['咖啡','150'],['合計','']],['l','r'],
+  '<span class="at" style="color:#ffd479;margin-top:6px">&lt;!-- TBLFM: @&gt;$2=sum(@I..@-1) --&gt;</span>');
+</script>
+</body></html>
