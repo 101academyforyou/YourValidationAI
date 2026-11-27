@@ -20,7 +20,8 @@
 | #16 | Style Settings | 主題細節自己調 | ✅ 完成 |
 | #17 | Spaced Repetition | 間隔複習，記得更牢 | ✅ 完成 |
 | #18 | PDF++ | 讀 PDF 做筆記 | ✅ 完成 |
-| #19 | Hover Editor | 懸浮視窗編輯 | 待製作 |
+| #19 | Hover Editor | 懸浮視窗編輯 | ✅ 完成 |
+| #20 | Tasks | 進階待辦管理 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
