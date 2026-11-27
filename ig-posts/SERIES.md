@@ -11,7 +11,8 @@
 | #07 | Iconize | 幫資料夾加上圖示，側邊欄變可愛 | ✅ 完成 |
 | #08 | Kanban | 用看板管理待辦和專案 | ✅ 完成 |
 | #09 | Advanced Tables | 表格輕鬆做，自動對齊 | ✅ 完成 |
-| #10 | Smart Connections | AI 幫你找相關筆記 | 待製作 |
+| #10 | Smart Connections | AI 幫你找相關筆記 | ✅ 完成 |
+| #11 | Outliner | 大綱整理更順手 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
