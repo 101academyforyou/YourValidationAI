@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:32px;line-height:1.75;padding:34px 40px}
+.code .t{color:#ffd479}
+.lbl{font-size:28px;font-weight:700;color:var(--pur);margin:0 0 12px 6px}
+.arrow{font-size:56px;text-align:center;color:var(--pur);margin:10px 0}
+.note{background:#fff;border-radius:28px;padding:32px 40px;box-shadow:0 12px 40px rgba(124,77,255,.15);font-size:32px;line-height:1.75;color:var(--ink)}
+.note h4{font-size:38px;margin-bottom:8px}
+.note .fill{background:var(--yel);border-radius:8px;padding:0 8px}
+.tbl{display:flex;flex-direction:column;gap:18px}
+.tbl .card{padding:26px 34px}
+.tbl code{font-family:'JetBrains Mono',monospace;font-size:28px;color:var(--pur);font-weight:700;display:block}
+.tbl p{font-size:34px;color:var(--ink);margin-top:6px}
+.tbl p span{color:var(--sub)}
+.modal{background:#fff;border-radius:28px;box-shadow:0 20px 50px rgba(42,33,64,.18);padding:34px 40px;border:3px solid #e3d8ff}
+.modal .q{font-size:34px;font-weight:700;margin-bottom:18px}
+.modal .in{border:3px solid var(--pur2);border-radius:16px;padding:16px 22px;font-size:34px}
+.modal .in::after{content:"|";color:var(--pur);margin-left:4px}
+.folders{display:flex;flex-direction:column;gap:20px}
+.folders .card{display:flex;align-items:center;gap:24px;padding:28px 36px}
+.folders .f{font-size:38px;font-weight:700;color:var(--ink);width:250px}
+.folders .to{font-size:40px;color:var(--pur)}
+.folders .tpl{font-size:34px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:24px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #04</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Templater</span><br>一鍵套用<br><span class="hl">萬用範本</span> 📋</h1>
+  <p style="margin-top:40px;font-size:44px">日期、標題自動填好<br>再也不用重打格式</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">範本可以直接抄</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>每次寫筆記<br>都在<span style="color:var(--pur)">重打一樣的格式</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📝 會議紀錄的標題、欄位每次重打</div>
+    <div class="card">⌨️ 日期還要自己查、自己輸入</div>
+    <div class="card">🧩 內建「範本」功能太陽春</div>
+  </div>
+  <div class="tip">💡 Templater 讓範本會<b>自己填內容</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>範本裡寫「指令」<br><span style="color:var(--pur)">套用時自動變內容</span></h2>
+  <div class="lbl">📋 範本</div>
+  <div class="code">
+    <span class="k"># </span><span class="t">&lt;% tp.file.title %&gt;</span><br>
+    建立日期：<span class="t">&lt;% tp.date.now("YYYY-MM-DD") %&gt;</span>
+  </div>
+  <div class="arrow">↓ 套用</div>
+  <div class="lbl">📄 自動變成</div>
+  <div class="note">
+    <h4># 週會紀錄</h4>
+    建立日期：<span class="fill">2026-11-27</span>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Cheatsheet -->
+<section class="s mid">
+  <span class="step">功能 01 · 收藏這頁 🔖</span>
+  <h2>新手必學<br><span style="color:var(--pur)">4 個指令</span></h2>
+  <div class="tbl">
+    <div class="card"><code>&lt;% tp.date.now("YYYY-MM-DD") %&gt;</code><p>📌 今天日期 <span>→ 2026-11-27</span></p></div>
+    <div class="card"><code>&lt;% tp.date.now("YYYY-MM-DD", 1) %&gt;</code><p>⏭️ 明天日期 <span>→ 2026-11-28</span></p></div>
+    <div class="card"><code>&lt;% tp.file.title %&gt;</code><p>🏷️ 這篇筆記的標題</p></div>
+    <div class="card"><code>&lt;% tp.file.cursor() %&gt;</code><p>👆 套用後游標停在這裡，直接開寫</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Prompt -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>跳出問題<br><span style="color:var(--pur)">填完自動寫進筆記</span></h2>
+  <div class="code" style="font-size:30px">心情：<span class="t">&lt;% tp.system.prompt("今天心情如何？") %&gt;</span></div>
+  <div class="arrow">↓ 套用時跳出</div>
+  <div class="modal"><div class="q">今天心情如何？</div><div class="in">很棒，完成了好多事 ✨</div></div>
+  <div class="tip">✨ 做成「每日日記範本」，每天回答幾個問題<br><b>日記就寫完了</b>，超適合懶人 😆</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Folder templates -->
+<section class="s mid">
+  <span class="step">功能 03 ⭐ 超省時</span>
+  <h2>資料夾範本<br><span style="color:var(--pur)">新增筆記自動套用</span></h2>
+  <div class="folders">
+    <div class="card"><span class="f">📁 會議</span><span class="to">→</span><span class="tpl">會議紀錄範本</span></div>
+    <div class="card"><span class="f">📁 讀書筆記</span><span class="to">→</span><span class="tpl">書摘範本</span></div>
+    <div class="card"><span class="f">📁 日記</span><span class="to">→</span><span class="tpl">每日日記範本</span></div>
+  </div>
+  <div class="tip">💡 在「會議」資料夾新增筆記，<br>會議格式<b>自動就位</b>，連選範本都省了！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step" style="margin-top:-30px">安裝 + 設定</span>
+  <h2>5 步驟<br><span style="color:var(--pur)">做出第一個範本</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Templater</b><small>作者 SilentVoid → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>新增一個資料夾，例如「<b>範本</b>」</p></div>
+    <div class="card"><div class="num">3</div><p>Templater 設定 → <b>Template folder location</b><small>選剛剛的「範本」資料夾</small></p></div>
+    <div class="card"><div class="num">4</div><p>在資料夾裡新增筆記，寫好你的範本</p></div>
+    <div class="card"><div class="num">5</div><p>開新筆記，按 <kbd>Alt</kbd> + <kbd>E</kbd> 選範本 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">📁 想用資料夾範本：設定裡開啟 <b>Trigger Templater on new file creation</b>，再到 <b>Folder templates</b> 指定</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">做一次範本<br>之後天天省時間 ⏱️</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Omnisearch 超強搜尋 🔍</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>指令表</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想要的範本</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
