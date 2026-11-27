@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.board{display:flex;gap:18px}
+.lane{flex:1;background:#ece6ff;border-radius:26px;padding:20px 16px;display:flex;flex-direction:column;gap:14px;min-height:520px}
+.lane h5{font-size:30px;color:var(--ink);display:flex;justify-content:space-between;align-items:center;padding:0 6px 4px}
+.lane h5 span{font-size:24px;background:#fff;color:var(--pur);border-radius:999px;padding:2px 14px}
+.kc{background:#fff;border-radius:18px;padding:18px 18px;font-size:28px;color:var(--ink);line-height:1.45;box-shadow:0 4px 14px rgba(124,77,255,.10)}
+.kc.done{color:#a9a3bd;text-decoration:line-through}
+.kc.drag{transform:rotate(-4deg);box-shadow:0 18px 34px rgba(124,77,255,.35);outline:4px solid var(--pur2)}
+.kc.ghost{background:transparent;border:3px dashed var(--pur2);box-shadow:none;color:transparent}
+.kc .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.kc .meta i{font-style:normal;font-size:22px;padding:3px 10px;border-radius:10px;font-weight:700}
+.m-link{background:#efe8ff;color:var(--pur)}
+.m-tag{background:var(--pink);color:#c2255c}
+.m-date{background:var(--mint);color:#2b8a3e}
+.big-card{background:#fff;border-radius:32px;padding:40px 44px;box-shadow:0 12px 40px rgba(124,77,255,.15);font-size:40px;color:var(--ink);font-weight:700}
+.big-card .meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.big-card .meta i{font-style:normal;font-size:30px;padding:8px 18px;border-radius:14px}
+.legend{display:flex;flex-direction:column;gap:18px;margin-top:30px}
+.legend .card{display:flex;align-items:center;gap:22px;padding:24px 32px;font-size:34px;color:var(--ink)}
+.legend code{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:32px;padding:4px 14px;border-radius:12px}
+.code{font-size:32px;line-height:1.75;padding:32px 40px}
+.code .h{color:#ffd479}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:24px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #08</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Kanban</span><br>用看板<br><span class="hl">管理待辦</span> 📌</h1>
+  <p style="margin-top:40px;font-size:44px">做到哪裡<br>一眼就看懂</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">建立教學在最後</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>待辦清單<br><span style="color:var(--pur)">越列越長</span> 😵‍💫</h2>
+  <div class="pain">
+    <div class="card">📜 一長串待辦，看了就不想做</div>
+    <div class="card">🤔 哪些做到一半？完全搞不清楚</div>
+    <div class="card">🗂️ 好幾個專案混在一起，一團亂</div>
+  </div>
+  <div class="tip">💡 Kanban 把待辦變成<b>看得見的進度</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>待辦分成 3 欄<br><span style="color:var(--pur)">進度一目了然</span></h2>
+  <div class="board">
+    <div class="lane"><h5>📝 待辦 <span>3</span></h5>
+      <div class="kc">剪輯 Reels 影片</div><div class="kc">回覆留言</div><div class="kc">規劃下週貼文</div></div>
+    <div class="lane"><h5>🔥 進行中 <span>2</span></h5>
+      <div class="kc">做外掛 #08 圖卡</div><div class="kc">錄製線上課程</div></div>
+    <div class="lane"><h5>✅ 完成 <span>2</span></h5>
+      <div class="kc done">外掛 #07 發文</div><div class="kc done">更新個人簡介</div></div>
+  </div>
+  <div class="tip">✨ 待辦 → 進行中 → 完成，<b>做到哪一看就知道</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Drag -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>拖拉卡片<br><span style="color:var(--pur)">就能換狀態</span> 👆</h2>
+  <div class="board">
+    <div class="lane"><h5>📝 待辦</h5>
+      <div class="kc">回覆留言</div><div class="kc">規劃下週貼文</div></div>
+    <div class="lane"><h5>🔥 進行中</h5>
+      <div class="kc ghost">.</div><div class="kc">錄製線上課程</div></div>
+    <div class="lane"><h5>✅ 完成</h5>
+      <div class="kc drag">做外掛 #08 圖卡 ✋</div><div class="kc done">外掛 #07 發文</div></div>
+  </div>
+  <div class="tip">🎉 做完就把卡片拖到「完成」，<br>這種<b>成就感</b>會讓你越做越起勁！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Card details -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>卡片可以加<br><span style="color:var(--pur)">連結、標籤、日期</span></h2>
+  <div class="big-card">錄製線上課程第一堂
+    <div class="meta"><i class="m-link">🔗 課程大綱</i><i class="m-tag">#課程</i><i class="m-date">⏰ 11/30</i></div>
+  </div>
+  <div class="legend">
+    <div class="card"><code class="m-link">[[ ]]</code>連到相關筆記，點一下就打開</div>
+    <div class="card"><code class="m-tag">#</code>加標籤，分類更清楚</div>
+    <div class="card"><code class="m-date">@</code>叫出日曆，設定截止日</div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Markdown -->
+<section class="s mid">
+  <span class="step">功能 03 · 冷知識</span>
+  <h2>看板其實是<br><span style="color:var(--pur)">一篇 Markdown 筆記</span></h2>
+  <div class="code">
+    <span class="h">## 📝 待辦</span><br>
+    <span class="k">- [ ]</span> 剪輯 Reels 影片<br>
+    <span class="k">- [ ]</span> 回覆留言<br><br>
+    <span class="h">## 🔥 進行中</span><br>
+    <span class="k">- [ ]</span> 做外掛 #08 圖卡<br><br>
+    <span class="h">## ✅ 完成</span><br>
+    <span class="k">- [x]</span> 外掛 #07 發文
+  </div>
+  <div class="tip">💡 <b>## 標題 = 欄位，清單 = 卡片</b><br>就算不用外掛，檔案一樣看得懂、不怕被綁住</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 建立看板</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">做出第一個看板</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Kanban</b><small>作者 mgmeyers → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在資料夾上按右鍵<small>選「New kanban board」</small></p></div>
+    <div class="card"><div class="num">3</div><p>新增欄位：待辦、進行中、完成</p></div>
+    <div class="card"><div class="num">4</div><p>在欄位裡新增卡片，開始拖拉 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:28px;font-size:32px">💡 「完成」欄可以開啟 <b>Mark cards in this list as complete</b>，<br>卡片拖進去就自動打勾 ✅</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">待辦不再是負擔<br>而是看得見的進度 📌</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Advanced Tables 表格輕鬆做 📐</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來做</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想管理什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
