@@ -22,7 +22,8 @@
 | #18 | PDF++ | 讀 PDF 做筆記 | ✅ 完成 |
 | #19 | Hover Editor | 懸浮視窗編輯 | ✅ 完成 |
 | #20 | Tasks | 進階待辦管理 | ✅ 完成 |
-| #21 | Natural Language Dates | 打「明天」自動變日期 | 待製作 |
+| #21 | Natural Language Dates | 用說的輸入日期 | ✅ 完成 |
+| #22 | Auto Link Title | 貼網址自動抓標題 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
