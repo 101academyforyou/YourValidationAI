@@ -15,7 +15,8 @@
 | #11 | Outliner | 大綱整理更順手 | ✅ 完成 |
 | #12 | Homepage | 打開 Obsidian 就是你的首頁 | ✅ 完成 |
 | #13 | Commander | 自訂快捷按鈕 | ✅ 完成 |
-| #14 | Remotely Save | 免費同步筆記 | 待製作 |
+| #14 | Remotely Save | 免費同步筆記 | ✅ 完成 |
+| #15 | Linter | 一鍵整理筆記格式 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

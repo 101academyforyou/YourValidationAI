@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.dia{position:relative;height:520px;background:#fff;border-radius:32px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+.dev{position:absolute;text-align:center;font-size:30px;font-weight:700;color:var(--ink)}
+.dev .e{font-size:96px;line-height:1.35;margin-bottom:6px}
+.cloud{position:absolute;left:50%;top:40px;transform:translateX(-50%);text-align:center;font-size:30px;font-weight:700;color:var(--pur)}
+.cloud .e{font-size:120px;line-height:1.1}
+.dia svg{position:absolute;inset:0}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.svc .card{padding:28px 30px;display:flex;align-items:center;gap:20px}
+.svc .e{font-size:52px}
+.svc b{display:block;font-size:34px;color:var(--ink)}
+.svc small{display:block;font-size:26px;color:var(--sub)}
+.free{font-size:22px;font-weight:900;background:var(--mint);color:#2b8a3e;padding:3px 12px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.pro{font-size:22px;font-weight:900;background:var(--yel);color:#a86200;padding:3px 12px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.opts{display:flex;flex-direction:column;gap:20px}
+.opts .card{display:flex;align-items:center;gap:24px;padding:28px 34px}
+.opts .ico{width:84px;height:84px;font-size:44px;border-radius:24px}
+.opts p{font-size:34px;color:var(--ink);line-height:1.5}
+.opts small{display:block;font-size:28px;color:var(--sub)}
+.cmp{display:flex;gap:22px}
+.cmp .card{flex:1;padding:32px 28px}
+.cmp h3{font-size:36px;margin-bottom:4px}
+.cmp .sub{font-size:28px;font-weight:700;margin-bottom:16px}
+.cmp li{font-size:29px;list-style:none;line-height:1.6;color:var(--ink);margin-bottom:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #14</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Remotely Save</span><br>電腦手機<br><span class="hl">免費同步</span> ☁️</h1>
+  <p style="margin-top:40px;font-size:44px">用你自己的雲端<br>筆記隨身帶著走</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">跟官方同步比一比</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>電腦寫的筆記<br><span style="color:var(--pur)">手機上看不到</span> 📵</h2>
+  <div class="pain">
+    <div class="card">💻 筆記只存在電腦裡，出門就沒了</div>
+    <div class="card">💸 官方同步服務要另外付費</div>
+    <div class="card">📱 Windows + Android 不能用 iCloud</div>
+  </div>
+  <div class="tip">💡 Remotely Save 用<b>你現有的雲端</b>就能同步！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>透過雲端<br><span style="color:var(--pur)">每台裝置都一樣</span></h2>
+  <div class="dia">
+    <svg viewBox="0 0 912 520"><g stroke="#a88bff" stroke-width="5" stroke-dasharray="14 12" fill="none" stroke-linecap="round">
+      <path d="M370 250 L190 330"/><path d="M542 250 L722 330"/><path d="M456 255 L456 330"/></g></svg>
+    <div class="cloud"><div class="e">☁️</div>你的雲端空間</div>
+    <div class="dev" style="left:60px;top:330px"><div class="e">💻</div>筆電</div>
+    <div class="dev" style="left:396px;top:330px"><div class="e">📱</div>手機</div>
+    <div class="dev" style="right:40px;top:330px"><div class="e">🖥️</div>公司電腦</div>
+  </div>
+  <div class="tip">✨ 在電腦寫完，手機打開就看得到，<b>雙向同步</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Services -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>支援多種雲端<br><span style="color:var(--pur)">挑你有在用的</span></h2>
+  <div class="svc">
+    <div class="card"><span class="e">📦</span><div><b>Dropbox<span class="free">免費</span></b><small>設定最簡單</small></div></div>
+    <div class="card"><span class="e">🪟</span><div><b>OneDrive<span class="free">免費</span></b><small>Office 用戶首選</small></div></div>
+    <div class="card"><span class="e">🗄️</span><div><b>WebDAV<span class="free">免費</span></b><small>NAS、自架雲端</small></div></div>
+    <div class="card"><span class="e">🪣</span><div><b>S3<span class="free">免費</span></b><small>進階玩家用</small></div></div>
+  </div>
+  <div class="tip">💡 Google Drive 等部分服務屬於<b>付費 PRO 功能</b>，<br>新手推薦先用 <b>Dropbox</b> 免費版開始</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Options -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自動同步<br><span style="color:var(--pur)">還能加密保護</span></h2>
+  <div class="opts">
+    <div class="card"><div class="ico" style="background:var(--mint)">⏱️</div><p><b>定時自動同步</b><small>例如每 5 分鐘同步一次</small></p></div>
+    <div class="card"><div class="ico" style="background:#e3d8ff">🚀</div><p><b>打開 Obsidian 就同步</b><small>一開機就是最新版</small></p></div>
+    <div class="card"><div class="ico" style="background:var(--yel)">🔄</div><p><b>側邊欄同步按鈕</b><small>想同步時手動按一下</small></p></div>
+    <div class="card"><div class="ico" style="background:var(--pink)">🔒</div><p><b>設定密碼加密</b><small>雲端上的檔案別人看不懂</small></p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">常見問題</span>
+  <h2>跟官方 Obsidian Sync<br><span style="color:var(--pur)">怎麼選？</span></h2>
+  <div class="cmp">
+    <div class="card"><h3>💎 Obsidian Sync</h3><div class="sub" style="color:var(--sub)">官方付費服務</div><ul>
+      <li>✅ 開了就能用</li><li>✅ 有版本紀錄</li><li>✅ 支持官方開發</li><li>💸 需要月費</li></ul></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><h3>☁️ Remotely Save</h3><div class="sub" style="color:var(--pur)">免費社群外掛</div><ul>
+      <li>✅ 外掛免費</li><li>✅ 用自己的雲端</li><li>✅ 可加密</li><li>🛠️ 要自己設定</li></ul></div>
+  </div>
+  <div class="tip">💡 想<b>省心</b>選官方；想<b>省錢</b>、願意花 10 分鐘設定，<br>就選 Remotely Save！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step" style="margin-top:-30px">設定教學（以 Dropbox 為例）</span>
+  <h2 style="margin-bottom:26px">5 步驟<br><span style="color:var(--pur)">完成同步</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Remotely Save</b><small>作者 fyears → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定 → Remotely Save → 選 <b>Dropbox</b></p></div>
+    <div class="card"><div class="num">3</div><p>按 <b>Auth</b>，登入 Dropbox 並允許</p></div>
+    <div class="card"><div class="num">4</div><p>按側邊欄的同步按鈕，上傳筆記</p></div>
+    <div class="card"><div class="num">5</div><p>手機裝外掛、連同一個帳號，<b>同步</b> 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 第一次同步前<b>先備份筆記</b>；<br>不要同時開 iCloud 等其他同步，避免檔案衝突</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記跟著你走<br>靈感不再漏接 ☁️</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Linter 一鍵整理筆記格式 🧹</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>設定教學</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用什麼同步</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
