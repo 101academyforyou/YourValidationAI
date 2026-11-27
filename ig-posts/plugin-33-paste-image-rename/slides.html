@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:29px;line-height:1.7;padding:26px 34px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .t{color:#ffd479}.code .g{color:#8ce99a}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.files{background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:16px 22px}
+.files .f{display:flex;align-items:center;gap:14px;font-family:'JetBrains Mono','Noto Sans TC',monospace;font-size:25px;color:var(--ink);padding:11px 8px;border-bottom:2px solid #f6f2ff}
+.files .f:last-child{border-bottom:0}
+.files.bad .f{color:#8a84a0}
+.modal{background:#fff;border-radius:26px;box-shadow:0 24px 60px rgba(42,33,64,.25);border:3px solid #e3d8ff;padding:30px 34px}
+.modal .q{font-size:30px;font-weight:700;color:var(--ink);margin-bottom:16px}
+.modal .prev{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.modal .img{width:150px;height:96px;border-radius:12px;background:linear-gradient(135deg,#d0bfff,#a5d8ff);flex:none}
+.modal .old{font-family:'JetBrains Mono',monospace;font-size:22px;color:#a9a3bd;text-decoration:line-through}
+.modal .in{border:3px solid var(--pur2);border-radius:14px;padding:14px 20px;font-size:30px;font-family:'JetBrains Mono','Noto Sans TC',monospace}
+.modal .in::after{content:"|";color:var(--pur)}
+.modal .btn{display:inline-block;margin-top:18px;background:var(--pur);color:#fff;font-weight:700;font-size:28px;padding:12px 28px;border-radius:14px}
+.ex{display:flex;flex-direction:column;gap:14px}
+.ex .card{display:flex;align-items:center;gap:16px;padding:20px 28px;font-size:28px;color:var(--ink)}
+.ex code{font-family:'JetBrains Mono','Noto Sans TC',monospace;font-size:26px;color:var(--pur);font-weight:700}
+.ex .ar{color:var(--pur2)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #33</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Paste Image Rename</span><br>貼上圖片<br><span class="hl">自動取好名字</span> 🏷️</h1>
+  <p style="margin-top:36px;font-size:44px">告別一堆<br>Pasted image 亂碼</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">附件資料夾大整理</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>附件資料夾裡<br><span style="color:var(--pur)">全是看不懂的檔名</span> 😵</h2>
+  <div class="files bad">
+    <div class="f">🖼️ Pasted image 20261127153012.png</div>
+    <div class="f">🖼️ Pasted image 20261127153544.png</div>
+    <div class="f">🖼️ Pasted image 20261127160218.png</div>
+    <div class="f">🖼️ Pasted image 20261127161901.png</div>
+  </div>
+  <div class="tip" style="margin-top:28px">😩 想找某張截圖，只能<b>一張一張點開看</b>…</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>同樣是貼圖片<br><span style="color:var(--pur)">檔名差很多</span></h2>
+  <div class="lbl" style="color:var(--sub)">😵 沒裝外掛</div>
+  <div class="files bad">
+    <div class="f">🖼️ Pasted image 20261127153012.png</div>
+    <div class="f">🖼️ Pasted image 20261127153544.png</div>
+  </div>
+  <div class="arrow">↓</div>
+  <div class="lbl" style="color:var(--pur)">😍 裝了 Paste Image Rename</div>
+  <div class="files">
+    <div class="f">🖼️ 原子習慣-四大法則.png</div>
+    <div class="f">🖼️ IG經營-粉絲成長圖.png</div>
+  </div>
+  <div class="tip">✨ 一看檔名就知道<b>是哪篇筆記的哪張圖</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Modal -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用</span>
+  <h2>貼上圖片時<br><span style="color:var(--pur)">馬上幫它取名</span></h2>
+  <div class="modal">
+    <div class="q">🏷️ 幫這張圖片取個名字</div>
+    <div class="prev"><div class="img"></div><div class="old">Pasted image 20261127153012.png</div></div>
+    <div class="in">原子習慣-四大法則</div>
+    <span class="btn">確定 ↵</span>
+  </div>
+  <div class="tip">💡 按 <kbd>Ctrl/⌘</kbd>+<kbd>V</kbd> 貼上截圖，<br>跳出視窗輸入名字，按 <kbd>Enter</kbd> 就完成</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Pattern -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>設定命名規則<br><span style="color:var(--pur)">連打字都省了</span></h2>
+  <div class="code">命名規則：<span class="t">{{fileName}}</span></div>
+  <div class="arrow">↓ 在「原子習慣」筆記貼上圖片</div>
+  <div class="ex">
+    <div class="card">第 1 張<span class="ar">→</span><code>原子習慣.png</code></div>
+    <div class="card">第 2 張<span class="ar">→</span><code>原子習慣-1.png</code></div>
+    <div class="card">第 3 張<span class="ar">→</span><code>原子習慣-2.png</code></div>
+  </div>
+  <div class="tip">✨ 自動用<b>筆記名稱</b>命名，重複的會自動加編號</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Batch -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>舊筆記的圖片<br><span style="color:var(--pur)">一次全部改名</span></h2>
+  <div class="card" style="padding:28px 34px;font-size:32px;color:var(--ink);text-align:center"><kbd>Ctrl/⌘</kbd>+<kbd>P</kbd> 搜尋<br><b style="color:var(--pur)">Batch rename</b> 批次改名</div>
+  <div class="arrow">↓</div>
+  <div class="files">
+    <div class="f">🖼️ 讀書心得.png</div>
+    <div class="f">🖼️ 讀書心得-1.png</div>
+    <div class="f">🖼️ 讀書心得-2.png</div>
+  </div>
+  <div class="tip">🔗 改名後，筆記裡的<b>圖片連結也會自動更新</b>，不會壞掉</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">圖片從此有名字</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Paste image rename</b><small>作者 Reorx → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>截圖後，在筆記按 <kbd>Ctrl/⌘</kbd>+<kbd>V</kbd></p></div>
+    <div class="card"><div class="num">3</div><p>在跳出的視窗<b>輸入名字</b></p></div>
+    <div class="card"><div class="num">4</div><p>按 <kbd>Enter</kbd>，圖片命名完成 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 再到 設定 → 檔案與連結，<br>把<b>新附件的位置</b>設成「附件」資料夾，更整齊！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每張圖都有名字<br>找起來不再頭痛 🏷️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Importer<br>從 Notion、Evernote 搬家 🚚</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都貼什麼圖</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

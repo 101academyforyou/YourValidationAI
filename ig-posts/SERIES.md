@@ -34,7 +34,8 @@
 | #30 | Advanced Slides | 筆記變簡報 | ✅ 完成 |
 | #31 | Text Extractor | 圖片文字一鍵擷取 | ✅ 完成 |
 | #32 | Image Toolkit | 點圖放大、旋轉 | ✅ 完成 |
-| #33 | Paste Image Rename | 貼上圖片自動命名 | 待製作 |
+| #33 | Paste Image Rename | 貼上圖片自動命名 | ✅ 完成 |
+| #34 | Importer | 從 Notion、Evernote 搬家 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
