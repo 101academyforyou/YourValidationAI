@@ -42,7 +42,8 @@
 | #38 | Heatmap Calendar | 習慣打卡熱力圖 | ✅ 完成 |
 | #39 | Quiet Outline | 更好用的文章大綱 | ✅ 完成 |
 | #40 | Various Complements | 打字自動補全 | ✅ 完成 |
-| #41 | Typewriter Mode | 打字機模式專心寫作 | 待製作 |
+| #41 | Typewriter Mode | 打字機模式專心寫作 | ✅ 完成 |
+| #42 | Better Word Count | 字數統計更清楚 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
