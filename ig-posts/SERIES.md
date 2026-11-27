@@ -31,7 +31,8 @@
 | #27 | Periodic Notes | 週記、月記 | ✅ 完成 |
 | #28 | Day Planner | 時間區塊規劃 | ✅ 完成 |
 | #29 | Editing Toolbar | 編輯工具列 | ✅ 完成 |
-| #30 | 特別篇 | 新手必裝外掛 TOP 10 | 待製作 |
+| #30 | Advanced Slides | 筆記變簡報 | ✅ 完成 |
+| #31 | Text Extractor | 圖片文字一鍵擷取 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

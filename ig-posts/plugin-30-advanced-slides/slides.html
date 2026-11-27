@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:29px;line-height:1.7;padding:26px 34px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .h{color:#ffd479}.code .sep{color:#ff8787;font-weight:700}.code .n{color:#8ce99a}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.deck{display:flex;gap:16px}
+.sl{flex:1;aspect-ratio:16/9;border-radius:16px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:12px;box-shadow:0 10px 26px rgba(42,33,64,.18)}
+.sl b{font-size:28px;line-height:1.3}
+.sl small{font-size:18px;opacity:.8;margin-top:6px;line-height:1.4}
+.big{aspect-ratio:16/9;border-radius:24px;display:flex;flex-direction:column;justify-content:center;padding:40px 56px;box-shadow:0 14px 40px rgba(42,33,64,.2)}
+.big h4{font-size:52px;margin-bottom:18px}
+.big li{font-size:32px;line-height:1.7;list-style:none}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.themes .sl{aspect-ratio:16/10}
+.themes p{font-size:26px;color:var(--ink);font-weight:700;text-align:center;margin-top:10px}
+.feat{display:flex;flex-direction:column;gap:18px}
+.feat .card{padding:26px 32px}
+.feat h4{font-size:34px;color:var(--ink);margin-bottom:6px}
+.feat p{font-size:29px}
+.feat code{font-family:'JetBrains Mono',monospace;font-size:27px;color:var(--pur);background:#f3efff;padding:2px 10px;border-radius:8px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.sl b,.sl small,.big h4,.big li{color:inherit}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #30</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Advanced Slides</span><br>筆記直接<br><span class="hl">變成簡報</span> 🎞️</h1>
+  <p style="margin-top:40px;font-size:44px">不用開 PowerPoint<br>寫完筆記就能上台</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">一個符號就分頁</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>內容都在筆記裡<br>還要<span style="color:var(--pur)">重做一份簡報</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📋 把筆記一段段複製到 PowerPoint</div>
+    <div class="card">🎨 光是排版、對齊就花一個晚上</div>
+    <div class="card">🔄 筆記改了，簡報又要跟著改</div>
+  </div>
+  <div class="tip">💡 Advanced Slides：<b>筆記就是簡報</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>用 <span style="color:var(--pur);font-family:'JetBrains Mono',monospace">---</span><br>把筆記切成一頁頁</h2>
+  <div class="code"><span class="h"># Obsidian 入門</span>
+從零開始的筆記術
+<span class="sep">---</span>
+<span class="h">## 為什麼要用？</span>
+- 筆記存在自己電腦
+- 雙向連結
+<span class="sep">---</span>
+<span class="h">## 謝謝大家！</span></div>
+  <div class="arrow">↓</div>
+  <div class="deck">
+    <div class="sl" style="background:#2a2140;color:#fff"><b>Obsidian 入門</b><small>從零開始的筆記術</small></div>
+    <div class="sl" style="background:#2a2140;color:#fff"><b>為什麼要用？</b><small>• 筆記存在自己電腦<br>• 雙向連結</small></div>
+    <div class="sl" style="background:#2a2140;color:#fff"><b>謝謝大家！</b></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Preview -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>邊寫邊預覽<br><span style="color:var(--pur)">改了馬上看到</span></h2>
+  <div class="big" style="background:linear-gradient(135deg,#2a2140,#4c3a8a);color:#fff">
+    <h4>為什麼要用 Obsidian？</h4>
+    <ul><li>💾 筆記存在自己電腦</li><li>🔗 雙向連結，像大腦一樣</li><li>🧩 上千款外掛</li></ul>
+  </div>
+  <div class="tip">✨ 旁邊開一個<b>簡報預覽視窗</b>，<br>筆記一改，投影片<b>立刻更新</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Themes -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>換個主題<br><span style="color:var(--pur)">風格瞬間不同</span></h2>
+  <div class="themes">
+    <div><div class="sl" style="background:#191919;color:#fff"><b>深色</b><small>專業簡約</small></div><p>black</p></div>
+    <div><div class="sl" style="background:#fff;color:#222;border:2px solid #eee"><b>淺色</b><small>乾淨明亮</small></div><p>white</p></div>
+    <div><div class="sl" style="background:#fdf6e3;color:#657b83"><b>柔和</b><small>溫暖好讀</small></div><p>solarized</p></div>
+    <div><div class="sl" style="background:#002b36;color:#93a1a1"><b>夜空</b><small>沉穩大氣</small></div><p>night</p></div>
+  </div>
+  <div class="tip">💡 在筆記屬性加上 <b>theme: black</b>，就能換主題</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 More -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>上台報告<br><span style="color:var(--pur)">需要的都有</span></h2>
+  <div class="feat">
+    <div class="card"><h4>🗣️ 講者備註</h4><p>在投影片下方寫 <code>note:</code>，只有你看得到</p></div>
+    <div class="card"><h4>🌐 用瀏覽器全螢幕播放</h4><p>接上投影機，按方向鍵換頁</p></div>
+    <div class="card"><h4>📤 匯出成 HTML</h4><p>傳給別人，用瀏覽器打開就能看</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">做出第一份簡報</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Advanced Slides</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>寫一篇筆記，用 <b>---</b> 分頁</p></div>
+    <div class="card"><div class="num">3</div><p><kbd>Ctrl/⌘</kbd>+<kbd>P</kbd> 搜尋<small>「Advanced Slides: Show Slide Preview」</small></p></div>
+    <div class="card"><div class="num">4</div><p>預覽視窗出現，開始報告 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 Obsidian 內建也有簡報功能，<br>Advanced Slides <b>主題更多、功能更完整</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫完筆記<br>簡報也好了 🎞️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Text Extractor<br>圖片文字一鍵擷取 📸</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來做</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常做什麼簡報</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
