@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.search{background:#fff;border-radius:36px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.bar{display:flex;align-items:center;gap:18px;padding:28px 34px;border-bottom:2px solid #f0ebff;font-size:36px;font-weight:700}
+.bar .cur::after{content:"|";color:var(--pur);font-weight:400;margin-left:2px}
+.res{padding:24px 34px;border-bottom:2px solid #f6f2ff}
+.res:last-child{border-bottom:0}
+.res.on{background:#f3efff}
+.res h5{font-size:32px;color:var(--ink);display:flex;justify-content:space-between;align-items:center}
+.res h5 span{font-size:22px;color:var(--pur);background:#e9e1ff;padding:4px 12px;border-radius:10px}
+.res p{font-size:27px;color:var(--sub);line-height:1.55;margin-top:6px}
+mark{background:var(--yel);color:var(--ink);font-weight:700;border-radius:6px;padding:0 4px}
+.vs{display:flex;flex-direction:column;gap:20px}
+.vs .card{padding:30px 38px}
+.vs .h{font-size:28px;font-weight:700;color:var(--sub);margin-bottom:10px}
+.vs .r{font-size:36px;color:var(--ink)}
+.files{display:flex;gap:22px;justify-content:center;margin:10px 0 0}
+.files .card{flex:1;text-align:center;padding:34px 20px}
+.files .e{font-size:76px}
+.files b{display:block;font-size:34px;margin-top:8px}
+.tips{display:flex;flex-direction:column;gap:20px}
+.tips .card{padding:28px 36px}
+.tips code{font-family:'JetBrains Mono',monospace;font-size:32px;font-weight:700;color:var(--pur);background:#f3efff;padding:4px 14px;border-radius:12px}
+.tips p{font-size:34px;color:var(--ink);margin-top:12px}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:24px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #05</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Omnisearch</span><br>比內建更強的<br><span class="hl">筆記搜尋</span> 🔍</h1>
+  <p style="margin-top:40px;font-size:44px">筆記再多<br>也能秒找到</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">搜尋小技巧必收</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>明明寫過<br>卻<span style="color:var(--pur)">怎麼搜都搜不到</span> 😤</h2>
+  <div class="pain">
+    <div class="card">⌨️ 打錯一個字，結果就是零</div>
+    <div class="card">📜 結果一大串，不知道哪篇最相關</div>
+    <div class="card">📎 PDF、圖片裡的字完全搜不到</div>
+  </div>
+  <div class="tip">💡 Omnisearch 一次解決！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>最相關的筆記<br><span style="color:var(--pur)">排在最前面</span></h2>
+  <div class="search">
+    <div class="bar">🔍 <span class="cur">晨間習慣</span></div>
+    <div class="res on"><h5>📄 晨間例行 <span>最相關</span></h5><p>我的<mark>晨間習慣</mark>：起床先喝水、寫晨間日記…</p></div>
+    <div class="res"><h5>📄 原子習慣 讀書筆記</h5><p>建立<mark>習慣</mark>的第一步：從<mark>晨間</mark>五分鐘開始…</p></div>
+    <div class="res"><h5>📄 2026-11-20</h5><p>今天的<mark>晨間</mark>日記寫得特別順…</p></div>
+  </div>
+  <div class="tip">✨ 每筆結果都有<b>重點預覽</b>，不用點開就知道是不是這篇</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Typo -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>打錯字<br><span style="color:var(--pur)">也找得到</span> 🙌</h2>
+  <div class="vs">
+    <div class="card"><div class="h">😵 內建搜尋</div><div class="r">搜「<b>obsidain</b>」→ 找不到任何結果</div></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><div class="h" style="color:var(--pur)">😍 Omnisearch</div><div class="r">搜「<b>obsidain</b>」→ 照樣找到<br><mark>Obsidian</mark> 相關筆記</div></div>
+  </div>
+  <div class="tip">💡 只記得大概的字？<b>先打再說</b>，<br>它會幫你猜你要找的是什麼</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Files -->
+<section class="s mid">
+  <span class="step">功能 02 ⭐ 超實用</span>
+  <h2>連 PDF、圖片<br><span style="color:var(--pur)">裡的字都能搜</span></h2>
+  <div class="files">
+    <div class="card"><div class="e">📄</div><b>PDF 講義</b></div>
+    <div class="card"><div class="e">🖼️</div><b>截圖照片</b></div>
+    <div class="card"><div class="e">📝</div><b>筆記內文</b></div>
+  </div>
+  <div class="tip">📸 拍下的白板、講義截圖，裡面的文字也能被搜到！<br><span style="font-size:30px;color:var(--sub)">需另外安裝 <b>Text Extractor</b> 外掛</span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Tips -->
+<section class="s mid">
+  <span class="step">收藏這頁 🔖</span>
+  <h2>3 個<span style="color:var(--pur)">搜尋小技巧</span></h2>
+  <div class="tips">
+    <div class="card"><code>"原子習慣"</code><p>加<b>引號</b>：只找完全一樣的詞</p></div>
+    <div class="card"><code>習慣 -運動</code><p>加<b>減號</b>：排除不想看到的字</p></div>
+    <div class="card"><p style="margin-top:0"><kbd>↑</kbd> <kbd>↓</kbd> 選結果，<kbd>Enter</kbd> 直接打開</p><p>全程不用碰滑鼠 🖱️❌</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">設好專屬搜尋鍵</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Omnisearch</b><small>作者 scambier → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定 → <b>快捷鍵</b>，搜尋 Omnisearch</p></div>
+    <div class="card"><div class="num">3</div><p>幫「<b>Vault search</b>」設一組快捷鍵<small>例如 Ctrl/⌘ + Shift + O</small></p></div>
+    <div class="card"><div class="num">4</div><p>按快捷鍵，開始搜尋 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 中文筆記很多？可以加裝 <b>cm-chs-patch</b> 外掛，<br>幫中文斷詞，搜尋更準確</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記寫得多<br>更要找得到 🔍</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Dataview 自動整理清單 📊</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>搜尋技巧</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有幾篇筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
