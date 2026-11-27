@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.ol{background:#fff;border-radius:28px;padding:26px 30px;box-shadow:0 12px 40px rgba(124,77,255,.15)}
+.it{position:relative;font-size:32px;color:var(--ink);line-height:1.5;padding:7px 0 7px 34px}
+.it::before{content:"";position:absolute;left:6px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--pur)}
+.it.f::before{width:0;height:0;border-radius:0;background:none;border-left:13px solid var(--pur);border-top:8px solid transparent;border-bottom:8px solid transparent;top:22px;left:7px}
+.it.f::after{content:"⋯";color:var(--sub);margin-left:10px}
+.kids{margin-left:12px;padding-left:28px;border-left:3px solid #ddd2ff}
+.hl-row{background:#f3efff;border-radius:16px;outline:3px solid var(--pur2)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.ba{display:flex;gap:20px}
+.ba>div{flex:1}
+.ba .ol{padding:20px 22px}
+.ba .it{font-size:28px}
+.keyline{display:flex;justify-content:center;align-items:center;gap:10px;margin:22px 0;font-size:34px;color:var(--ink);font-weight:700}
+.ktbl{display:flex;flex-direction:column;gap:16px}
+.ktbl .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.ktbl .k{flex:none;width:420px;display:flex;gap:8px;align-items:center;font-size:30px}
+.ktbl kbd{font-size:28px;padding:3px 12px}
+.ktbl p{font-size:32px;color:var(--ink)}
+.uses{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.uses span{background:#fff;border-radius:999px;padding:12px 24px;font-size:30px;font-weight:700;color:var(--ink);box-shadow:0 6px 20px rgba(124,77,255,.12)}
+.steps{display:flex;flex-direction:column;gap:20px}
+.steps .card{display:flex;align-items:center;gap:28px;padding:24px 36px}
+.num{flex:none;width:64px;height:64px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:36px;color:var(--ink);line-height:1.45}
+.steps small{display:block;font-size:28px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #11</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Outliner</span><br>清單和大綱<br><span class="hl">整理更順手</span> 📑</h1>
+  <p style="margin-top:40px;font-size:44px">一鍵搬移、摺疊<br>思緒瞬間變清楚</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">快捷鍵總表在最後</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>整理清單<br><span style="color:var(--pur)">一動就全亂掉</span> 😫</h2>
+  <div class="pain">
+    <div class="card">✂️ 想換順序，只能剪下再貼上</div>
+    <div class="card">🧶 一搬上層，底下的子項目全散了</div>
+    <div class="card">📜 清單太長，看不到整體架構</div>
+  </div>
+  <div class="tip">💡 Outliner 讓清單像<b>積木</b>一樣好搬！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>清單多了<br><span style="color:var(--pur)">層級引導線</span></h2>
+  <div class="ol">
+    <div class="it"><b>IG 經營計畫</b></div>
+    <div class="kids">
+      <div class="it">內容主題</div>
+      <div class="kids">
+        <div class="it">Obsidian 外掛系列</div>
+        <div class="it">AI 工作流</div>
+      </div>
+      <div class="it">發文節奏</div>
+      <div class="kids">
+        <div class="it">每週 2 篇圖卡</div>
+        <div class="it">每週 1 支 Reels</div>
+      </div>
+      <div class="it">互動</div>
+    </div>
+  </div>
+  <div class="tip">✨ 直線把上下層串起來，<b>架構一眼看懂</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Move -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用</span>
+  <h2>整段搬移<br><span style="color:var(--pur)">子項目一起跟著走</span></h2>
+  <div class="ba">
+    <div><div class="lbl" style="color:var(--sub)">搬之前</div>
+      <div class="ol">
+        <div class="it">發文節奏</div>
+        <div class="it hl-row">內容主題</div>
+        <div class="kids"><div class="it hl-row">外掛系列</div><div class="it hl-row">AI 工作流</div></div>
+      </div></div>
+    <div><div class="lbl" style="color:var(--pur)">搬之後</div>
+      <div class="ol">
+        <div class="it hl-row">內容主題</div>
+        <div class="kids"><div class="it hl-row">外掛系列</div><div class="it hl-row">AI 工作流</div></div>
+        <div class="it">發文節奏</div>
+      </div></div>
+  </div>
+  <div class="keyline"><kbd>Ctrl/⌘</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd><kbd>↓</kbd></div>
+  <div class="tip">💡 游標放在那一行，按快捷鍵就<b>整組上下移動</b>，<br>再也不用剪下貼上！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Indent -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>調整層級<br><span style="color:var(--pur)">Tab 一下就搞定</span></h2>
+  <div class="ba">
+    <div><div class="lbl" style="color:var(--sub)">按 Tab 之前</div>
+      <div class="ol">
+        <div class="it">讀書筆記</div>
+        <div class="it hl-row">原子習慣</div>
+        <div class="kids"><div class="it hl-row">1% 法則</div></div>
+      </div></div>
+    <div><div class="lbl" style="color:var(--pur)">按 Tab 之後</div>
+      <div class="ol">
+        <div class="it">讀書筆記</div>
+        <div class="kids"><div class="it hl-row">原子習慣</div>
+          <div class="kids"><div class="it hl-row">1% 法則</div></div></div>
+      </div></div>
+  </div>
+  <div class="tip" style="margin-top:30px">⌨️ <kbd>Tab</kbd> 往內縮、<kbd>Shift</kbd>+<kbd>Tab</kbd> 往外移<br>🖱️ 也可以直接用<b>滑鼠拖拉</b>項目</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Fold -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>摺疊起來<br><span style="color:var(--pur)">只看你要的重點</span></h2>
+  <div class="ol">
+    <div class="it"><b>2026 年度目標</b></div>
+    <div class="kids">
+      <div class="it f">工作</div>
+      <div class="it">學習</div>
+      <div class="kids">
+        <div class="it">讀完 24 本書</div>
+        <div class="it">學會 Obsidian 進階技巧</div>
+      </div>
+      <div class="it f">健康</div>
+      <div class="it f">生活</div>
+    </div>
+  </div>
+  <div class="keyline"><kbd>Ctrl/⌘</kbd>+<kbd>↑</kbd> 摺疊　<kbd>Ctrl/⌘</kbd>+<kbd>↓</kbd> 展開</div>
+  <div class="tip">💡 暫時用不到的就收起來，<b>長清單也不怕亂</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install + cheat sheet -->
+<section class="s mid">
+  <span class="step">安裝 + 快捷鍵總表 🔖</span>
+  <h2 style="margin-bottom:24px">裝好就能用<br><span style="color:var(--pur)">收藏這張表</span></h2>
+  <div class="card" style="padding:22px 30px;margin-bottom:18px"><p style="font-size:32px;color:var(--ink)">📥 社群外掛搜尋 <b>Outliner</b>（作者 <b>vslinko</b>）→ 安裝 → 啟用</p></div>
+  <div class="ktbl">
+    <div class="card"><div class="k"><kbd>Ctrl/⌘</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd><kbd>↓</kbd></div><p>整段上下搬</p></div>
+    <div class="card"><div class="k"><kbd>Tab</kbd> / <kbd>Shift</kbd>+<kbd>Tab</kbd></div><p>縮排 / 取消縮排</p></div>
+    <div class="card"><div class="k"><kbd>Ctrl/⌘</kbd>+<kbd>↑</kbd> / <kbd>↓</kbd></div><p>摺疊 / 展開</p></div>
+  </div>
+  <div class="uses"><span>📝 文章大綱</span><span>📚 讀書筆記</span><span>🗣️ 會議重點</span><span>🎬 Reels 腳本</span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">思緒亂成一團？<br>先列成大綱就對了 📑</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Homepage 打開就是你的首頁 🏠</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>快捷鍵表</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都列什麼大綱</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
