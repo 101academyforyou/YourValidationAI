@@ -11,12 +11,8 @@ Iconize 讓側邊欄變可愛、找檔案也變快：
 
 📥 安裝：設定 → 社群外掛 → 瀏覽 → 搜尋 Iconize（作者 Florian Woelki）→ 安裝 → 啟用
 
-🎉 好用外掛系列第一季完結！
-Calendar・Copilot・Excalidraw・Templater・Omnisearch・Dataview・Iconize
-7 個外掛，你最喜歡哪一個？
-
-👉 收藏 🔖 整個系列，慢慢裝起來
-💬 留言告訴我：第二季想看什麼主題？
-➕ 追蹤 @ai.help.365 不漏第二季 ✨
+👉 先收藏 🔖，等等就來改造側邊欄
+💬 留言告訴我：你還想看哪個外掛？
+下一個外掛：Kanban 看板管理待辦 📌 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #Obsidian外掛 #Iconize #側邊欄 #筆記美化 #Obsidian美化 #第二大腦 #筆記術 #數位筆記 #知識管理 #生產力工具 #效率工具 #桌面整理 #PKM

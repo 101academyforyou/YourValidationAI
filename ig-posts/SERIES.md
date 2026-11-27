@@ -9,6 +9,7 @@
 | #05 | Omnisearch | 比內建更強的全文搜尋 | ✅ 完成 |
 | #06 | Dataview | 把筆記變成自動更新的清單／表格 | ✅ 完成 |
 | #07 | Iconize | 幫資料夾加上圖示，側邊欄變可愛 | ✅ 完成 |
+| #08 | Kanban | 用看板管理待辦和專案 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
