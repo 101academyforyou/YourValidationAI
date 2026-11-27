@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.chip{display:inline-block;font-family:'JetBrains Mono','Noto Sans TC',monospace;font-weight:700;border-radius:12px;padding:6px 16px;font-size:30px;background:#efe8ff;color:var(--pur)}
+.chip.bad{background:#ffe3e3;color:#c92a2a}
+.chip.gray{background:#f1f0f4;color:#a9a3bd;text-decoration:line-through}
+.stage{position:relative;height:500px}
+.pane{position:absolute;left:0;top:0;width:430px;background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px}
+.pane h5{font-size:26px;color:var(--sub);margin-bottom:12px}
+.pane .t{display:flex;justify-content:space-between;font-size:30px;color:var(--ink);padding:12px 14px;border-radius:12px}
+.pane .t span{color:var(--sub);font-size:24px}
+.pane .t.on{background:#efe8ff;color:var(--pur);font-weight:700}
+.ctx{position:absolute;left:340px;top:150px;width:540px;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(42,33,64,.25);border:2px solid #e3d8ff;padding:10px}
+.ctx div{font-size:28px;padding:15px 20px;border-radius:12px;color:var(--ink)}
+.ctx div.on{background:var(--pur);color:#fff;font-weight:700}
+.ctx hr{border:0;border-top:2px solid #f0ebff;margin:6px 0}
+.ren{background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:30px 34px}
+.ren .q{font-size:30px;font-weight:700;margin-bottom:16px;color:var(--ink)}
+.ren .in{border:3px solid var(--pur2);border-radius:16px;padding:14px 20px;font-size:32px;font-family:'JetBrains Mono','Noto Sans TC',monospace}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:10px 0}
+.notes{display:flex;flex-direction:column;gap:12px}
+.notes .card{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font-size:28px;color:var(--ink)}
+.merge{display:flex;flex-direction:column;align-items:center;gap:18px}
+.merge .row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.feat{display:flex;flex-direction:column;gap:20px}
+.feat .card{padding:28px 34px}
+.feat h4{font-size:34px;color:var(--ink);margin-bottom:8px}
+.feat p{font-size:29px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #24</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Tag Wrangler</span><br>亂七八糟的標籤<br><span class="hl">一次整理好</span> 🏷️</h1>
+  <p style="margin-top:40px;font-size:44px">改名、合併<br>全部筆記一起更新</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">右鍵就能搞定</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>標籤越用越多<br><span style="color:var(--pur)">越來越亂</span> 😵‍💫</h2>
+  <div class="card" style="padding:30px 36px;margin-bottom:24px">
+    <p style="font-size:32px;color:var(--ink);margin-bottom:16px">同一件事，卻有好幾個標籤：</p>
+    <span class="chip bad">#讀書</span> <span class="chip bad">#閱讀</span> <span class="chip bad">#書</span> <span class="chip bad">#讀書心得</span>
+  </div>
+  <div class="pain">
+    <div class="card">✏️ 想改標籤名，要一篇一篇手動改</div>
+    <div class="card">🔍 用標籤找筆記，總是漏掉一些</div>
+  </div>
+  <div class="tip">💡 Tag Wrangler 讓你<b>一次整理所有標籤</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>在標籤上按右鍵<br><span style="color:var(--pur)">多了一堆功能</span></h2>
+  <div class="stage">
+    <div class="pane"><h5>🏷️ 標籤</h5>
+      <div class="t">#工作<span>18</span></div>
+      <div class="t on">#閱讀<span>23</span></div>
+      <div class="t">#讀書<span>41</span></div>
+      <div class="t">#靈感<span>12</span></div>
+      <div class="t">#日記<span>96</span></div>
+    </div>
+    <div class="ctx">
+      <div class="on">✏️ Rename #閱讀</div>
+      <div>📄 Create tag page</div>
+      <hr>
+      <div>🔍 New search for #閱讀</div>
+      <div>➕ Require #閱讀 in search</div>
+      <div>➖ Exclude #閱讀 from search</div>
+    </div>
+  </div>
+  <div class="tip">✨ 原本只能看的標籤面板，<b>變成整理工具</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Rename -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用</span>
+  <h2>標籤改名<br><span style="color:var(--pur)">所有筆記一起改</span></h2>
+  <div class="ren"><div class="q">✏️ Rename #閱讀 to：</div><div class="in">#讀書</div></div>
+  <div class="arrow">↓ 23 篇筆記同步更新</div>
+  <div class="notes">
+    <div class="card">📄 原子習慣<span class="chip">#讀書</span></div>
+    <div class="card">📄 深度工作力<span class="chip">#讀書</span></div>
+    <div class="card">📄 第二大腦<span class="chip">#讀書</span></div>
+  </div>
+  <div class="tip">✨ 子標籤也會跟著改，例如 <b>#閱讀/小說</b> → <b>#讀書/小說</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Merge -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>重複的標籤<br><span style="color:var(--pur)">合併成一個</span></h2>
+  <div class="merge">
+    <div class="row"><span class="chip gray">#書</span><span class="chip gray">#閱讀</span><span class="chip gray">#讀書心得</span></div>
+    <div class="arrow" style="margin:0">↓</div>
+    <div class="row"><span class="chip" style="font-size:44px;padding:12px 28px">#讀書</span></div>
+  </div>
+  <div class="tip" style="margin-top:40px">💡 把舊標籤 <b>Rename 成已經存在的標籤</b>，<br>就會自動合併在一起（會先跳出確認）</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 More -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>更多實用功能<br><span style="color:var(--pur)">標籤更好用</span></h2>
+  <div class="feat">
+    <div class="card"><h4>📄 標籤頁面</h4><p>幫標籤建一篇專屬筆記，寫下這個標籤的說明、相關資源</p></div>
+    <div class="card"><h4>🔍 快速搜尋</h4><p>右鍵就能搜尋含有這個標籤的筆記，也能加入或排除搜尋條件</p></div>
+    <div class="card"><h4>📂 一鍵收合子標籤</h4><p>標籤分很多層時，標籤面板也能保持整齊</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">標籤大掃除</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Tag Wrangler</b><small>作者 PJ Eby → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開側邊欄的「<b>標籤</b>」面板</p></div>
+    <div class="card"><div class="num">3</div><p>在要整理的標籤上按<b>右鍵</b></p></div>
+    <div class="card"><div class="num">4</div><p>選 <b>Rename</b>，輸入新名字 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 改名會一次修改很多筆記，<b>整理前先備份</b>比較安心！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">標籤整齊了<br>找筆記不再漏 🏷️</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Pixel Banner 筆記加封面圖 🖼️</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等整理</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有幾個標籤</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
