@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a2140;--sub:#6b6385;--pur:#7c4dff;--pur2:#a88bff;--bg:#f6f2ff;--card:#fff;--pink:#ffd6e3;--yel:#fff2b8;--mint:#d7f5ea;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans TC','WenQuanYi Zen Hei',sans-serif;color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);padding:90px 84px;display:flex;flex-direction:column;margin-bottom:20px}
+.s::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#e3d8ff 0%,transparent 70%);top:-220px;right:-220px}
+.s>*{position:relative}
+.tag{display:inline-block;background:var(--pur);color:#fff;font-weight:700;font-size:30px;padding:10px 26px;border-radius:999px;align-self:flex-start}
+.step{font-family:'JetBrains Mono',monospace;font-size:34px;font-weight:700;color:var(--pur)}
+h1{font-size:96px;font-weight:900;line-height:1.2;letter-spacing:1px}
+h2{font-size:72px;font-weight:900;line-height:1.25;margin:18px 0 34px}
+p,li{font-size:38px;line-height:1.65;color:var(--sub)}
+b{color:var(--ink)}
+.hl{background:linear-gradient(transparent 58%,var(--yel) 58%)}
+.card{background:var(--card);border-radius:36px;padding:44px 48px;box-shadow:0 12px 40px rgba(124,77,255,.12)}
+.code{font-family:'JetBrains Mono','WenQuanYi Zen Hei Mono',monospace;background:#1f1a2e;color:#e8e2ff;border-radius:28px;padding:40px 44px;font-size:36px;line-height:1.8}
+.code .k{color:#c3a6ff}.code .c{color:#7f7699}
+.foot{position:absolute;left:84px;right:84px;bottom:56px;display:flex;justify-content:space-between;font-size:28px;color:var(--sub);font-weight:500}
+.foot .h{color:var(--pur);font-weight:700}
+.row{display:flex;gap:28px;align-items:center}
+.ico{width:96px;height:96px;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:52px;flex:none}
+.tip{background:var(--yel);border-radius:28px;padding:30px 38px;font-size:34px;line-height:1.6;color:var(--ink);margin-top:34px}
+.av{width:300px;height:300px;border-radius:50%;background:#fff url(avatar.png) center/cover;border:8px solid #fff;box-shadow:0 12px 40px rgba(124,77,255,.25)}
+kbd{font-family:'JetBrains Mono',monospace;background:#fff;border:3px solid #d9cffa;border-bottom-width:7px;border-radius:14px;padding:4px 16px;font-size:34px;color:var(--ink);font-weight:700}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🔮 Obsidian 新手系列 01</span>
+  <h1 style="margin-top:70px">5 分鐘上手<br><span style="color:var(--pur)">Obsidian</span><br>打造你的<span class="hl">第二大腦</span></h1>
+  <p style="margin-top:40px;font-size:42px">從零開始的筆記術，<b>新手照著做就會</b> ✍️</p>
+  <div class="row" style="margin-top:auto;margin-bottom:60px;justify-content:space-between;align-items:flex-end">
+    <div class="card" style="padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑看教學<br><span style="color:var(--sub);font-size:30px">記得先收藏 🔖</span></p></div>
+    <div class="av"></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 What -->
+<section class="s">
+  <span class="step">WHAT IS OBSIDIAN?</span>
+  <h2>Obsidian 是什麼？</h2>
+  <div class="card" style="display:flex;flex-direction:column;gap:38px">
+    <div class="row"><div class="ico" style="background:var(--mint)">💾</div><p><b>筆記存在你的電腦</b><br>純文字 .md 檔，不怕平台倒掉</p></div>
+    <div class="row"><div class="ico" style="background:var(--pink)">🔗</div><p><b>雙向連結</b><br>筆記互相串起來，像大腦一樣思考</p></div>
+    <div class="row"><div class="ico" style="background:var(--yel)">🧩</div><p><b>上千款外掛</b><br>想要什麼功能都能自己加</p></div>
+    <div class="row"><div class="ico" style="background:#e3d8ff">🆓</div><p><b>個人使用完全免費</b><br>Windows / Mac / 手機都能用</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 9</span></div>
+</section>
+
+<!-- 3 Vault -->
+<section class="s">
+  <span class="step">STEP 01</span>
+  <h2>建立你的<br><span style="color:var(--pur)">Vault（儲存庫）</span></h2>
+  <p>Vault 就是一個<b>放所有筆記的資料夾</b>。</p>
+  <div class="card" style="margin-top:36px">
+    <ol style="padding-left:50px">
+      <li>到 <b>obsidian.md</b> 下載安裝</li>
+      <li>點「<b>建立新的儲存庫</b>」</li>
+      <li>取個名字，例如 <b>我的第二大腦</b></li>
+      <li>選一個存放位置 → 完成 🎉</li>
+    </ol>
+  </div>
+  <div class="tip">💡 <b>Salima 小提醒：</b>新手只要<b>一個 Vault</b> 就好，<br>不要工作、生活各開一個，反而連不起來！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 9</span></div>
+</section>
+
+<!-- 4 Markdown -->
+<section class="s">
+  <span class="step">STEP 02</span>
+  <h2>學會 4 個<br><span style="color:var(--pur)">Markdown 語法</span></h2>
+  <div class="code">
+    <span class="k"># </span>大標題 <span class="c">　// 井號 + 空格</span><br>
+    <span class="k">**</span>粗體重點<span class="k">**</span> <span class="c">// 前後各兩個星號</span><br>
+    <span class="k">- </span>項目清單 <span class="c">　// 減號 + 空格</span><br>
+    <span class="k">- [ ] </span>待辦事項 <span class="c">// 可以打勾 ✅</span>
+  </div>
+  <div class="tip">💡 學會這 4 個就夠寫 <b>80% 的筆記</b>了！<br>其他的，用到再查就好 😉</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 9</span></div>
+</section>
+
+<!-- 5 Links -->
+<section class="s">
+  <span class="step">STEP 03 ⭐ 最重要</span>
+  <h2>用 <span style="color:var(--pur);font-family:'JetBrains Mono',monospace">[[ ]]</span><br>把筆記連起來</h2>
+  <div class="code" style="font-size:38px">今天讀了 <span class="k">[[原子習慣]]</span>，<br>想用在 <span class="k">[[晨間例行]]</span> 上。</div>
+  <div class="card" style="margin-top:36px">
+    <p>✨ 輸入 <b>[[</b> 會自動跳出筆記清單<br>
+    ✨ 連到<b>不存在</b>的筆記？點一下就自動建立<br>
+    ✨ 對方筆記下方會出現「<b>反向連結</b>」</p>
+  </div>
+  <div class="tip">🧠 這就是「第二大腦」的秘密：<br>不是分類，而是<b>連結</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 9</span></div>
+</section>
+
+<!-- 6 Tags -->
+<section class="s">
+  <span class="step">STEP 04</span>
+  <h2>用 <span style="color:var(--pur)">#標籤</span><br>幫筆記貼便利貼</h2>
+  <div class="code">讀書筆記 <span class="k">#書摘</span> <span class="k">#自我成長</span><br>會議紀錄 <span class="k">#工作/專案A</span></div>
+  <div class="card" style="margin-top:36px">
+    <p><b>連結 vs 標籤 怎麼選？</b></p>
+    <p style="margin-top:14px">🔗 <b>連結</b>：這兩個「想法」有關係<br>🏷️ <b>標籤</b>：這篇筆記「是什麼類型」</p>
+  </div>
+  <div class="tip">💡 標籤可以用 <b>/</b> 分層，例如 <b>#工作/會議</b><br>點左側「標籤」面板就能一次找出全部</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 9</span></div>
+</section>
+
+<!-- 7 Graph -->
+<section class="s">
+  <span class="step">STEP 05</span>
+  <h2>打開<span style="color:var(--pur)">關聯圖譜</span><br>看見你的知識網</h2>
+  <div class="card" style="padding:30px;display:flex;justify-content:center">
+    <svg width="760" height="430" viewBox="0 0 760 430">
+      <g stroke="#cbbcff" stroke-width="4">
+        <line x1="380" y1="215" x2="170" y2="110"/><line x1="380" y1="215" x2="600" y2="100"/>
+        <line x1="380" y1="215" x2="190" y2="340"/><line x1="380" y1="215" x2="590" y2="330"/>
+        <line x1="170" y1="110" x2="60" y2="200"/><line x1="600" y1="100" x2="710" y2="200"/>
+        <line x1="590" y1="330" x2="700" y2="390"/><line x1="190" y1="340" x2="80" y2="390"/>
+        <line x1="170" y1="110" x2="290" y2="40"/><line x1="600" y1="100" x2="470" y2="40"/>
+      </g>
+      <g fill="#a88bff"><circle cx="170" cy="110" r="22"/><circle cx="600" cy="100" r="22"/><circle cx="190" cy="340" r="20"/><circle cx="590" cy="330" r="20"/></g>
+      <g fill="#ddd2ff"><circle cx="60" cy="200" r="13"/><circle cx="710" cy="200" r="13"/><circle cx="700" cy="390" r="13"/><circle cx="80" cy="390" r="13"/><circle cx="290" cy="40" r="13"/><circle cx="470" cy="40" r="13"/></g>
+      <circle cx="380" cy="215" r="38" fill="#7c4dff"/>
+      <g font-size="26" fill="#2a2140" font-weight="700" text-anchor="middle" font-family="Noto Sans TC">
+        <text x="380" y="285">第二大腦</text><text x="170" y="160">原子習慣</text><text x="600" y="150">晨間例行</text>
+        <text x="190" y="388">#書摘</text><text x="590" y="378">專案A</text>
+      </g>
+    </svg>
+  </div>
+  <p style="margin-top:34px">點左側欄的 <b>「開啟關聯圖譜」</b> 圖示，<br>筆記越多、連結越多，網就會越漂亮 🌌</p>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 9</span></div>
+</section>
+
+<!-- 8 Shortcuts -->
+<section class="s">
+  <span class="step">BONUS</span>
+  <h2>3 個快捷鍵<br><span style="color:var(--pur)">效率直接翻倍</span></h2>
+  <div style="display:flex;flex-direction:column;gap:30px">
+    <div class="card"><p><kbd>Ctrl/⌘</kbd> + <kbd>P</kbd></p><p style="margin-top:12px"><b>命令面板</b>：忘記功能在哪？搜就對了</p></div>
+    <div class="card"><p><kbd>Ctrl/⌘</kbd> + <kbd>O</kbd></p><p style="margin-top:12px"><b>快速切換</b>：打幾個字立刻開啟筆記</p></div>
+    <div class="card"><p><kbd>Ctrl/⌘</kbd> + <kbd>E</kbd></p><p style="margin-top:12px"><b>編輯 / 閱讀模式</b>一鍵切換</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>8 / 9</span></div>
+</section>
+
+<!-- 9 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">今天就從<br>寫下第一篇筆記開始 ✍️</h2>
+  <p style="color:#e6dcff;font-size:40px">下一集教你：<b style="color:#fff">AI × Obsidian 自動整理筆記</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>慢慢學</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的卡關點</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>不漏下集</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
