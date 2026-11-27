@@ -47,7 +47,8 @@
 | #43 | Smart Composer | AI 寫作助手 | ✅ 完成 |
 | #44 | Folder Notes | 資料夾也能寫筆記 | ✅ 完成 |
 | #45 | Note Refactor | 長筆記一鍵拆成多篇 | ✅ 完成 |
-| #46 | Strange New Worlds | 看見連結被用幾次 | 待製作 |
+| #46 | Strange New Worlds | 看見連結被用幾次 | ✅ 完成 |
+| #47 | Obsidian Git | 筆記自動備份 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.note{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px;font-size:30px;line-height:2;color:var(--ink);position:relative}
+.note h4{font-size:36px;margin-bottom:8px;display:flex;align-items:center;gap:12px}
+.lk{color:var(--pur);font-weight:700}
+.cnt{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 9px;border-radius:999px;background:#efe8ff;color:var(--pur);font-size:20px;font-weight:900;font-family:'JetBrains Mono',monospace;vertical-align:middle;margin-left:4px}
+.cnt.hot{background:var(--pur);color:#fff}
+.pop{position:absolute;right:30px;width:520px;background:#fff;border-radius:20px;box-shadow:0 24px 60px rgba(42,33,64,.28);border:2px solid #e3d8ff;padding:18px 20px;line-height:1.5}
+.pop h5{font-size:24px;color:var(--pur);margin-bottom:10px}
+.pop .r{border-left:4px solid var(--pur2);padding:6px 12px;margin:8px 0;background:#faf8ff;border-radius:0 10px 10px 0}
+.pop .r b{display:block;font-size:22px;color:var(--ink)}
+.pop .r small{font-size:20px;color:var(--sub)}
+.rank{display:flex;flex-direction:column;gap:14px}
+.rank .card{display:flex;align-items:center;gap:18px;padding:20px 28px;font-size:30px;color:var(--ink)}
+.rank .bar{flex:1;height:16px;border-radius:8px;background:#f3efff;overflow:hidden}
+.rank .bar i{display:block;height:100%;background:linear-gradient(90deg,#a88bff,#7c4dff);border-radius:8px}
+.rank .n{width:150px;flex:none;font-weight:700}
+.places{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.places .card{padding:24px;text-align:center}
+.places .e{font-size:48px}
+.places b{display:block;font-size:30px;margin-top:6px;color:var(--ink)}
+.places small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #46</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Strange New Worlds</span><br>看見連結<br><span class="hl">被用了幾次</span> 🌍</h1>
+  <p style="margin-top:36px;font-size:44px">一眼找出<br>你最核心的筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">連結重度使用者必裝</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>連結越來越多<br><span style="color:var(--pur)">反而看不出重點</span> 🕸️</h2>
+  <div class="pain">
+    <div class="card">🤔 哪些筆記最常被提到？完全不知道</div>
+    <div class="card">🔙 想看誰連到這篇，要另外開面板</div>
+    <div class="card">🌀 筆記一多，連結網變成一團亂</div>
+  </div>
+  <div class="tip">💡 Strange New Worlds 讓連結<b>自己告訴你它多重要</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>連結旁邊<br><span style="color:var(--pur)">多了一個小數字</span></h2>
+  <div class="note"><h4>📄 本週學習筆記</h4>
+    這週重讀了 <span class="lk">[[原子習慣]]</span><span class="cnt hot">12</span>，<br>
+    對照 <span class="lk">[[晨間例行]]</span><span class="cnt">5</span> 做調整，<br>
+    也想到 <span class="lk">[[身分認同]]</span><span class="cnt">3</span> 跟 <span class="lk">[[第二大腦]]</span><span class="cnt hot">9</span> 的關係。
+  </div>
+  <div class="tip">✨ 數字 = 有幾篇筆記<b>連到這裡</b>，<br>數字越大，代表它越是你的<b>核心概念</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Core notes -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>一眼找出<br><span style="color:var(--pur)">最核心的筆記</span></h2>
+  <div class="rank">
+    <div class="card"><span class="n">原子習慣</span><span class="bar"><i style="width:100%"></i></span><span class="cnt hot">12</span></div>
+    <div class="card"><span class="n">第二大腦</span><span class="bar"><i style="width:75%"></i></span><span class="cnt hot">9</span></div>
+    <div class="card"><span class="n">晨間例行</span><span class="bar"><i style="width:42%"></i></span><span class="cnt">5</span></div>
+    <div class="card"><span class="n">身分認同</span><span class="bar"><i style="width:25%"></i></span><span class="cnt">3</span></div>
+  </div>
+  <div class="tip">💡 被引用越多次的筆記，越值得<b>好好整理、持續補充</b>，<br>它就是你知識網的中心</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Popup -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>點一下數字<br><span style="color:var(--pur)">看是誰連過來的</span></h2>
+  <div class="note" style="height:540px">
+    <h4>📄 本週學習筆記</h4>
+    這週重讀了 <span class="lk">[[原子習慣]]</span><span class="cnt hot" style="outline:4px solid #d0bfff">12</span> 👆
+    <div class="pop" style="top:150px">
+      <h5>🔗 12 個引用</h5>
+      <div class="r"><b>📄 晨間例行</b><small>…參考 [[原子習慣]] 的兩分鐘法則…</small></div>
+      <div class="r"><b>📄 2026-11-20</b><small>…今天照 [[原子習慣]] 把書放床頭…</small></div>
+      <div class="r"><b>📄 IG 經營計畫</b><small>…每天進步 1%，出自 [[原子習慣]]…</small></div>
+    </div>
+  </div>
+  <div class="tip">✨ 連<b>前後文</b>都看得到，不用一篇篇點開</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Places -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>不只連結<br><span style="color:var(--pur)">這些地方也會顯示</span></h2>
+  <div class="places">
+    <div class="card"><div class="e">🔗</div><b>筆記連結</b><small>[[ ]] 旁邊</small></div>
+    <div class="card"><div class="e">🏷️</div><b>標題</b><small>被引用的段落</small></div>
+    <div class="card"><div class="e">🧱</div><b>區塊</b><small>被引用的句子</small></div>
+    <div class="card"><div class="e">🗂️</div><b>檔案總管</b><small>每篇筆記旁邊</small></div>
+  </div>
+  <div class="tip">⚙️ 嫌數字太多？可以在設定只顯示<br><b>被引用超過幾次</b>的連結</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">看見連結的力量</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Strange New Worlds</b><small>作者 TfTHacker → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開任何一篇有連結的筆記</p></div>
+    <div class="card"><div class="num">3</div><p>連結旁出現數字，點一下看引用 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 筆記之間連結越多，這個外掛越好用；<br>建議搭配 <b>#40 Various Complements</b> 快速建立連結</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">連結越多<br>知識越有力量 🌍</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Obsidian Git<br>筆記自動備份 💾</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常連的筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
