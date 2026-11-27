@@ -24,7 +24,8 @@
 | #20 | Tasks | 進階待辦管理 | ✅ 完成 |
 | #21 | Natural Language Dates | 用說的輸入日期 | ✅ 完成 |
 | #22 | Auto Link Title | 貼網址自動抓標題 | ✅ 完成 |
-| #23 | Mind Map | 大綱一鍵變心智圖 | 待製作 |
+| #23 | Mind Map | 大綱一鍵變心智圖 | ✅ 完成 |
+| #24 | Tag Wrangler | 標籤大整理 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

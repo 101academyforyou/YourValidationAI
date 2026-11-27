@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:28px;line-height:1.7;padding:24px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .h1{color:#ffd479}.code .h2{color:#c3a6ff}.code .li{color:#8ce99a}
+.map{background:#fff;border-radius:28px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px}
+.map svg{display:block}
+.map text{font-family:'Noto Sans TC',sans-serif}
+.lbl{font-size:30px;font-weight:900;margin:0 0 12px 6px}
+.arrow{font-size:50px;text-align:center;color:var(--pur);margin:8px 0}
+.mapping{display:flex;flex-direction:column;gap:16px}
+.mapping .card{display:flex;align-items:center;gap:20px;padding:24px 30px}
+.mapping code{font-family:'JetBrains Mono',monospace;font-size:32px;font-weight:700;width:150px;flex:none}
+.mapping .ar{color:var(--pur2);font-size:30px}
+.mapping p{font-size:32px;color:var(--ink)}
+.mapping .sw{width:30px;height:30px;border-radius:50%;flex:none}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:30px;margin-top:6px;color:var(--ink)}
+.ops{display:flex;flex-direction:column;gap:16px}
+.ops .card{display:flex;align-items:center;gap:22px;padding:24px 30px;font-size:32px;color:var(--ink)}
+.ops .e{font-size:44px;flex:none}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #23</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Mind Map</span><br>大綱一鍵<br><span class="hl">變心智圖</span> 🧠</h1>
+  <p style="margin-top:40px;font-size:44px">寫好條列重點<br>心智圖自動長出來</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">不用拉線不用排版</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想畫心智圖<br>卻<span style="color:var(--pur)">花一堆時間排版</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🖱️ 一個個拖方塊、拉線，好花時間</div>
+    <div class="card">🔄 架構一改，整張圖要重排</div>
+    <div class="card">📂 心智圖存在別的軟體，跟筆記分開</div>
+  </div>
+  <div class="tip">💡 Mind Map：<b>寫大綱就好</b>，圖自動生成！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>左邊寫大綱<br><span style="color:var(--pur)">右邊變心智圖</span></h2>
+  <div class="lbl" style="color:var(--sub)">📝 你寫的</div>
+  <div class="code"><span class="h1"># 原子習慣</span>
+<span class="h2">## 核心觀念</span>
+<span class="li">- 每天進步 1%</span>
+<span class="li">- 改變身分認同</span>
+<span class="h2">## 四大法則</span>
+<span class="li">- 讓提示顯而易見</span>
+<span class="li">- 讓獎賞令人滿足</span></div>
+  <div class="arrow">↓</div>
+  <div class="map"><svg id="m1" width="892" height="330" viewBox="0 0 892 330"></svg></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Mapping -->
+<section class="s mid">
+  <span class="step">功能 01</span>
+  <h2>標題和清單<br><span style="color:var(--pur)">自動變成分支</span></h2>
+  <div class="mapping">
+    <div class="card"><code style="color:#e8590c">#</code><span class="ar">→</span><span class="sw" style="background:#e8590c"></span><p><b>中心主題</b></p></div>
+    <div class="card"><code style="color:#7c4dff">##</code><span class="ar">→</span><span class="sw" style="background:#7c4dff"></span><p><b>主要分支</b></p></div>
+    <div class="card"><code style="color:#2f9e44">###</code><span class="ar">→</span><span class="sw" style="background:#2f9e44"></span><p>更細的分支</p></div>
+    <div class="card"><code style="color:#1971c2">- 清單</code><span class="ar">→</span><span class="sw" style="background:#1971c2"></span><p>最末端的重點</p></div>
+  </div>
+  <div class="tip">💡 本來就會寫的 Markdown，<b>不用學新東西</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Live -->
+<section class="s mid">
+  <span class="step">功能 02 ⭐ 超方便</span>
+  <h2>大綱一改<br><span style="color:var(--pur)">心智圖馬上更新</span></h2>
+  <div class="code"><span class="h2">## 四大法則</span>
+<span class="li">- 讓提示顯而易見</span>
+<span class="li">- 讓獎賞令人滿足</span>
+<span class="li" style="background:rgba(140,233,154,.25);border-radius:6px">- 讓行動輕而易舉   ← 新增一行</span></div>
+  <div class="arrow">↓ 自動長出新分支</div>
+  <div class="map"><svg id="m2" width="892" height="290" viewBox="0 0 892 290"></svg></div>
+  <div class="tip">✨ 搭配 <b>#11 Outliner</b> 搬移大綱，<br>心智圖架構跟著調整，<b>完全不用重畫</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Ops + uses -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>看圖也很順手<br><span style="color:var(--pur)">適合這些情境</span></h2>
+  <div class="ops">
+    <div class="card"><span class="e">👆</span>點節點，摺疊／展開分支</div>
+    <div class="card"><span class="e">🔍</span>滾輪縮放、拖曳移動畫面</div>
+  </div>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>讀書心得</b></div>
+    <div class="card"><div class="e">🎤</div><b>簡報架構</b></div>
+    <div class="card"><div class="e">🗂️</div><b>專案規劃</b></div>
+    <div class="card"><div class="e">✍️</div><b>文章大綱</b></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">做出第一張心智圖</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Mind Map</b><small>作者 James Lynch → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>用標題和清單寫一篇大綱</p></div>
+    <div class="card"><div class="num">3</div><p><kbd>Ctrl/⌘</kbd>+<kbd>P</kbd> 搜尋<small>「Mind Map: Open preview」</small></p></div>
+    <div class="card"><div class="num">4</div><p>旁邊就出現心智圖 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 跟 <b>#03 Excalidraw</b> 差在哪？<br>Excalidraw 是<b>自由手繪</b>；Mind Map 是<b>文字自動生成</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫下大綱<br>思緒自動展開 🧠</h2>
+  <p style="color:#e6dcff;font-size:40px">下一個外掛：<b style="color:#fff">Tag Wrangler 標籤大整理 🏷️</b></p>
+  <div style="display:flex;gap:24px;margin-top:60px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來畫</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想畫什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+<script>
+// Simple horizontal mind map renderer (root -> branches -> leaves).
+const NS='http://www.w3.org/2000/svg';
+function el(svg,tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text)e.textContent=text;svg.appendChild(e);return e;}
+function draw(id,tree,H){
+  const svg=document.getElementById(id);
+  const rootX=40, bx=270, lx=520, colors=['#7c4dff','#2f9e44','#1971c2'];
+  const leaves=tree.kids.reduce((n,b)=>n+b.kids.length,0);
+  const gap=(H-40)/leaves; let y=20+gap/2; const rootY=H/2;
+  el(svg,'text',{x:rootX,y:rootY+12,'font-size':34,'font-weight':900,fill:'#e8590c'},tree.t);
+  el(svg,'line',{x1:rootX,y1:rootY+22,x2:rootX+170,y2:rootY+22,stroke:'#e8590c','stroke-width':4,'stroke-linecap':'round'});
+  tree.kids.forEach((b,i)=>{
+    const c=colors[i%3]; const ys=b.kids.map(()=>{const v=y;y+=gap;return v;});
+    const by=(ys[0]+ys[ys.length-1])/2;
+    el(svg,'path',{d:`M${rootX+170} ${rootY+22} C ${rootX+220} ${rootY+22}, ${bx-50} ${by+14}, ${bx} ${by+14}`,stroke:c,'stroke-width':4,fill:'none'});
+    el(svg,'text',{x:bx+6,y:by+4,'font-size':28,'font-weight':700,fill:'#2a2140'},b.t);
+    el(svg,'line',{x1:bx,y1:by+14,x2:bx+160,y2:by+14,stroke:c,'stroke-width':3});
+    el(svg,'circle',{cx:bx+160,cy:by+14,r:7,fill:'#fff',stroke:c,'stroke-width':3});
+    b.kids.forEach((l,j)=>{
+      const ly=ys[j];
+      if(l.n){el(svg,'rect',{x:lx-4,y:ly-24,width:300,height:44,rx:10,fill:'#d3f9d8'});}
+      el(svg,'path',{d:`M${bx+167} ${by+14} C ${bx+210} ${by+14}, ${lx-40} ${ly+14}, ${lx} ${ly+14}`,stroke:c,'stroke-width':2.5,fill:'none'});
+      el(svg,'text',{x:lx+6,y:ly+4,'font-size':26,fill:'#2a2140',class:l.n?'':''},l.t);
+      el(svg,'line',{x1:lx,y1:ly+14,x2:lx+330,y2:ly+14,stroke:c,'stroke-width':2,opacity:.7});
+    });
+  });
+}
+draw('m1',{t:'原子習慣',kids:[{t:'核心觀念',kids:[{t:'每天進步 1%'},{t:'改變身分認同'}]},{t:'四大法則',kids:[{t:'讓提示顯而易見'},{t:'讓獎賞令人滿足'}]}]},330);
+draw('m2',{t:'原子習慣',kids:[{t:'四大法則',kids:[{t:'讓提示顯而易見'},{t:'讓獎賞令人滿足'},{t:'讓行動輕而易舉 ✨',n:1}]}]},290);
+</script>
+</body></html>
