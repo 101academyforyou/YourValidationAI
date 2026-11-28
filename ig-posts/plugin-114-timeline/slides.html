@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:25px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.tl{position:relative;background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:26px 30px 26px 80px}
+.tl::before{content:"";position:absolute;left:46px;top:30px;bottom:30px;width:5px;border-radius:3px;background:linear-gradient(#b197fc,#7c4dff)}
+.ev{position:relative;padding:10px 0 16px}
+.ev::before{content:"";position:absolute;left:-44px;top:16px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--pur)}
+.ev .d{font-family:'JetBrains Mono',monospace;font-size:21px;color:var(--pur);font-weight:700}
+.ev b{display:block;font-size:28px;color:var(--ink);margin-top:2px}
+.ev p{font-size:22px;color:var(--sub);margin:2px 0 0;line-height:1.5}
+.ev .tg{display:inline-block;font-size:18px;font-weight:700;border-radius:999px;padding:2px 10px;margin-top:6px}
+.hz{position:relative;background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);height:340px}
+.hz .line{position:absolute;left:50px;right:50px;top:170px;height:6px;margin-top:-3px;background:linear-gradient(90deg,#b197fc,#7c4dff);border-radius:3px}
+.hz .pt{position:absolute;top:170px;width:170px;margin-left:-85px;text-align:center}
+.hz .dot{position:absolute;left:50%;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#fff;border:7px solid var(--pur)}
+.hz .lab{position:absolute;left:0;right:0;font-size:25px;color:var(--ink);font-weight:700;line-height:1.35}
+.hz .lab small{display:block;font-family:'JetBrains Mono',monospace;font-size:21px;color:var(--pur)}
+.hz .up{bottom:30px}.hz .dn{top:30px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #114</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Timeline</span><br>筆記排成<br><span class="hl">時間軸</span> ⏳</h1>
+  <p style="margin-top:40px;font-size:44px">一路走來的歷程<br>一條線看清楚</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">記錄控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想回顧一段歷程<br><span style="color:var(--pur)">筆記東一篇西一篇</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">📂 專案里程碑散在不同筆記</div>
+    <div class="card">🗓️ 想看先後順序，要自己排日期</div>
+    <div class="card">📜 寫成清單，看起來很單調</div>
+  </div>
+  <div class="tip">💡 Timeline 把筆記<b>自動排成時間軸</b>！</div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Look -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>照日期<br><span style="color:var(--pur)">一條線排下來</span></h2>
+  <div class="tl">
+    <div class="ev"><span class="d">2026-01</span><b>🌱 開始經營 IG</b><p>第一篇 Obsidian 教學貼文</p></div>
+    <div class="ev"><span class="d">2026-06</span><b>🎉 粉絲破 5,000</b><p>外掛系列開始連載</p></div>
+    <div class="ev"><span class="d">2026-10</span><b>💯 外掛系列第 100 集</b><p>Meta Bind</p></div>
+    <div class="ev" style="padding-bottom:0"><span class="d">2026-12</span><b>⏳ 第 114 集</b><p>Timeline</p></div>
+  </div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Tag -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>加上標籤和日期<br><span style="color:var(--pur)">自動收進時間軸</span></h2>
+  <div class="code"><span class="cc">--- 粉絲破 5000.md ---</span>
+<span class="kk">tags:</span> <span class="g">IG歷程</span>
+<span class="kk">date:</span> <span class="y">2026-06-15</span>
+<span class="cc">---</span></div>
+  <div class="arrow">↓</div>
+  <div class="code"><span class="cc">```</span><span class="kk">timeline</span>
+<span class="g">#IG歷程</span>
+<span class="cc">```</span></div>
+  <div class="tip">💡 有同一個標籤的筆記，<b>依日期自動排好</b>，<br>新增筆記時間軸也會跟著長</div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Horizontal -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>直的、橫的<br><span style="color:var(--pur)">兩種排法</span></h2>
+  <div class="hz"><div class="line"></div><div class="pt" style="left:13%"><div class="dot"></div><div class="lab up"><small>1月</small>開始</div></div><div class="pt" style="left:31.5%"><div class="dot"></div><div class="lab dn"><small>3月</small>第 10 集</div></div><div class="pt" style="left:50%"><div class="dot"></div><div class="lab up"><small>6月</small>5,000 粉</div></div><div class="pt" style="left:68.5%"><div class="dot"></div><div class="lab dn"><small>10月</small>第 100 集</div></div><div class="pt" style="left:87%"><div class="dot"></div><div class="lab up"><small>12月</small>現在</div></div></div>
+  <div class="tip">✨ <b>直式</b>適合放詳細內容，<b>橫式</b>適合一眼看整年；<br>也能放<b>圖片</b>，變成圖文時間軸</div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有先後順序的<br><span style="color:var(--pur)">都能做時間軸</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">💼</div><b>專案里程碑</b><small>進度一路看下來</small></div>
+    <div class="card"><div class="e">📚</div><b>歷史筆記</b><small>朝代、事件排序</small></div>
+    <div class="card"><div class="e">✍️</div><b>小說設定</b><small>角色故事年表</small></div>
+    <div class="card"><div class="e">👶</div><b>成長紀錄</b><small>孩子的第一次</small></div>
+  </div>
+  <div class="tip">💡 年底拿來做<b>年度回顧</b>，超有成就感</div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">做出時間軸</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Timeline</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記加上同一個<b>標籤</b>和<b>日期</b></p></div>
+    <div class="card"><div class="num">3</div><p>新筆記貼上 timeline 區塊</p></div>
+    <div class="card"><div class="num">4</div><p>切到閱讀模式，時間軸出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搜尋時會看到<b>好幾個 Timeline 外掛</b>，<br>先看說明和截圖，挑喜歡的樣式</div>
+  <div class="foot"><span class="h" style="all:unset;color:var(--pur);font-weight:700">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">走過的每一步<br>都看得見 ⏳</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Daily Notes Viewer<br>日記一頁連續看 📔</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>年底回顧用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想記錄什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
