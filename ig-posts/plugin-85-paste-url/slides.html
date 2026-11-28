@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.mono{font-family:'JetBrains Mono',monospace;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px;font-size:30px;line-height:1.7;color:var(--ink)}
+.sel{background:#c8b6ff;border-radius:4px;padding:0 3px}
+.lnk{color:var(--pur);text-decoration:underline;text-underline-offset:6px;font-weight:700}
+.raw{background:#2a2140;color:#e6dcff;border-radius:16px;padding:18px 24px;font-size:24px;line-height:1.6;word-break:break-all}
+.raw .g{color:#8ce99a}.raw .y{color:#ffd479}.raw .k{color:#c3a6ff}
+.steps3{display:flex;flex-direction:column;gap:16px}
+.steps3 .row2{display:flex;align-items:center;gap:20px}
+.steps3 .n{flex:none;width:56px;height:56px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:28px;display:flex;align-items:center;justify-content:center}
+.steps3 .ed{flex:1;padding:18px 24px;font-size:27px}
+kbd{font-size:26px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #85</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Paste URL into selection</span><br>選字貼網址<br><span class="hl">變連結</span> 🔗</h1>
+  <p style="margin-top:36px;font-size:44px">選好文字、按貼上<br>連結就做好了</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">小外掛超常用</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想加個連結<br><span style="color:var(--pur)">要打一堆括號</span> 😮‍💨</h2>
+  <div class="raw mono"><span class="k">[</span>文字<span class="k">](</span><span class="g">https://…</span><span class="k">)</span></div>
+  <div class="pain" style="margin-top:26px">
+    <div class="card">🔣 中括號、小括號，常常打錯</div>
+    <div class="card">🔗 長長的網址貼在筆記裡好醜</div>
+  </div>
+  <div class="tip">💡 這個外掛讓你<b>選字 + 貼上</b>就完成！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>三個動作<br><span style="color:var(--pur)">連結就好了</span></h2>
+  <div class="steps3">
+    <div class="row2"><div class="n">1</div><div class="ed">📋 先複製網址</div></div>
+    <div class="row2"><div class="n">2</div><div class="ed">推薦大家看 <span class="sel">這支教學影片</span></div></div>
+    <div class="row2"><div class="n">3</div><div class="ed">按 <kbd>Ctrl</kbd> + <kbd>V</kbd>，變成 <span class="lnk">這支教學影片</span></div></div>
+  </div>
+  <div class="tip">✨ 選取文字後直接貼上網址，<br><b>文字自動變成可以點的連結</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Before/After -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>一樣的連結<br><span style="color:var(--pur)">筆記乾淨很多</span></h2>
+  <div class="lbl" style="color:var(--sub)">😮‍💨 直接貼網址</div>
+  <div class="ed" style="font-size:25px;word-break:break-all">參考資料：https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax</div>
+  <div class="lbl" style="color:var(--pur);margin-top:24px">😍 選字貼上</div>
+  <div class="ed">參考資料：<span class="lnk">Obsidian 官方語法說明</span></div>
+  <div class="lbl" style="color:var(--sub);margin-top:24px">📝 背後自動寫好</div>
+  <div class="raw mono"><span class="k">[</span>Obsidian 官方語法說明<span class="k">](</span><span class="g">https://help.obsidian.md/…</span><span class="k">)</span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Smart -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>只有網址才轉<br><span style="color:var(--pur)">平常貼上不受影響</span></h2>
+  <div class="lbl" style="color:var(--sub)">📋 剪貼簿是網址 → 變連結</div>
+  <div class="ed">我的 <span class="lnk">作品集</span></div>
+  <div class="lbl" style="color:var(--sub);margin-top:24px">📋 剪貼簿是一般文字 → 照常取代</div>
+  <div class="ed">今天天氣 <span style="background:#fff3bf;border-radius:4px;padding:0 4px">晴朗</span></div>
+  <div class="tip">💡 外掛會判斷剪貼簿內容，<b>只有網址才變連結</b>，<br>完全不會打亂你平常的複製貼上</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有網址的筆記<br><span style="color:var(--pur)">都用得到</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>讀書筆記</b><small>附上書籍連結</small></div>
+    <div class="card"><div class="e">🎬</div><b>學習資源</b><small>影片、文章整理</small></div>
+    <div class="card"><div class="e">💼</div><b>工作文件</b><small>雲端、表單連結</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行計畫</b><small>訂房、景點網址</small></div>
+  </div>
+  <div class="tip">💡 沒選文字直接貼網址？搭配 <b>#22 Auto Link Title</b>，<br>自動抓網頁標題當連結文字</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">馬上用</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Paste URL into selection</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>複製一個網址，回到筆記選取文字</p></div>
+    <div class="card"><div class="num">3</div><p>按貼上，連結完成 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 不用任何設定，裝好就能用；<br><b>手機版</b>選字後貼上也可以</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">選字、貼上<br>連結一秒完成 🔗</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Quick Switcher++<br>快速切換更強大 ⚡</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常存什麼連結</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
