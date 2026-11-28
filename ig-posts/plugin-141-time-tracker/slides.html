@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:40px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .g{color:#8ce99a}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.tt{background:#fff;border-radius:20px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:22px 24px}
+.tt .top{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.tt .btn{background:var(--pur);color:#fff;font-weight:700;font-size:36px;border-radius:12px;padding:12px 24px}
+.tt .btn.stop{background:#fa5252}
+.tt .in{flex:1;border:2px solid #e5defa;border-radius:12px;padding:12px 18px;font-size:36px;color:var(--sub)}
+.tt .run{font-family:'JetBrains Mono',monospace;font-size:36px;color:#fa5252;font-weight:700}
+.tt table{width:100%;border-collapse:collapse;font-size:35px;color:var(--ink)}
+.tt th{font-size:28px;color:var(--sub);text-align:left;padding:8px 10px;border-bottom:2px solid #f1eef8;font-weight:700}
+.tt td{padding:16px 10px;border-bottom:2px solid #f6f2ff}
+.tt td.m{font-family:'JetBrains Mono',monospace;color:var(--pur);font-weight:700;text-align:right}
+.tt th:last-child{text-align:right}
+.tt td.sub{padding-left:46px;color:#4b4462}
+.tt tr.on td{background:#fff5f5}
+.tt .tot{display:flex;justify-content:space-between;font-size:32px;font-weight:900;color:var(--ink);padding:14px 10px 2px}
+.tt .tot b{font-family:'JetBrains Mono',monospace;color:var(--pur)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #141</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Simple Time<br>Tracker</span><br>記錄時間<br><span class="hl">花去哪</span> ⏳</h1>
+  <p style="margin-top:36px;font-size:42px">按一下開始計時<br>做了什麼一清二楚</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">時間管理必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>一天忙到晚<br><span style="color:var(--pur)">卻不知道忙了什麼</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🤔 時間到底花去哪，說不出來</div>
+    <div class="card">💼 接案要算工時，只能用猜的</div>
+    <div class="card">📱 計時 App 要另外開，記錄又分散</div>
+  </div>
+  <div class="tip">💡 Simple Time Tracker <b>直接在筆記裡計時</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>放一個計時器<br><span style="color:var(--pur)">在筆記裡</span></h2>
+  <div class="code"><span class="cc">```</span><span class="g">simple-time-tracker</span>
+<span class="cc">```</span></div>
+  <div class="arrow">↓ 變成計時器</div>
+  <div class="tt"><div class="top"><span class="btn">▶ Start</span><span class="in">輸入要做的事…</span></div></div>
+  <div class="tip">✨ 輸入事項名稱，<b>按 Start 就開始計時</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Track -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>每件事花多久<br><span style="color:var(--pur)">自動記下來</span></h2>
+  <div class="tt">
+    <div class="top"><span class="btn stop">■ Stop</span><span class="run">⏺ 00:32:10</span></div>
+    <table>
+      <tr><th>事項</th><th>開始</th><th>花費</th></tr>
+      <tr><td>寫 IG 文案</td><td>09:00</td><td class="m">45m</td></tr>
+      <tr><td>回覆留言</td><td>09:50</td><td class="m">20m</td></tr>
+      <tr class="on"><td>剪影片 ⏺</td><td>10:15</td><td class="m">32m</td></tr>
+    </table>
+    <div class="tot">總計<b>1h 37m</b></div>
+  </div>
+  <div class="tip">💡 開始、結束時間和花費<b>自動算好</b>，<br>還有當天總計</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Nested -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>大專案拆小項<br><span style="color:var(--pur)">分開計時</span></h2>
+  <div class="tt">
+    <table>
+      <tr><th>事項</th><th>花費</th></tr>
+      <tr><td><b>📌 IG 貼文 #141</b></td><td class="m">1h 50m</td></tr>
+      <tr><td class="sub">└ 寫文案</td><td class="m">45m</td></tr>
+      <tr><td class="sub">└ 做圖卡</td><td class="m">1h 05m</td></tr>
+      <tr><td><b>📌 線上課程備課</b></td><td class="m">2h 10m</td></tr>
+    </table>
+  </div>
+  <div class="tip">✨ 一個專案底下分好幾段，<br><b>總時間自動加總</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>時間看得見<br><span style="color:var(--pur)">才管得住</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">💼</div><b>接案工時</b><small>報價有依據</small></div>
+    <div class="card"><div class="e">📖</div><b>讀書時數</b><small>每科花多久</small></div>
+    <div class="card"><div class="e">✍️</div><b>創作時間</b><small>一篇貼文做多久</small></div>
+    <div class="card"><div class="e">🗓️</div><b>每日紀錄</b><small>放進日記裡</small></div>
+  </div>
+  <div class="tip">💡 計時紀錄<b>存在筆記裡</b>，<br>不用另外開 App</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始記錄時間</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Simple Time Tracker</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板插入計時器<small>或手動打 simple-time-tracker 程式碼區塊</small></p></div>
+    <div class="card"><div class="num">3</div><p>輸入事項，按 Start 開始 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 想<b>專注倒數</b>用 #73 番茄鐘；<br>想知道<b>時間花去哪</b>，用這個</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">時間花在哪<br>一目了然 ⏳</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Multi-Column Markdown<br>筆記分欄排版 📰</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>開工前用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你時間都花在哪</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
