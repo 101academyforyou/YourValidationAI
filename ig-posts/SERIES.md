@@ -93,7 +93,8 @@
 | #89 | Pandoc Plugin | 筆記匯出 Word 檔 | ✅ 完成 |
 | #90 | Reminder | 筆記裡設定提醒通知 | ✅ 完成 |
 | #91 | Dictionary | 查單字不用切視窗 | ✅ 完成 |
-| #92 | Beautitab | 新分頁變漂亮 | 待製作 |
+| #92 | Beautitab | 新分頁變漂亮 | ✅ 完成 |
+| #93 | Lazy Plugin Loader | 外掛裝太多也不卡 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
