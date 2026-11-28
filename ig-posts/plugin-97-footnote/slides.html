@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px;font-size:28px;line-height:1.8;color:var(--ink)}
+.ed sup{color:var(--pur);font-weight:900;font-size:20px}
+.ed .fn{border-top:2px solid #ece8f5;margin-top:14px;padding-top:12px;font-size:23px;color:var(--sub);line-height:1.7}
+.ed .fn b{color:var(--pur)}
+.mono{font-family:'JetBrains Mono',monospace;font-variant-ligatures:none}
+.raw{background:#2a2140;color:#e6dcff;border-radius:18px;padding:20px 26px;font-size:24px;line-height:1.8;white-space:pre-wrap}
+.raw .k{color:#ffd479;font-weight:700}.raw .c{color:#7f7699}
+.cur{display:inline-block;width:3px;height:28px;background:var(--pur);vertical-align:middle;margin-left:2px}
+.jump{display:flex;flex-direction:column;gap:12px}
+.jump .card{padding:30px 34px;font-size:32px;color:var(--ink)}
+.jump .ar{text-align:center;font-size:34px;color:var(--pur);font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #97</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Footnote Shortcut</span><br>註腳<br><span class="hl">一鍵插入</span> 📌</h1>
+  <p style="margin-top:36px;font-size:44px">按一下快捷鍵<br>編號自動排好</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫報告必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想加註腳<br><span style="color:var(--pur)">步驟好麻煩</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🔣 要記得打 [^1] 這種語法</div>
+    <div class="card">🔢 加到第 8 個，編號搞混了</div>
+    <div class="card">📜 捲到文章最底下寫說明，再捲回來</div>
+  </div>
+  <div class="tip">💡 Footnote Shortcut 讓註腳<b>一個快捷鍵搞定</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">先認識註腳</span>
+  <h2>正文不被打斷<br><span style="color:var(--pur)">補充放在最下面</span></h2>
+  <div class="ed">
+    番茄工作法是 1980 年代發明的<sup>1</sup>，把工作切成一段段 25 分鐘的專注時間<sup>2</sup>。
+    <div class="fn"><b>1.</b> 由 Francesco Cirillo 提出，名稱來自番茄造型計時器。<br><b>2.</b> 時間長短可以依個人習慣調整。</div>
+  </div>
+  <div class="tip">✨ 出處、補充說明放在註腳，<br>文章<b>好讀又有根據</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Insert -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>按一下<br><span style="color:var(--pur)">編號自動產生</span></h2>
+  <div class="lbl" style="color:var(--sub)">⌨️ 游標在這裡，按快捷鍵</div>
+  <div class="raw mono">每段專注 25 分鐘<span class="k">[^2]</span><span class="c">  ← 自動插入</span>
+
+<span class="c">…（文章最底下）</span>
+[^1]: 由 Francesco Cirillo 提出
+<span class="k">[^2]: </span><span class="cur"></span><span class="c">  ← 游標自動跳到這</span></div>
+  <div class="tip">💡 自動算出<b>下一個編號</b>，同時在最底下建好說明欄，<br>游標直接跳過去讓你寫</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Jump back -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>寫完說明<br><span style="color:var(--pur)">再按一次跳回來</span></h2>
+  <div class="jump">
+    <div class="card">📝 在最底下寫好註腳內容</div>
+    <div class="ar">↓ 再按一次快捷鍵</div>
+    <div class="card" style="outline:4px solid var(--pur2)">↩️ 游標回到正文剛剛的位置，繼續寫</div>
+  </div>
+  <div class="tip">✨ 不用上下捲來捲去，<b>來回跳只要一個按鍵</b>，<br>寫作節奏不會被打斷</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>需要出處的筆記<br><span style="color:var(--pur)">都用得到</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎓</div><b>報告論文</b><small>標註參考資料</small></div>
+    <div class="card"><div class="e">📚</div><b>讀書筆記</b><small>記下頁數出處</small></div>
+    <div class="card"><div class="e">✍️</div><b>部落格文章</b><small>補充小知識</small></div>
+    <div class="card"><div class="e">💼</div><b>工作文件</b><small>附上數據來源</small></div>
+  </div>
+  <div class="tip">💡 也能用<b>名稱</b>當註腳，例如 [^深度工作]，<br>引用同一本書時更好認</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">註腳一鍵搞定</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Footnote Shortcut</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定 → 快捷鍵，搜尋 <b>Footnote</b></p></div>
+    <div class="card"><div class="num">3</div><p>綁定一組快捷鍵<small>例如 Ctrl + Shift + 6</small></p></div>
+    <div class="card"><div class="num">4</div><p>寫文章時按一下，註腳出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 註腳在<b>閱讀模式</b>會變成上標小數字，<br>匯出 PDF、Word 也都會保留</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">有憑有據<br>文章更專業 📌</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Notebook Navigator<br>全新的檔案總管 🗂️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫報告時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常用註腳嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
