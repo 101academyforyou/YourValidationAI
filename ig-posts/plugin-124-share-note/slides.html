@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.flow{display:flex;align-items:center;gap:12px}
+.flow .box{flex:1;background:#fff;border-radius:18px;box-shadow:0 12px 34px rgba(124,77,255,.15);padding:24px 12px;text-align:center}
+.flow .box .e{font-size:54px}
+.flow .box b{display:block;font-size:27px;color:var(--ink);margin-top:6px}
+.flow .box small{display:block;font-size:21px;color:var(--sub);margin-top:4px}
+.flow .ar{font-size:38px;color:var(--pur);flex:none}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.25);padding:10px;width:520px;margin:0 auto}
+.menu div{font-size:32px;padding:12px 16px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.toast{display:flex;align-items:center;gap:16px;background:#2a2640;color:#fff;border-radius:16px;padding:20px 26px;font-size:30px;margin-top:22px}
+.toast .u{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:22px;color:#c3a6ff}
+.web{background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(60,40,120,.2);overflow:hidden}
+.web .bar{display:flex;align-items:center;gap:10px;background:#f1eef8;padding:12px 16px}
+.web .bar i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.web .url{flex:1;background:#fff;border-radius:999px;padding:6px 16px;font-size:23px;color:var(--sub);font-family:'JetBrains Mono',monospace}
+.web .main{padding:24px 28px}
+.web h4{font-size:34px;color:var(--ink);margin-bottom:10px}
+.web p{font-size:27px;color:var(--ink);line-height:1.7}
+.co{border-left:6px solid #339af0;background:#e7f5ff;border-radius:10px;padding:12px 16px;font-size:25px;color:#1c7ed6;margin-top:12px}
+.vs{display:flex;flex-direction:column;gap:14px}
+.vs .card{padding:22px 28px;display:flex;align-items:center;gap:18px}
+.vs .n{flex:0 0 280px;font-size:29px;font-weight:900;color:var(--ink)}
+.vs .d{font-size:26px;color:var(--sub);line-height:1.5}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #124</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Share Note</span><br>一篇筆記<br><span class="hl">秒分享連結</span> 📤</h1>
+  <p style="margin-top:40px;font-size:44px">不用架站<br>點一下就有網址</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">分享超方便</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想給朋友看一篇筆記<br><span style="color:var(--pur)">好麻煩</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📋 複製到 LINE，格式全亂</div>
+    <div class="card">📄 匯出 PDF 再傳，步驟太多</div>
+    <div class="card">🌐 只分享一篇，不想架整個網站</div>
+  </div>
+  <div class="tip">💡 Share Note 讓<b>一篇筆記直接變成網址</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>點一下分享<br><span style="color:var(--pur)">網址自動複製</span></h2>
+  <div class="menu"><div>📋 複製筆記</div><div class="on">📤 Share Note</div><div>🗑️ 刪除</div></div>
+  <div class="toast">✅ 已複製分享連結<span class="u">note.sx/abc123</span></div>
+  <div class="tip">✨ 貼到 LINE、IG 私訊、Email，<br>對方<b>用瀏覽器就能看</b>，不用裝 Obsidian</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Look -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>排版、主題<br><span style="color:var(--pur)">跟 Obsidian 一樣</span></h2>
+  <div class="web">
+    <div class="bar"><i style="background:#ff8787"></i><i style="background:#fcc419"></i><i style="background:#51cf66"></i><span class="url">note.sx/abc123</span></div>
+    <div class="main"><h4>📚 讀書會資料：原子習慣</h4><p>這週討論第 3～4 章，重點是建立系統而不是設定目標。</p><div class="co">💡 下次聚會前，每人分享一個小習慣</div></div>
+  </div>
+  <div class="tip">💡 你用的<b>主題配色、提示框、圖片</b>都保留，<br>對方看到的就是你在 Obsidian 裡的樣子</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Update + privacy -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>改筆記<br><span style="color:var(--pur)">再按一次就更新</span></h2>
+  <div class="flow">
+    <div class="box"><div class="e">✏️</div><b>修改筆記</b><small>補充內容</small></div><div class="ar">→</div>
+    <div class="box"><div class="e">📤</div><b>再按分享</b><small>同一個網址</small></div><div class="ar">→</div>
+    <div class="box"><div class="e">🔄</div><b>對方重新整理</b><small>看到新版</small></div>
+  </div>
+  <div class="tip">✨ 網址不變，內容<b>隨時更新</b>；<br>不想分享了，也能<b>一鍵刪除</b>連結</div>
+  <div class="tip" style="margin-top:18px;background:#f3efff">🔒 預設會<b>加密</b>，只有拿到完整連結的人才看得到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare + uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 怎麼選？</span>
+  <h2>單篇分享<br><span style="color:var(--pur)">還是整個網站？</span></h2>
+  <div class="vs">
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="n">📤 Share Note</span><span class="d">一篇一個連結<br>不用設定，馬上分享</span></div>
+    <div class="card"><span class="n">🌱 Digital Garden</span><span class="d">#123 介紹過，整個網站<br>要先架站，適合長期經營</span></div>
+  </div>
+  <div class="uses" style="margin-top:20px">
+    <div class="card"><div class="e">👥</div><b>讀書會資料</b><small>傳給組員</small></div>
+    <div class="card"><div class="e">💼</div><b>會議紀錄</b><small>寄給同事</small></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">分享第一篇筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Share Note</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開要分享的筆記</p></div>
+    <div class="card"><div class="num">3</div><p>右上角「⋯」→ Share Note，貼上連結 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 免費版有<b>容量和保存期限</b>，<br>重要內容記得自己也留備份</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">好筆記<br>一鍵分享出去 📤</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Settings Search<br>設定項目一搜就到 🔍</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想分享給誰</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
