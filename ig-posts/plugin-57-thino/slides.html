@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.feed{background:#faf8ff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:20px;display:flex;flex-direction:column;gap:14px}
+.box{background:#fff;border-radius:18px;border:3px solid var(--pur2);padding:16px 20px}
+.box .ph{font-size:26px;color:var(--sub)}
+.box .ph b{color:var(--ink);font-weight:500}
+.box .ph b::after{content:"|";color:var(--pur)}
+.box .bt{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.box .bt span{font-size:22px;color:var(--sub)}
+.box .bt i{font-style:normal;background:var(--pur);color:#fff;font-weight:900;font-size:22px;padding:8px 20px;border-radius:12px}
+.memo{background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 4px 14px rgba(124,77,255,.08)}
+.memo .tm{font-size:20px;color:var(--sub);font-family:'JetBrains Mono',monospace;margin-bottom:6px}
+.memo .tx{font-size:27px;color:var(--ink);line-height:1.6}
+.memo .tg{color:var(--pur);font-weight:700}
+.memo .ck{display:inline-block;width:24px;height:24px;border:3px solid var(--pur2);border-radius:6px;vertical-align:middle;margin-right:8px}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .h{color:#ffd479}.code .c{color:#7f7699}.code .g{color:#8ce99a}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.tags{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.tags span{font-size:26px;font-weight:700;padding:8px 18px;border-radius:999px;background:#fff;color:var(--ink);box-shadow:0 4px 12px rgba(124,77,255,.1)}
+.tags span.on{background:var(--pur);color:#fff}
+.cmp{display:flex;gap:20px}
+.cmp .card{flex:1;padding:28px 26px}
+.cmp h3{font-size:34px;margin-bottom:6px}
+.cmp .sub{font-size:26px;font-weight:700;margin-bottom:14px}
+.cmp li{font-size:27px;list-style:none;line-height:1.6;color:var(--ink);margin-bottom:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #57</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Thino</span><br>像發動態一樣<br><span class="hl">記筆記</span> 💬</h1>
+  <p style="margin-top:40px;font-size:44px">一句話也能記<br>碎片想法不再流失</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">隨手記神器</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>只是一句話<br><span style="color:var(--pur)">不值得開一篇筆記</span> 🤏</h2>
+  <div class="pain">
+    <div class="card">💭 突然的念頭，懶得想檔名</div>
+    <div class="card">📱 隨手記在 LINE 傳給自己，後來找不到</div>
+    <div class="card">🗑️ 零碎想法太多，最後都忘了</div>
+  </div>
+  <div class="tip">💡 Thino 讓你<b>像發動態一樣</b>隨手記！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>一個輸入框<br><span style="color:var(--pur)">記完自動排成時間軸</span></h2>
+  <div class="feed">
+    <div class="box"><div class="ph"><b>想到可以做 AI 工作流系列 #靈感</b></div><div class="bt"><span>#標籤　☑ 待辦　🖼️ 圖片</span><i>記下 ✓</i></div></div>
+    <div class="memo"><div class="tm">14:32</div><div class="tx">今天的讀書會很有收穫，下次帶《深度工作力》<span class="tg"> #讀書</span></div></div>
+    <div class="memo"><div class="tm">10:05</div><div class="tx"><span class="ck"></span>回覆粉絲留言 <span class="tg">#IG</span></div></div>
+    <div class="memo"><div class="tm">08:20</div><div class="tx">早上散步想到：筆記不是存起來，是要用出來 <span class="tg">#靈感</span></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Daily note -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最貼心</span>
+  <h2>記下的內容<br><span style="color:var(--pur)">自動存進今天的日記</span></h2>
+  <div class="lbl" style="color:var(--sub)">📄 2026-11-28.md</div>
+  <div class="code"><span class="h"># 2026-11-28</span>
+
+- <span class="g">08:20</span> 筆記不是存起來，是要用出來 #靈感
+- <span class="g">10:05</span> [ ] 回覆粉絲留言 #IG
+- <span class="g">14:32</span> 下次帶《深度工作力》 #讀書</div>
+  <div class="tip">✨ 每一則都<b>附上時間</b>，存在你自己的 Markdown 檔，<br>不怕資料被綁住，也能搭配 <b>#01 Calendar</b> 回顧</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Tags + search -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>用標籤分類<br><span style="color:var(--pur)">一點就篩出來</span></h2>
+  <div class="tags"><span>全部</span><span class="on">#靈感</span><span>#讀書</span><span>#IG</span><span>#生活</span></div>
+  <div class="feed">
+    <div class="memo"><div class="tm">11/28 08:20</div><div class="tx">筆記不是存起來，是要用出來 <span class="tg">#靈感</span></div></div>
+    <div class="memo"><div class="tm">11/27 21:10</div><div class="tx">可以做一篇「外掛總整理」<span class="tg">#靈感</span></div></div>
+    <div class="memo"><div class="tm">11/25 16:45</div><div class="tx">想試試用 AI 自動整理週記 <span class="tg">#靈感</span></div></div>
+  </div>
+  <div class="tip">🔍 也能用關鍵字搜尋，<b>好幾週前的碎片也找得回來</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Free vs Pro -->
+<section class="s mid">
+  <span class="step">使用前先知道 ⚠️</span>
+  <h2>免費版就夠用<br><span style="color:var(--pur)">進階功能要付費</span></h2>
+  <div class="cmp">
+    <div class="card" style="outline:4px solid var(--pur2)"><h3>🆓 免費版</h3><div class="sub" style="color:var(--pur)">新手推薦</div><ul><li>✅ 隨手記、時間軸</li><li>✅ 標籤、搜尋</li><li>✅ 存進每日筆記</li></ul></div>
+    <div class="card"><h3>💎 Pro 版</h3><div class="sub" style="color:var(--sub)">需要付費</div><ul><li>➕ 更多檢視方式</li><li>➕ 進階同步功能</li><li>➕ 更多自訂選項</li></ul></div>
+  </div>
+  <div class="tip">💡 先用免費版試試，覺得好用<b>再考慮升級</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始隨手記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Thino</b><small>作者 Boninall → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>點側邊欄的 <b>Thino 圖示</b> 打開</p></div>
+    <div class="card"><div class="num">3</div><p>在輸入框打字，按「記下」🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 想到就記，週末再把好點子整理成正式筆記，<br>搭配 <b>#45 Note Refactor</b> 拆成獨立筆記更方便</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每個小念頭<br>都值得被記住 💬</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Hider<br>隱藏介面，畫面更清爽 🙈</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都記在哪</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
