@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.hm{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:20px 22px}
+.hm h4{font-size:28px;color:var(--ink);margin-bottom:12px;display:flex;justify-content:space-between}
+.hm h4 small{font-size:22px;color:var(--pur)}
+.hm .g{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;gap:5px}
+.hm .g i{display:block;aspect-ratio:1;border-radius:4px}
+.l0{background:#efecf5}.l1{background:#c6e9c9}.l2{background:#7fd38a}.l3{background:#3fb456}.l4{background:#22863a}
+.leg{display:flex;align-items:center;gap:6px;justify-content:flex-end;margin-top:10px;font-size:19px;color:var(--sub)}
+.leg i{width:20px;height:20px;border-radius:4px;display:inline-block}
+.code{font-size:28px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g2{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.pop{display:inline-block;background:#2a2640;color:#fff;border-radius:12px;padding:12px 18px;font-size:24px;margin-top:14px}
+.vs{display:flex;flex-direction:column;gap:14px}
+.vs .card{padding:24px 30px}
+.vs .n{display:block;font-size:32px;font-weight:900;color:var(--ink);margin-bottom:6px}
+.vs .d{display:block;font-size:27px;color:var(--sub);line-height:1.6}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #132</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Contribution Graph</span><br>寫作打卡<br><span class="hl">熱力圖</span> 🟩</h1>
+  <p style="margin-top:36px;font-size:44px">每天寫了多少筆記<br>一張圖看見累積</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">自律控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>每天都有寫筆記<br><span style="color:var(--pur)">卻感覺沒進步</span> 😶</h2>
+  <div class="pain">
+    <div class="card">📉 看不到自己累積了多少</div>
+    <div class="card">🗓️ 哪幾天偷懶，完全沒印象</div>
+    <div class="card">💪 缺少一點繼續寫的動力</div>
+  </div>
+  <div class="tip">💡 Contribution Graph 把寫筆記<b>變成綠色格子</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Look -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>像 GitHub 一樣<br><span style="color:var(--pur)">一格一天</span></h2>
+  <div class="hm"><h4>📝 2026 筆記熱力圖<small>共 284 篇</small></h4><div class="g" id="g1"></div>
+    <div class="leg">少<i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i>多</div></div>
+  <div class="tip">✨ 那天寫越多，格子<b>越綠</b>；<br>一整年的努力，一張圖看完</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Auto -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最省事</span>
+  <h2>不用打卡<br><span style="color:var(--pur)">自動幫你算</span></h2>
+  <div class="hm"><h4>🗓️ 最近 12 週</h4><div class="g" id="g2" style="grid-template-rows:repeat(7,1fr)"></div></div>
+  <div class="pop">🟩 12/17：新增 4 篇筆記</div>
+  <div class="tip">💡 依照筆記的<b>建立日期</b>自動統計，<br>不用額外記錄；滑過格子還能看當天寫了幾篇</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Filter -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>指定資料夾、標籤<br><span style="color:var(--pur)">只看想看的</span></h2>
+  <div class="code"><span class="cc">```</span><span class="kk">contributionGraph</span>
+<span class="kk">title:</span> <span class="y">讀書筆記熱力圖</span>
+<span class="kk">dataSource:</span> <span class="g2">讀書筆記</span>
+<span class="kk">fillTheScreen:</span> <span class="g2">true</span>
+<span class="cc">```</span></div>
+  <div class="tip">✨ 可以只統計<b>某個資料夾或標籤</b>，<br>也有<b>圖形化設定畫面</b>，不用自己寫</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">怎麼選？</span>
+  <h2>跟 Heatmap Calendar<br><span style="color:var(--pur)">差在哪</span></h2>
+  <div class="vs">
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="n">🟩 Contribution Graph</span><span class="d">自動統計<b>寫了幾篇筆記</b>，有圖形化設定，新手友善</span></div>
+    <div class="card"><span class="n">🔥 Heatmap Calendar</span><span class="d">#38 介紹過，要寫 Dataview 程式，<br>可以追蹤任何數字（運動、喝水）</span></div>
+  </div>
+  <div class="uses" style="margin-top:20px">
+    <div class="card"><div class="e">✍️</div><b>寫作習慣</b><small>每天寫一點</small></div>
+    <div class="card"><div class="e">📚</div><b>讀書紀錄</b><small>讀書筆記累積</small></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">看見你的累積</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Contribution Graph</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板執行「建立熱力圖」<small>用設定畫面選資料範圍</small></p></div>
+    <div class="card"><div class="num">3</div><p>放在首頁，每天看著格子變綠 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 放進 <b>#12 Homepage</b> 首頁，<br>一打開 Obsidian 就看到自己的努力</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每個綠格子<br>都是你的努力 🟩</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Number Headings<br>標題自動編號 🔢</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你今年寫幾篇</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+<script>
+function fill(id,n,seed){let s=seed,h='';for(let i=0;i<n;i++){s=(s*9301+49297)%233280;const r=s/233280;const l=r<.25?0:r<.5?1:r<.72?2:r<.9?3:4;h+=`<i class="l${l}"></i>`}document.getElementById(id).innerHTML=h}
+fill('g1',7*26,7);fill('g2',7*12,3);
+</script>
+</body></html>

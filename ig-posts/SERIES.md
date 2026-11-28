@@ -133,7 +133,8 @@
 | #129 | File Color | 資料夾、檔案上色 | ✅ 完成 |
 | #130 | Better Command Palette | 指令面板升級版 | ✅ 完成 |
 | #131 | Tasks Calendar | 待辦排進行事曆 | ✅ 完成 |
-| #132 | Contribution Graph | 寫作打卡熱力圖 | 待製作 |
+| #132 | Contribution Graph | 寫作打卡熱力圖 | ✅ 完成 |
+| #133 | Number Headings | 標題自動編號 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
