@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.exp{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:14px 18px}
+.exp .r{display:flex;align-items:center;gap:10px;font-size:25px;color:var(--ink);padding:9px 10px;border-radius:10px}
+.exp .r.l2{padding-left:40px;font-size:23px}
+.exp .r.new{background:#d3f9d8;color:#2b8a3e;font-weight:700}
+.exp .r.mess{color:#c92a2a}
+.flow{display:flex;align-items:center;gap:14px}
+.flow .box{flex:1;background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 16px;text-align:center}
+.flow .box .e{font-size:52px}
+.flow .box b{display:block;font-size:26px;color:var(--ink);margin-top:6px}
+.flow .box small{display:block;font-size:21px;color:var(--sub);margin-top:4px;font-family:'JetBrains Mono',monospace}
+.flow .ar{font-size:40px;color:var(--pur);flex:none}
+.rules{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:12px 26px}
+.rules .h,.rules .r{display:grid;grid-template-columns:1fr 50px 1fr;align-items:center;padding:14px 0;border-bottom:2px solid #f6f2ff}
+.rules .h{font-size:22px;color:var(--sub);font-weight:700}
+.rules .r{font-size:25px;color:var(--ink)}
+.rules .r:last-child{border-bottom:0}
+.rules .tg{font-family:'JetBrains Mono',monospace;color:var(--pur);background:#efe8ff;border-radius:8px;padding:4px 12px;justify-self:start}
+.rules .ar{color:var(--pur);text-align:center;font-size:28px}
+.code{font-size:26px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.modes{display:flex;gap:16px}
+.modes .card{flex:1;padding:26px 24px;text-align:center}
+.modes .e{font-size:48px}
+.modes b{display:block;font-size:29px;color:var(--ink);margin-top:8px}
+.modes small{display:block;font-size:23px;color:var(--sub);margin-top:6px;line-height:1.5}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #83</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Auto Note Mover</span><br>筆記<br><span class="hl">自動歸檔</span> 📦</h1>
+  <p style="margin-top:36px;font-size:44px">加個標籤<br>筆記自己跑去對的資料夾</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">懶人整理術</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>新筆記<br><span style="color:var(--pur)">全部堆在根目錄</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📥 隨手記的筆記，越堆越多</div>
+    <div class="card">🖱️ 每篇都要手動拖到資料夾</div>
+    <div class="card">🤯 資料夾一多，不知道該放哪</div>
+  </div>
+  <div class="tip">💡 Auto Note Mover 照規則<b>自動幫你搬</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>不用拖曳<br><span style="color:var(--pur)">自動各就各位</span></h2>
+  <div style="display:flex;gap:18px">
+    <div style="flex:1"><div class="lbl" style="color:var(--sub)">😩 原本</div>
+      <div class="exp"><div class="r mess">📄 原子習慣心得</div><div class="r mess">📄 週會紀錄 12/8</div><div class="r mess">📄 IG 貼文點子</div><div class="r mess">📄 週會紀錄 12/1</div></div></div>
+    <div style="flex:1"><div class="lbl" style="color:var(--pur)">😍 自動歸檔</div>
+      <div class="exp"><div class="r">📁 讀書筆記</div><div class="r l2">📄 原子習慣心得</div><div class="r">📁 會議紀錄</div><div class="r l2">📄 週會紀錄 ×2</div><div class="r">📁 靈感</div><div class="r l2">📄 IG 貼文點子</div></div></div>
+  </div>
+  <div class="tip">✨ 只要加上標籤，<b>筆記自己跑去對的資料夾</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Tag rule -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>依標籤<br><span style="color:var(--pur)">自動搬家</span></h2>
+  <div class="rules">
+    <div class="h"><span>有這個標籤</span><span></span><span>就搬到</span></div>
+    <div class="r"><span class="tg">#讀書</span><span class="ar">→</span><span>📁 讀書筆記</span></div>
+    <div class="r"><span class="tg">#會議</span><span class="ar">→</span><span>📁 會議紀錄</span></div>
+    <div class="r"><span class="tg">#靈感</span><span class="ar">→</span><span>📁 靈感</span></div>
+    <div class="r"><span class="tg">#食譜</span><span class="ar">→</span><span>📁 生活/食譜</span></div>
+  </div>
+  <div class="tip">💡 設定一次規則，之後寫筆記<b>加上標籤就好</b>，<br>不用再想要放哪個資料夾</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Title rule -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>依筆記名稱<br><span style="color:var(--pur)">也能自動分類</span></h2>
+  <div class="flow">
+    <div class="box"><div class="e">📄</div><b>週會紀錄 12/8</b><small>名稱有「週會」</small></div>
+    <div class="ar">→</div>
+    <div class="box"><div class="e">📁</div><b>會議紀錄</b><small>自動搬過去</small></div>
+  </div>
+  <div class="flow" style="margin-top:18px">
+    <div class="box"><div class="e">📄</div><b>2026-12-08</b><small>名稱是日期</small></div>
+    <div class="ar">→</div>
+    <div class="box"><div class="e">📁</div><b>日記</b><small>自動搬過去</small></div>
+  </div>
+  <div class="tip">✨ 標題有固定格式的筆記，<b>連標籤都不用加</b>；<br>也能設定排除資料夾，不想被搬的就不動</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Modes -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>自動搬<br><span style="color:var(--pur)">還是手動搬？</span></h2>
+  <div class="modes">
+    <div class="card"><div class="e">⚡</div><b>自動模式</b><small>筆記一符合規則<br>馬上搬過去</small></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><div class="e">👆</div><b>手動模式</b><small>寫完執行指令<br>才一次搬好</small></div>
+  </div>
+  <div class="tip">💡 剛開始建議用<b>手動模式</b>，<br>確認規則沒問題，再切換成自動</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記自動歸檔</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Auto Note Mover</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定 → 新增規則<small>選資料夾 + 填標籤或名稱</small></p></div>
+    <div class="card"><div class="num">3</div><p>選擇自動或手動模式</p></div>
+    <div class="card"><div class="num">4</div><p>寫筆記加上標籤，看它自己搬家 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#04 Templater</b>，範本裡先寫好標籤，<br>建立筆記就自動歸檔</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">整理交給規則<br>你只管寫 📦</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Janitor<br>筆記庫大掃除 🧹</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有幾個資料夾</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
