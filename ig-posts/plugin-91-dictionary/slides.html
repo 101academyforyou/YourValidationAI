@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&family=Noto+Serif:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 26px;font-size:27px;line-height:1.7;color:var(--ink);font-family:'Noto Serif',serif}
+.sel{background:#c8b6ff;border-radius:4px;padding:0 4px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.25);padding:10px;width:440px}
+.menu div{font-size:24px;padding:10px 14px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.dict{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:22px 26px}
+.dict .w{font-family:'Noto Serif',serif;font-size:46px;font-weight:700;color:var(--ink)}
+.dict .ph{font-family:'JetBrains Mono',monospace;font-size:24px;color:var(--sub);display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.dict .ph span{background:var(--pur);color:#fff;border-radius:999px;padding:2px 12px;font-family:'Noto Sans TC';font-size:20px}
+.dict .pos{display:inline-block;font-size:20px;font-weight:700;background:#efe8ff;color:var(--pur);border-radius:8px;padding:2px 10px;margin:8px 0 4px}
+.dict .df{font-size:25px;color:var(--ink);line-height:1.6;font-family:'Noto Serif',serif}
+.dict .ex{font-size:22px;color:var(--sub);font-style:italic;font-family:'Noto Serif',serif;margin-top:2px}
+.syn{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.syn span{font-size:23px;padding:6px 16px;border-radius:999px;background:#f6f2ff;color:var(--pur);font-weight:700}
+.code{font-size:25px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #91</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Dictionary</span><br>查單字<br><span class="hl">不用切視窗</span> 📖</h1>
+  <p style="margin-top:40px;font-size:44px">讀英文文章時<br>右鍵就能查</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">學英文必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>讀英文筆記<br><span style="color:var(--pur)">一直切去查字典</span> 😵</h2>
+  <div class="pain">
+    <div class="card">🔀 開瀏覽器查，查完思緒就斷了</div>
+    <div class="card">📝 查過的單字，下次又忘記</div>
+    <div class="card">🔁 同義字想換著用，又要另外查</div>
+  </div>
+  <div class="tip">💡 Dictionary 讓你<b>在 Obsidian 裡直接查</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Right click -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>選取單字<br><span style="color:var(--pur)">右鍵就能查</span></h2>
+  <div class="ed">Small habits can make a <span class="sel">remarkable</span> difference over time.</div>
+  <div style="display:flex;justify-content:center;margin-top:-6px"><div class="menu"><div>✂️ 剪下</div><div>📋 複製</div><div class="on">📖 Look up "remarkable"</div></div></div>
+  <div class="tip">✨ 不用離開筆記，<b>選字 → 右鍵 → 查詢</b>，<br>解釋直接出現在側邊欄</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Result -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>發音、詞性、例句<br><span style="color:var(--pur)">一次看完</span></h2>
+  <div class="dict">
+    <div class="w">remarkable</div>
+    <div class="ph">/rɪˈmɑːrkəbl/ <span>🔊 發音</span></div>
+    <div class="pos">adjective</div>
+    <div class="df">Worthy of attention; striking.</div>
+    <div class="ex">"a remarkable achievement"</div>
+  </div>
+  <div class="tip">💡 音標、<b>真人發音</b>、詞性、英英解釋、例句，<br>側邊欄就是一本字典</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Synonyms -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>同義字、反義字<br><span style="color:var(--pur)">寫作換著用</span></h2>
+  <div class="dict">
+    <div class="w" style="font-size:38px">remarkable</div>
+    <div class="pos">synonyms</div>
+    <div class="syn"><span>extraordinary</span><span>notable</span><span>striking</span><span>impressive</span><span>outstanding</span></div>
+    <div class="pos" style="margin-top:18px">antonyms</div>
+    <div class="syn"><span style="background:#fff0f0;color:#e03131">ordinary</span><span style="background:#fff0f0;color:#e03131">common</span><span style="background:#fff0f0;color:#e03131">unremarkable</span></div>
+  </div>
+  <div class="tip">✨ 寫英文不想一直重複同一個字？<br><b>點同義字</b>還能繼續查下去</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 New note -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>一鍵建立<br><span style="color:var(--pur)">單字筆記</span></h2>
+  <div class="code"><span class="cc">--- remarkable.md ---</span>
+<span class="y"># remarkable</span>
+/rɪˈmɑːrkəbl/
+<span class="kk">## adjective</span>
+- Worthy of attention; striking.
+<span class="kk">## synonyms</span>
+extraordinary, notable, striking</div>
+  <div class="tip">💡 查過的字存成筆記，<b>累積自己的單字本</b>；<br>搭配 <b>#17 Spaced Repetition</b> 做成單字卡複習</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記裡查單字</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Dictionary</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選擇查詢語言<small>例如英文</small></p></div>
+    <div class="card"><div class="num">3</div><p>選取單字 → 右鍵 → Look up</p></div>
+    <div class="card"><div class="num">4</div><p>側邊欄看到解釋 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 字典資料來自網路，<b>要連網</b>才能查；<br>解釋是英英字典，適合想練英文的人</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">邊讀邊查<br>單字自然記住 📖</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Beautitab<br>新分頁變漂亮 🌅</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>學英文時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最近學的單字</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

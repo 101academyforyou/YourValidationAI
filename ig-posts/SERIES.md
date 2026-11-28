@@ -92,7 +92,8 @@
 | #88 | Smart Random Note | 隨機複習舊筆記 | ✅ 完成 |
 | #89 | Pandoc Plugin | 筆記匯出 Word 檔 | ✅ 完成 |
 | #90 | Reminder | 筆記裡設定提醒通知 | ✅ 完成 |
-| #91 | Dictionary | 查單字不用切視窗 | 待製作 |
+| #91 | Dictionary | 查單字不用切視窗 | ✅ 完成 |
+| #92 | Beautitab | 新分頁變漂亮 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
