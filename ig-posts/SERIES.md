@@ -123,7 +123,8 @@
 | #119 | Fantasy Statblocks | 角色卡、怪物卡 | ✅ 完成 |
 | #120 | Copy Block Link | 一鍵複製段落連結 | ✅ 完成 |
 | #121 | Remember Cursor Position | 打開筆記回到上次位置 | ✅ 完成 |
-| #122 | Slash Commander | 斜線選單自己排 | 待製作 |
+| #122 | Slash Commander | 斜線選單自己排 | ✅ 完成 |
+| #123 | Digital Garden | 筆記一鍵變網站 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

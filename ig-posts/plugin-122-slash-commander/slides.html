@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 24px;font-size:30px;color:var(--ink);font-family:'JetBrains Mono',monospace}
+.menu{background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(60,40,120,.25);padding:10px;margin-top:10px}
+.menu .it{display:flex;align-items:center;gap:14px;font-size:27px;padding:12px 16px;border-radius:10px;color:var(--ink)}
+.menu .it.on{background:#f3efff;color:var(--pur);font-weight:700}
+.menu .it .ic{width:44px;height:44px;border-radius:10px;background:#f3efff;display:flex;align-items:center;justify-content:center;font-size:24px;flex:none}
+.menu .it small{margin-left:auto;font-size:20px;color:var(--sub);font-weight:400}
+.menu.dull .it{font-size:22px;padding:8px 14px;color:#6b6385}
+.vs{display:flex;gap:16px}
+.vs>div{flex:1}
+.set{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px 26px}
+.set .row{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:31px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set .hd{color:#c9c0e0;font-size:24px}
+.set .x{margin-left:auto;color:var(--sub);font-size:24px}
+.set .add{color:var(--pur);font-weight:700}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #122</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Slash Commander</span><br>斜線選單<br><span class="hl">自己排</span> ⚡</h1>
+  <p style="margin-top:36px;font-size:44px">打一個 / <br>只出現你常用的功能</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">Notion 愛好者必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>打 / 跳出選單<br><span style="color:var(--pur)">指令多到找不到</span> 😵</h2>
+  <div class="pain">
+    <div class="card">📜 上百個指令全擠在一起</div>
+    <div class="card">🔤 名稱都是英文，看不懂</div>
+    <div class="card">🔍 每次都要打好幾個字才找到</div>
+  </div>
+  <div class="tip">💡 Slash Commander 讓斜線選單<b>只放你要的</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>一長串英文<br><span style="color:var(--pur)">變成精選清單</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😵 內建</div>
+      <div class="ed" style="font-size:24px">/</div>
+      <div class="menu dull"><div class="it">Add file property</div><div class="it">Toggle bold</div><div class="it">Open graph view</div><div class="it">Copy file path</div><div class="it">Insert template</div><div class="it">Toggle fold</div><div class="it">… 還有 200 個</div></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 Slash Commander</div>
+      <div class="ed" style="font-size:24px">/</div>
+      <div class="menu"><div class="it on"><span class="ic">📋</span>插入範本</div><div class="it"><span class="ic">✅</span>待辦清單</div><div class="it"><span class="ic">📊</span>插入表格</div><div class="it"><span class="ic">🖍️</span>螢光筆</div><div class="it"><span class="ic">🍅</span>番茄鐘</div></div></div>
+  </div>
+  <div class="tip">✨ 只留常用的、<b>改成中文名稱</b>，一眼找到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Pick -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>挑選指令<br><span style="color:var(--pur)">排好順序</span></h2>
+  <div class="set">
+    <div class="row"><span class="hd">⋮⋮</span>📋 插入範本<span class="x">✕</span></div>
+    <div class="row"><span class="hd">⋮⋮</span>✅ 待辦清單<span class="x">✕</span></div>
+    <div class="row"><span class="hd">⋮⋮</span>📊 插入表格<span class="x">✕</span></div>
+    <div class="row"><span class="hd">⋮⋮</span>🖍️ 螢光筆<span class="x">✕</span></div>
+    <div class="row add">＋ 新增指令</div>
+  </div>
+  <div class="tip">💡 從所有指令裡<b>挑出常用的</b>，拖曳排序，<br>其他外掛的指令也能加進來</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Rename -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>改名、換圖示<br><span style="color:var(--pur)">中文更好找</span></h2>
+  <div class="set">
+    <div class="row" style="font-family:'JetBrains Mono';font-size:24px;color:var(--sub)">Templater: Open insert template modal</div>
+    <div style="text-align:center;font-size:34px;color:var(--pur)">↓</div>
+    <div class="row" style="font-size:30px"><span class="ic" style="width:50px;height:50px;border-radius:12px;background:#f3efff;display:flex;align-items:center;justify-content:center">📋</span><b>插入範本</b></div>
+  </div>
+  <div class="ed" style="margin-top:20px">/範<span style="display:inline-block;width:3px;height:30px;background:var(--pur);vertical-align:middle"></span></div>
+  <div class="menu"><div class="it on"><span class="ic">📋</span>插入範本</div></div>
+  <div class="tip">✨ 改成中文後，<b>打中文就能搜尋</b>到指令</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Options -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>觸發方式<br><span style="color:var(--pur)">也能自訂</span></h2>
+  <div class="set">
+    <div class="row">⌨️ 觸發符號<span class="x" style="font-family:'JetBrains Mono';color:var(--pur);font-size:26px">/ 或 、</span></div>
+    <div class="row">📍 只在行首觸發<span class="x">避免打網址時跳出</span></div>
+    <div class="row">📱 手機、電腦分開設定<span class="x">各自一套</span></div>
+  </div>
+  <div class="tip">💡 用中文輸入法時，可以把觸發符號設成<b>「、」</b>，<br>不用切換輸入法就能叫出選單</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">打造斜線選單</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Slash Commander</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>關閉內建的「斜線指令」<small>避免出現兩個選單</small></p></div>
+    <div class="card"><div class="num">3</div><p>外掛設定新增常用指令、改名</p></div>
+    <div class="card"><div class="num">4</div><p>筆記裡打 / 試試看 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#13 Commander</b>，工具列、斜線選單<br>都放你最常用的功能</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">打一個 /<br>常用功能全到位 ⚡</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Digital Garden<br>筆記一鍵變網站 🌱</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常用的指令</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
