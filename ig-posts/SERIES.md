@@ -124,7 +124,8 @@
 | #120 | Copy Block Link | 一鍵複製段落連結 | ✅ 完成 |
 | #121 | Remember Cursor Position | 打開筆記回到上次位置 | ✅ 完成 |
 | #122 | Slash Commander | 斜線選單自己排 | ✅ 完成 |
-| #123 | Digital Garden | 筆記一鍵變網站 | 待製作 |
+| #123 | Digital Garden | 筆記一鍵變網站 | ✅ 完成 |
+| #124 | Share Note | 一篇筆記秒分享連結 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

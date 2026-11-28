@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:28px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.web{background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(60,40,120,.2);overflow:hidden}
+.web .bar{display:flex;align-items:center;gap:10px;background:#f1eef8;padding:12px 16px}
+.web .bar i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.web .url{flex:1;background:#fff;border-radius:999px;padding:6px 16px;font-size:24px;color:var(--sub);font-family:'JetBrains Mono',monospace}
+.web .body{display:flex;min-height:400px}
+.web .side{flex:0 0 32%;background:#faf8ff;padding:16px;border-right:2px solid #eee8fa}
+.web .side div{font-size:26px;color:var(--ink);padding:6px 4px}
+.web .side div.on{color:var(--pur);font-weight:700}
+.web .main{flex:1;padding:20px 24px}
+.web h4{font-size:34px;color:var(--ink);margin-bottom:10px}
+.web p{font-size:28px;color:var(--ink);line-height:1.7}
+.web .lk{color:#2b8a3e;background:#ebfbee;border-radius:6px;padding:0 6px;font-weight:700}
+.flow{display:flex;align-items:center;gap:12px}
+.flow .box{flex:1;background:#fff;border-radius:18px;box-shadow:0 12px 34px rgba(124,77,255,.15);padding:22px 12px;text-align:center}
+.flow .box .e{font-size:50px}
+.flow .box b{display:block;font-size:25px;color:var(--ink);margin-top:6px}
+.flow .box small{display:block;font-size:20px;color:var(--sub);margin-top:4px}
+.flow .ar{font-size:36px;color:var(--pur);flex:none}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:16px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:20px 32px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:32px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:25px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #123</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Digital Garden</span><br>筆記<br><span class="hl">一鍵變網站</span> 🌱</h1>
+  <p style="margin-top:36px;font-size:44px">免費架站<br>把知識分享給全世界</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">創作者必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想分享筆記<br><span style="color:var(--pur)">卻不知道怎麼做</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">📋 複製到部落格，格式全跑掉</div>
+    <div class="card">🔗 雙向連結貼出去就失效</div>
+    <div class="card">💸 官方 Publish 要付月費</div>
+  </div>
+  <div class="tip">💡 Digital Garden 讓筆記<b>免費變成網站</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Look -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>你的筆記<br><span style="color:var(--pur)">變成個人網站</span></h2>
+  <div class="web">
+    <div class="bar"><i style="background:#ff8787"></i><i style="background:#fcc419"></i><i style="background:#51cf66"></i><span class="url">my-garden.vercel.app</span></div>
+    <div class="body">
+      <div class="side"><div class="on">🌱 首頁</div><div>📚 讀書筆記</div><div>🧩 Obsidian 教學</div><div>✍️ 學習心得</div></div>
+      <div class="main"><h4>Obsidian 新手入門</h4><p>Obsidian 是一款本地筆記軟體，搭配 <span class="lk">雙向連結</span> 和 <span class="lk">外掛</span>，可以打造自己的第二大腦……</p></div>
+    </div>
+  </div>
+  <div class="tip">✨ 雙向連結<b>照樣能點</b>，排版和 Obsidian 一樣漂亮</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Publish -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>想公開的筆記<br><span style="color:var(--pur)">勾一下就發布</span></h2>
+  <div class="code"><span class="cc">--- Obsidian 新手入門.md ---</span>
+<span class="kk">dg-publish:</span> <span class="g">true</span>
+<span class="cc">---</span></div>
+  <div class="arrow">↓ 執行發布指令</div>
+  <div class="flow">
+    <div class="box"><div class="e">📝</div><b>寫筆記</b><small>加上屬性</small></div><div class="ar">→</div>
+    <div class="box"><div class="e">🚀</div><b>一鍵發布</b><small>自動上傳</small></div><div class="ar">→</div>
+    <div class="box"><div class="e">🌐</div><b>網站更新</b><small>幾分鐘內</small></div>
+  </div>
+  <div class="tip">💡 <b>只有勾選的筆記</b>會公開，私人筆記安全留在電腦裡</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Features -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>Obsidian 的功能<br><span style="color:var(--pur)">網站上都保留</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🔗</div><b>雙向連結</b><small>點了就跳頁</small></div>
+    <div class="card"><div class="e">🕸️</div><b>關聯圖譜</b><small>網站上也看得到</small></div>
+    <div class="card"><div class="e">💬</div><b>提示框</b><small>Callout 照樣顯示</small></div>
+    <div class="card"><div class="e">🔍</div><b>全站搜尋</b><small>訪客也能搜</small></div>
+  </div>
+  <div class="tip">✨ 還能選<b>主題配色</b>、設定首頁，打造自己的風格</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>知識分享<br><span style="color:var(--pur)">多一個管道</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎓</div><b>線上講義</b><small>學生直接看網頁</small></div>
+    <div class="card"><div class="e">📚</div><b>讀書筆記</b><small>公開分享心得</small></div>
+    <div class="card"><div class="e">💼</div><b>作品集</b><small>展示專業</small></div>
+    <div class="card"><div class="e">📱</div><b>IG 延伸</b><small>貼文放完整版</small></div>
+  </div>
+  <div class="tip">💡 IG 貼文寫不下的內容，<b>放網站連結</b>讓粉絲看完整版</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">架好你的花園</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Digital Garden</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>照官方教學建 <b>GitHub</b> + <b>Vercel</b><small>都有免費方案</small></p></div>
+    <div class="card"><div class="num">3</div><p>外掛設定貼上 GitHub 資訊</p></div>
+    <div class="card"><div class="num">4</div><p>筆記加 dg-publish，按發布 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:20px;font-size:29px">💡 第一次設定約 <b>20～30 分鐘</b>，跟著官方說明一步步來；<br>之後每次發布<b>只要一鍵</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">種下一座<br>知識花園 🌱</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Share Note<br>一篇筆記秒分享連結 📤</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>架站時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想分享什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
