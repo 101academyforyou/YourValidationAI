@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.day{background:#fff;border-radius:20px;box-shadow:0 12px 36px rgba(124,77,255,.15);padding:26px 32px}
+.day.ok{border:3px solid var(--pur2)}
+.day h4{font-size:38px;color:var(--ink);margin-bottom:8px}
+.day h5{font-size:34px;color:var(--pur);margin:6px 0}
+.td{display:flex;align-items:center;gap:16px;font-size:39px;color:var(--ink);padding:6px 0}
+.td i{flex:none;width:38px;height:38px;border:3px solid #b9addb;border-radius:8px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:24px;color:#fff}
+.td.done{color:#9a92b3;text-decoration:line-through}
+.td.done i{background:var(--pur);border-color:var(--pur)}
+.td.mv{background:#f3efff;border-radius:10px;padding:6px 10px;margin:4px -10px}
+.td .sub{font-size:29px;color:var(--sub);margin-left:auto}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.tg{display:flex;flex-direction:column;gap:14px}
+.tg .card{display:flex;align-items:center;gap:22px;padding:28px 30px;font-size:37px;color:var(--ink)}
+.tg .sw{flex:none;width:76px;height:42px;border-radius:21px;background:var(--pur);position:relative}
+.tg .sw::after{content:"";position:absolute;right:5px;top:5px;width:32px;height:32px;border-radius:50%;background:#fff}
+.tg .sw.off{background:#d6d0e6}.tg .sw.off::after{right:auto;left:5px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #150</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Rollover<br>Daily Todos</span><br>待辦自動<br><span class="hl">移到今天</span> ➡️</h1>
+  <p style="margin-top:36px;font-size:42px">昨天沒做完的<br>今天自動接上</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫日記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>昨天沒做完的事<br><span style="color:var(--pur)">今天就忘了</span> 😱</h2>
+  <div class="pain">
+    <div class="card">📅 待辦散在好幾天的日記裡</div>
+    <div class="card">📋 每天手動複製貼上，好麻煩</div>
+    <div class="card">😰 拖了一週才發現有事沒做</div>
+  </div>
+  <div class="tip">💡 Rollover Daily Todos <b>自動把待辦帶到今天</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>打開今天的日記<br><span style="color:var(--pur)">待辦已經在了</span></h2>
+  <div class="day"><h4>🗓️ 11/27 日記</h4>
+    <div class="td done"><i>✓</i>回覆留言</div>
+    <div class="td"><i></i>剪影片</div>
+    <div class="td"><i></i>寫 IG 文案</div></div>
+  <div class="arrow">↓ 隔天打開日記</div>
+  <div class="day ok"><h4>🗓️ 11/28 日記</h4>
+    <div class="td mv"><i></i>剪影片<span class="sub">← 昨天的</span></div>
+    <div class="td mv"><i></i>寫 IG 文案<span class="sub">← 昨天的</span></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Only unchecked -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>只搬沒做完的<br><span style="color:var(--pur)">做完的留在原地</span></h2>
+  <div class="day ok"><h4>🗓️ 今天的日記</h4>
+    <div class="td mv"><i></i>剪影片<span class="sub">從昨天來</span></div>
+    <div class="td mv"><i></i>寫 IG 文案<span class="sub">從昨天來</span></div>
+    <div class="td"><i></i>準備週五直播<span class="sub">今天新增</span></div></div>
+  <div class="tip">💡 打勾的事留在當天日記當紀錄，<br><b>沒打勾的自動跟著你走</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Heading -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>放在指定標題下<br><span style="color:var(--pur)">日記一樣整齊</span></h2>
+  <div class="day"><h4>🗓️ 11/28 日記</h4>
+    <h5>## 📋 今日待辦</h5>
+    <div class="td mv"><i></i>剪影片</div>
+    <div class="td mv"><i></i>寫 IG 文案</div>
+    <h5>## ✍️ 今日心得</h5>
+    <div class="td" style="color:var(--sub)">今天狀態不錯…</div></div>
+  <div class="tip">✨ 外掛設定填上標題名稱，<br>待辦就會<b>放在那個標題底下</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Options -->
+<section class="s mid">
+  <span class="step">功能 03 · 設定選項</span>
+  <h2>照你的習慣<br><span style="color:var(--pur)">開開關關</span></h2>
+  <div class="tg">
+    <div class="card"><span class="sw"></span>從前一天刪掉，避免重複</div>
+    <div class="card"><span class="sw"></span>子項目一起搬過來</div>
+    <div class="card"><span class="sw off"></span>忘了開日記？用指令手動搬</div>
+  </div>
+  <div class="tip">💡 待辦想加日期、優先順序，<br>可以搭配 <b>#20 Tasks</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">待辦不再掉</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>開啟核心外掛<b>「每日筆記」</b><small>設定 → 核心外掛</small></p></div>
+    <div class="card"><div class="num">2</div><p>社群外掛搜尋<br><b>Rollover Daily Todos</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">3</div><p>明天打開日記，待辦自動出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 日記範本先加上<b>待辦標題</b>，<br>再到外掛設定填同一個標題</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">沒做完的事<br>不會再被忘記 ➡️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Translate<br>選取文字一鍵翻譯 🌏</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫日記用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你今天有幾件待辦</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

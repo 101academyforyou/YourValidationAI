@@ -151,7 +151,8 @@
 | #147 | Lineage | 卡片式分層寫作 | ✅ 完成 |
 | #148 | Link Favicons | 連結自動加網站圖示 | ✅ 完成 |
 | #149 | Image Inserter | 免費圖庫一鍵插圖 | ✅ 完成 |
-| #150 | Rollover Daily Todos | 沒做完的待辦自動移到今天 | 待製作 |
+| #150 | Rollover Daily Todos | 沒做完的待辦自動移到今天 | ✅ 完成 |
+| #151 | Translate | 選取文字一鍵翻譯 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
