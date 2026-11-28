@@ -143,7 +143,8 @@
 | #139 | Global Search and Replace | 全部筆記一次取代 | ✅ 完成 |
 | #140 | Sort & Permute Lines | 清單一鍵排序 | ✅ 完成 |
 | #141 | Simple Time Tracker | 記錄時間花去哪 | ✅ 完成 |
-| #142 | Multi-Column Markdown | 筆記分欄排版 | 待製作 |
+| #142 | Multi-Column Markdown | 筆記分欄排版 | ✅ 完成 |
+| #143 | Quiz Generator | 筆記自動出考題 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

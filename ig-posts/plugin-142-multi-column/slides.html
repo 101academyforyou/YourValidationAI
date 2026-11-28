@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:34px !important;line-height:1.7;padding:22px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.cols{display:flex;gap:16px}
+.cols>div{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.14);padding:22px 24px}
+.cols h4{font-size:38px;color:var(--ink);margin-bottom:10px}
+.cols p{font-size:35px;color:#4b4462;line-height:1.7}
+.cols.c3 h4{font-size:35px}.cols.c3 p{font-size:32px}
+.img{height:300px;border-radius:14px;background:linear-gradient(135deg,#ffd8a8,#ff8787 60%,#845ef7);display:flex;align-items:flex-end;justify-content:center;font-size:90px;padding-bottom:20px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #142</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Multi-Column<br>Markdown</span><br>筆記<br><span class="hl">分欄排版</span> 📰</h1>
+  <p style="margin-top:36px;font-size:42px">左右並排<br>筆記像雜誌一樣</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛排版必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記只能<br><span style="color:var(--pur)">一路往下排</span> 😕</h2>
+  <div class="pain">
+    <div class="card">📜 內容一長，要一直往下捲</div>
+    <div class="card">⚖️ 比較兩件事，要上下來回看</div>
+    <div class="card">🖼️ 圖片和文字想並排，做不到</div>
+  </div>
+  <div class="tip">💡 Multi-Column Markdown 讓筆記<b>分成好幾欄</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>用分隔線<br><span style="color:var(--pur)">把內容切成欄</span></h2>
+  <div class="code"><span class="y">--- start-multi-column:</span> <span class="g">ID_a1</span>
+左欄內容
+<span class="y">--- column-break ---</span>
+右欄內容
+<span class="y">--- end-multi-column</span></div>
+  <div class="arrow">↓ 切到閱讀模式</div>
+  <div class="cols"><div style="padding:34px 28px"><p>左欄內容</p></div><div style="padding:34px 28px"><p>右欄內容</p></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Compare -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>左右對比<br><span style="color:var(--pur)">一眼看出差別</span></h2>
+  <div class="cols">
+    <div><h4>📒 紙本筆記</h4><p>✅ 手寫好記憶<br>❌ 找資料很慢<br>❌ 不能連結</p></div>
+    <div style="border:3px solid var(--pur2)"><h4>💜 Obsidian</h4><p>✅ 搜尋超快<br>✅ 雙向連結<br>✅ 外掛擴充</p></div>
+  </div>
+  <div class="tip">💡 優缺點、前後對比、方案比較，<br><b>並排放</b>比上下看清楚多了</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Image + text -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>圖文並排<br><span style="color:var(--pur)">版面更好看</span></h2>
+  <div class="cols">
+    <div style="padding:16px"><div class="img">🌅</div></div>
+    <div><h4>淡水夕陽</h4><p>傍晚五點到漁人碼頭，情人橋看夕陽最美。<br><br>📍 記得帶外套，海風很大</p></div>
+  </div>
+  <div class="tip">✨ 旅遊筆記、讀書心得、作品集，<br><b>左圖右文</b>像雜誌排版</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Three cols + uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>兩欄、三欄<br><span style="color:var(--pur)">都可以</span></h2>
+  <div class="cols c3">
+    <div><h4>☀️ 早上</h4><p>寫文案<br>回訊息</p></div>
+    <div><h4>🌤️ 下午</h4><p>做圖卡<br>開會</p></div>
+    <div><h4>🌙 晚上</h4><p>讀書<br>寫日記</p></div>
+  </div>
+  <div class="uses" style="margin-top:20px">
+    <div class="card"><div class="e">📚</div><b>讀書比較表</b><small>兩個觀點並排</small></div>
+    <div class="card"><div class="e">🗓️</div><b>每日計畫</b><small>早中晚分三欄</small></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記分欄</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋<br><b>Multi-Column Markdown</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板插入分欄區塊<small>外掛會自動產生分隔線</small></p></div>
+    <div class="card"><div class="num">3</div><p>在各欄填內容，切到閱讀模式 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 手機螢幕比較窄，<b>分太多欄會很擠</b>，<br>手機上建議兩欄就好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記也能<br>排得像雜誌 📰</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Quiz Generator<br>筆記自動出考題 📝</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>排版時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想並排什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
