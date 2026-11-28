@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:27px;line-height:1.7;padding:20px 26px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.fc{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.fc .n{border:3px solid var(--pur);background:#f3efff;color:var(--ink);border-radius:14px;padding:16px 24px;font-size:30px;font-weight:700}
+.fc .d{background:#fff3bf;border-color:#fab005;transform:rotate(0)}
+.fc .e{color:var(--pur);font-size:30px;font-weight:900}
+.tb{background:#fff;border-radius:20px;box-shadow:0 14px 40px rgba(60,40,120,.18);padding:16px}
+.tb .h{font-size:28px;font-weight:900;color:var(--ink);margin:6px 8px 10px}
+.tb .sel{background:#f6f2ff;border:2px solid #ddd0ff;border-radius:12px;padding:12px 16px;font-size:27px;color:var(--ink);margin-bottom:10px}
+.tb .it{display:flex;align-items:center;gap:12px;font-size:28px;color:var(--ink);padding:12px 12px;border-radius:10px}
+.tb .it.on{background:#f3efff;color:var(--pur);font-weight:700}
+.tb .it code{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:23px;color:var(--sub);font-variant-ligatures:none}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.types .card{padding:22px 10px;text-align:center}
+.types .e{font-size:44px}
+.types b{display:block;font-size:24px;color:var(--ink);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #108</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Mermaid Tools</span><br>流程圖<br><span class="hl">不用背語法</span> 🔀</h1>
+  <p style="margin-top:36px;font-size:44px">點一下插入元件<br>流程圖輕鬆畫</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">畫圖苦手必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想畫流程圖<br><span style="color:var(--pur)">語法記不起來</span> 😵‍💫</h2>
+  <div class="pain">
+    <div class="card">🤯 箭頭是 --&gt; 還是 -&gt;？括號怎麼用？</div>
+    <div class="card">🔍 每次都要上網查 Mermaid 語法</div>
+    <div class="card">🧩 甘特圖、心智圖，語法又不一樣</div>
+  </div>
+  <div class="tip">💡 Mermaid Tools 給你一個<b>元件工具箱</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">先認識 Mermaid</span>
+  <h2>用文字<br><span style="color:var(--pur)">畫出流程圖</span></h2>
+  <div class="code"><span class="cc">```</span><span class="kk">mermaid</span>
+<span class="kk">flowchart</span> LR
+  A[<span class="y">想法</span>] --&gt; B[<span class="y">寫草稿</span>] --&gt; C[<span class="y">發 IG</span>]
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="fc"><span class="n">想法</span><span class="e">→</span><span class="n">寫草稿</span><span class="e">→</span><span class="n">發 IG</span></div>
+  <div class="tip">✨ Mermaid 是 Obsidian <b>內建</b>的畫圖語法，<br>這個外掛讓你<b>不用背</b>就能寫</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Toolbar -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>側邊欄工具箱<br><span style="color:var(--pur)">點一下就插入</span></h2>
+  <div class="tb">
+    <div class="h">🔀 Mermaid Tools</div>
+    <div class="sel">圖表類型：流程圖 ▾</div>
+    <div class="it">▭ 方框節點<code>A[文字]</code></div>
+    <div class="it">◯ 圓角節點<code>B(文字)</code></div>
+    <div class="it on">◇ 判斷菱形<code>C{是否?}</code></div>
+    <div class="it">→ 箭頭<code>A --&gt; B</code></div>
+    <div class="it">⇢ 帶文字箭頭<code>A --&gt;|是| B</code></div>
+  </div>
+  <div class="tip">💡 選好圖表類型，<b>點元件就插入到游標位置</b>，<br>再改文字就好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Example -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>判斷、分支<br><span style="color:var(--pur)">也能輕鬆畫</span></h2>
+  <div class="fc" style="flex-direction:column;gap:10px">
+    <span class="n">收到讀者留言</span><span class="e">↓</span>
+    <span class="n d">是問題嗎？</span>
+    <div style="display:flex;gap:60px;align-items:flex-start">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><span style="font-size:28px;color:var(--pur);font-weight:700">是 ↓</span><span class="n">回覆解答</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><span style="font-size:28px;color:var(--pur);font-weight:700">否 ↓</span><span class="n">按讚感謝</span></div>
+    </div>
+  </div>
+  <div class="tip">✨ 菱形判斷 + 帶文字的箭頭，<br><b>工作流程、決策樹</b>都畫得出來</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Types -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>不只流程圖<br><span style="color:var(--pur)">多種圖表都有</span></h2>
+  <div class="types">
+    <div class="card"><div class="e">🔀</div><b>流程圖</b></div>
+    <div class="card"><div class="e">📊</div><b>圓餅圖</b></div>
+    <div class="card"><div class="e">🗓️</div><b>甘特圖</b></div>
+    <div class="card"><div class="e">🧠</div><b>心智圖</b></div>
+    <div class="card"><div class="e">⏳</div><b>時間軸</b></div>
+    <div class="card"><div class="e">💬</div><b>循序圖</b></div>
+  </div>
+  <div class="tip">💡 每種圖表都有對應的元件，<br>常用的元件還能<b>自己新增</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">畫出第一張圖</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Mermaid Tools</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開側邊欄的 Mermaid 工具箱</p></div>
+    <div class="card"><div class="num">3</div><p>選圖表類型，點元件插入 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 想自由手繪？用 <b>#03 Excalidraw</b>；<br>想要整齊又好改的圖，用 Mermaid</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">不用背語法<br>流程圖也能畫 🔀</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Image Gallery<br>圖片排成照片牆 🖼️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>畫圖時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想畫什麼圖</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
