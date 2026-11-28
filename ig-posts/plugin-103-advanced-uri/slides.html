@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.url{background:#2a2140;border-radius:18px;padding:20px 24px;font-family:'JetBrains Mono',monospace;font-size:23px;line-height:1.7;color:#e6dcff;word-break:break-all;font-variant-ligatures:none}
+.url .p{color:#c3a6ff}.url .v{color:#8ce99a}.url .k{color:#ffd479}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.res{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 26px;font-size:27px;color:var(--ink);line-height:1.7}
+.res .add{background:#d3f9d8;border-radius:8px;padding:2px 8px;color:#2b8a3e;font-weight:700}
+.parts{display:flex;flex-direction:column;gap:12px}
+.parts .card{display:flex;align-items:center;gap:18px;padding:18px 24px}
+.parts code{flex:0 0 260px;font-family:'JetBrains Mono',monospace;font-size:23px;color:var(--pur);background:#f3efff;border-radius:10px;padding:6px 12px;font-variant-ligatures:none}
+.parts span{font-size:26px;color:var(--ink)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.phone{display:flex;gap:16px;align-items:center;justify-content:center}
+.phone .ic{width:150px;height:150px;border-radius:34px;background:linear-gradient(135deg,#7c4dff,#e64980);color:#fff;font-size:24px;font-weight:900;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;box-shadow:0 12px 30px rgba(124,77,255,.35)}
+.phone .ic span{font-size:56px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #103</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Advanced URI</span><br>一個網址<br><span class="hl">打開任何筆記</span> 🔗</h1>
+  <p style="margin-top:40px;font-size:44px">從手機捷徑、書籤<br>直接跳進筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">自動化必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想快速記一筆<br><span style="color:var(--pur)">步驟卻好多</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📱 打開 App → 找日記 → 捲到最下面</div>
+    <div class="card">🔗 想從其他地方連到某篇筆記，做不到</div>
+    <div class="card">⚙️ 想用手機捷徑自動記錄，不知道怎麼串</div>
+  </div>
+  <div class="tip">💡 Advanced URI 讓每篇筆記都有<b>專屬網址</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>點一個網址<br><span style="color:var(--pur)">Obsidian 就照做</span></h2>
+  <div class="url"><span class="p">obsidian://advanced-uri</span>?vault=<span class="v">我的筆記</span>&amp;filepath=<span class="v">讀書/原子習慣.md</span></div>
+  <div class="arrow">↓ 點一下</div>
+  <div class="res">📖 Obsidian 打開，直接跳到<b>「原子習慣」</b>這篇筆記</div>
+  <div class="tip">✨ 網址可以放在<b>手機捷徑、瀏覽器書籤、其他 App</b>，<br>點了就跳進 Obsidian</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Append -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>不用打開筆記<br><span style="color:var(--pur)">直接寫進日記</span></h2>
+  <div class="url"><span class="p">obsidian://advanced-uri</span>?vault=<span class="v">我的筆記</span>&amp;daily=<span class="k">true</span>&amp;mode=<span class="k">append</span>&amp;data=<span class="v">- 喝水 500ml</span></div>
+  <div class="arrow">↓</div>
+  <div class="res"><b>📔 今天的日記</b><br>- 早上運動 30 分鐘<br><span class="add">- 喝水 500ml</span>　← 自動加到最後</div>
+  <div class="tip">💡 用網址把文字<b>加到日記最後面</b>，<br>搭配手機捷徑，一鍵記錄超快</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Parts -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>網址能做的事<br><span style="color:var(--pur)">還有很多</span></h2>
+  <div class="parts">
+    <div class="card"><code>filepath=</code><span>📄 打開指定筆記</span></div>
+    <div class="card"><code>heading=</code><span>📑 直接跳到某個標題</span></div>
+    <div class="card"><code>daily=true</code><span>📔 打開今天的日記</span></div>
+    <div class="card"><code>mode=append</code><span>➕ 把文字加到最後</span></div>
+    <div class="card"><code>commandid=</code><span>⚙️ 執行任何指令</span></div>
+  </div>
+  <div class="tip">✨ 不會寫也沒關係，用指令<b>「複製 Advanced URI」</b>，<br>網址自動產生好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>串起其他工具<br><span style="color:var(--pur)">打造自動化</span></h2>
+  <div class="phone">
+    <div class="ic"><span>💧</span>記喝水</div>
+    <div class="ic" style="background:linear-gradient(135deg,#20c997,#1971c2)"><span>💡</span>記靈感</div>
+    <div class="ic" style="background:linear-gradient(135deg,#fab005,#e8590c)"><span>📔</span>開日記</div>
+  </div>
+  <div class="uses" style="margin-top:22px">
+    <div class="card"><div class="e">📱</div><b>手機捷徑</b><small>主畫面一鍵記錄</small></div>
+    <div class="card"><div class="e">🔖</div><b>瀏覽器書籤</b><small>點書籤開筆記</small></div>
+  </div>
+  <div class="tip">💡 在 iPhone「捷徑」App 做成按鈕，<b>放主畫面</b>就能用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">做出第一個網址</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Advanced URI</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開筆記，指令面板搜尋<small>「Advanced URI: copy」</small></p></div>
+    <div class="card"><div class="num">3</div><p>網址貼到捷徑或書籤 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 中文檔名要先<b>網址編碼</b>才不會出錯，<br>用外掛複製的網址已經幫你處理好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一個網址<br>串起所有工具 🔗</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Link Embed<br>網址變成預覽卡片 🃏</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來試</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想自動記什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
