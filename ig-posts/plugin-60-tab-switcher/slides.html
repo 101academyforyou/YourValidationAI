@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.tabs{display:flex;gap:6px;background:#ece6ff;border-radius:16px 16px 0 0;padding:10px 10px 0;overflow:hidden}
+.tabs span{flex:1;min-width:0;background:#f6f2ff;border-radius:10px 10px 0 0;padding:10px 12px;font-size:20px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs span.on{background:#fff;color:var(--ink);font-weight:700}
+.tabwin{background:#fff;border-radius:0 0 16px 16px;height:110px;box-shadow:0 10px 30px rgba(124,77,255,.12)}
+.sw{background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(42,33,64,.22);border:2px solid #e3d8ff;padding:10px}
+.sw .it{display:flex;align-items:center;gap:16px;padding:16px 20px;font-size:28px;color:var(--ink);border-radius:14px}
+.sw .it.on{background:var(--pur);color:#fff;font-weight:700}
+.sw .it small{margin-left:auto;font-size:22px;opacity:.7}
+.keyline{display:flex;justify-content:center;align-items:center;gap:12px;font-size:32px;color:var(--ink);font-weight:700;margin:24px 0}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.vs{display:flex;flex-direction:column;gap:20px}
+.vs .card{padding:28px 34px}
+.vs .h{font-size:28px;font-weight:900;margin-bottom:10px}
+.vs .r{font-size:30px;color:var(--ink);line-height:1.6}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #60</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Tab Switcher</span><br>分頁切換<br><span class="hl">更順手</span> 🗂️</h1>
+  <p style="margin-top:40px;font-size:44px">像瀏覽器一樣<br>Ctrl+Tab 秒切換</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">分頁開很多必裝</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>分頁一多<br><span style="color:var(--pur)">就找不到要的那篇</span> 😵</h2>
+  <div class="tabs"><span>原子習慣</span><span>IG 經營…</span><span class="on">週會紀錄</span><span>2026-1…</span><span>讀書清…</span><span>靈感收…</span><span>線上課…</span></div>
+  <div class="tabwin"></div>
+  <div class="pain" style="margin-top:26px">
+    <div class="card">🔍 標題被擠到看不見，只能一個個點</div>
+    <div class="card">🔁 想回剛剛那篇，要用滑鼠找半天</div>
+  </div>
+  <div class="tip">💡 Tab Switcher 讓你<b>用鍵盤快速切換分頁</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>按住 Ctrl+Tab<br><span style="color:var(--pur)">跳出分頁清單</span></h2>
+  <div class="sw">
+    <div class="it">📄 週會紀錄<small>目前</small></div>
+    <div class="it on">📄 原子習慣<small>剛剛</small></div>
+    <div class="it">📄 IG 經營計畫<small>5 分鐘前</small></div>
+    <div class="it">📄 2026-11-28<small>20 分鐘前</small></div>
+  </div>
+  <div class="tip">✨ 依照<b>最近使用的順序</b>排列，<br>標題完整看得到，不會被擠掉</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Back and forth -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用</span>
+  <h2>兩篇筆記<br><span style="color:var(--pur)">一鍵來回切換</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--pur)">📄 週會紀錄</div><div class="r">正在寫會議重點……</div></div>
+  </div>
+  <div class="keyline"><kbd>Ctrl</kbd>+<kbd>Tab</kbd> 按一下</div>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--pur)">📄 原子習慣</div><div class="r">回來查剛剛讀到的重點</div></div>
+  </div>
+  <div class="tip">💡 按一下就回到<b>上一篇</b>，再按一下又回來，<br>邊查資料邊寫筆記超方便</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Hold -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>按住不放<br><span style="color:var(--pur)">挑任何一個分頁</span></h2>
+  <div class="keyline">按住 <kbd>Ctrl</kbd>，連按 <kbd>Tab</kbd> 往下選</div>
+  <div class="sw">
+    <div class="it">📄 週會紀錄</div>
+    <div class="it">📄 原子習慣</div>
+    <div class="it on">📄 IG 經營計畫　← 放開就打開</div>
+    <div class="it">📄 2026-11-28</div>
+  </div>
+  <div class="tip">⌨️ 加上 <kbd>Shift</kbd> 往回選，<b>手完全不用離開鍵盤</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">常見問題</span>
+  <h2>跟 #26 Recent Files<br><span style="color:var(--pur)">差在哪？</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--sub)">🕒 Recent Files</div><div class="r">側邊欄清單，看<b>最近開過的所有筆記</b></div></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><div class="h" style="color:var(--pur)">🗂️ Tab Switcher</div><div class="r">鍵盤快速切換<b>目前開著的分頁</b></div></div>
+  </div>
+  <div class="tip">💡 兩個可以一起用：<b>找舊筆記</b>用 Recent Files，<br><b>切換分頁</b>用 Tab Switcher</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">分頁切換更快</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Tab Switcher</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>確認快捷鍵設定成 <kbd>Ctrl</kbd>+<kbd>Tab</kbd><small>設定 → 快捷鍵 → 搜尋 Tab Switcher</small></p></div>
+    <div class="card"><div class="num">3</div><p>開幾個分頁，按 <kbd>Ctrl</kbd>+<kbd>Tab</kbd> 試試 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 Mac 也是用 <kbd>Ctrl</kbd>+<kbd>Tab</kbd>，跟瀏覽器一樣好記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">外掛系列第 60 集 🎉<br>謝謝一路陪伴！</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Workspaces Plus<br>一鍵切換工作版面 🪟</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都開幾個分頁</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
