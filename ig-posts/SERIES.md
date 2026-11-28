@@ -126,7 +126,8 @@
 | #122 | Slash Commander | 斜線選單自己排 | ✅ 完成 |
 | #123 | Digital Garden | 筆記一鍵變網站 | ✅ 完成 |
 | #124 | Share Note | 一篇筆記秒分享連結 | ✅ 完成 |
-| #125 | Settings Search | 設定項目一搜就到 | 待製作 |
+| #125 | Settings Search | 設定項目一搜就到 | ✅ 完成 |
+| #126 | Ink | 筆記裡直接手寫 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
