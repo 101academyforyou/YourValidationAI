@@ -20,6 +20,6 @@ Bases 用點的、可直接改，新手首選；Dataview 寫語法、更彈性�
 
 👉 先收藏 🔖，等等就來建第一個 Base
 💬 留言告訴我：你最想用 Bases 整理什麼？
-下一集：Bases 實戰，打造你的讀書清單 📚 追蹤 @ai.help.365 每集一個好用工具 ✨
+下一個外掛：QuickAdd 一鍵快速新增筆記 ⚡ 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #ObsidianBases #Bases #筆記資料庫 #Notion #Dataview #讀書清單 #第二大腦 #筆記術 #數位筆記 #知識管理 #生產力工具 #Obsidian教學 #PKM
