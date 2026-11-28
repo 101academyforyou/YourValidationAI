@@ -66,7 +66,8 @@
 | #62 | Make.md | 讓 Obsidian 像 Notion | ✅ 完成 |
 | #63 | Readwise Official | 劃線重點自動匯入 | ✅ 完成 |
 | #64 | ExcaliBrain | 知識網立體導覽 | ✅ 完成 |
-| #65 | Breadcrumbs | 筆記階層麵包屑導覽 | 待製作 |
+| #65 | Breadcrumbs | 筆記階層麵包屑導覽 | ✅ 完成 |
+| #66 | Waypoint | 資料夾自動產生目錄 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

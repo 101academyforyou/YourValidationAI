@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.note{background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 24px;background:#f6f2ff;border-bottom:2px solid #ece6ff;font-size:26px}
+.crumb a{color:var(--pur);font-weight:700;text-decoration:none}
+.crumb .sep{color:#c3b1ff}
+.crumb b{color:var(--ink)}
+.note .bd{padding:24px 28px}
+.note h4{font-size:34px;color:var(--ink);margin-bottom:12px}
+.note .ln{height:13px;border-radius:7px;background:#f1edfb;margin:12px 0}
+.prevnext{display:flex;justify-content:space-between;padding:14px 24px;border-top:2px solid #ece6ff;background:#faf8ff;font-size:24px}
+.prevnext a{color:var(--pur);font-weight:700}
+.tree{background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 28px}
+.tree .t{font-size:28px;color:var(--ink);padding:8px 0}
+.tree .t.l2{padding-left:44px}.tree .t.l3{padding-left:88px;color:var(--sub);font-size:26px}
+.tree .t.on{color:var(--pur);font-weight:900}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.vs{display:flex;flex-direction:column;gap:20px}
+.vs .card{padding:28px 34px}
+.vs .h{font-size:28px;font-weight:900;margin-bottom:10px}
+.vs .r{font-size:30px;color:var(--ink);line-height:1.6}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #65</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Breadcrumbs</span><br>筆記階層<br><span class="hl">麵包屑導覽</span> 🍞</h1>
+  <p style="margin-top:40px;font-size:44px">我在哪一層？<br>上一頁、下一頁是什麼？</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">課程筆記超好用</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>點進一篇筆記<br><span style="color:var(--pur)">就忘了從哪來的</span> 🌀</h2>
+  <div class="pain">
+    <div class="card">🧭 不知道這篇屬於哪個大主題</div>
+    <div class="card">📚 課程筆記想按順序讀，找不到下一堂</div>
+    <div class="card">🔙 想回上一層，只能按返回一直退</div>
+  </div>
+  <div class="tip">💡 Breadcrumbs 在筆記上方<b>顯示你的位置</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>筆記上方<br><span style="color:var(--pur)">多了一條路徑</span></h2>
+  <div class="note">
+    <div class="crumb"><a>🏠 首頁</a><span class="sep">›</span><a>Obsidian 課程</a><span class="sep">›</span><a>第 2 單元</a><span class="sep">›</span><b>雙向連結</b></div>
+    <div class="bd"><h4>📄 雙向連結</h4><div class="ln" style="width:85%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:90%"></div></div>
+    <div class="prevnext"><a>← 建立 Vault</a><a>關聯圖譜 →</a></div>
+  </div>
+  <div class="tip">✨ 上方看<b>你在哪一層</b>，下方直接跳<b>上一篇、下一篇</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Hierarchy -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>用屬性<br><span style="color:var(--pur)">建立筆記階層</span></h2>
+  <div class="code"><span class="c">--- 雙向連結.md ---</span>
+<span class="k">up:</span> <span class="g">"[[第 2 單元]]"</span>
+<span class="k">prev:</span> <span class="g">"[[建立 Vault]]"</span>
+<span class="k">next:</span> <span class="g">"[[關聯圖譜]]"</span></div>
+  <div class="arrow">↓ 自動整理成階層</div>
+  <div class="tree">
+    <div class="t">📁 Obsidian 課程</div>
+    <div class="t l2">📂 第 2 單元</div>
+    <div class="t l3">建立 Vault</div>
+    <div class="t l3 on">👉 雙向連結</div>
+    <div class="t l3">關聯圖譜</div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Prev/Next -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>上一篇、下一篇<br><span style="color:var(--pur)">按順序讀超順</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--pur)">📚 課程筆記</div><div class="r">第 1 堂 → 第 2 堂 → 第 3 堂</div></div>
+    <div class="card"><div class="h" style="color:var(--pur)">📖 讀書筆記</div><div class="r">第 1 章 → 第 2 章 → 第 3 章</div></div>
+    <div class="card"><div class="h" style="color:var(--pur)">✈️ 旅行日記</div><div class="r">Day 1 → Day 2 → Day 3</div></div>
+  </div>
+  <div class="tip">💡 用 <b>prev、next</b> 串起來，像翻書一樣<b>一篇接一篇</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">常見問題</span>
+  <h2>跟 #64 ExcaliBrain<br><span style="color:var(--pur)">差在哪？</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--sub)">🧭 ExcaliBrain</div><div class="r">用<b>圖</b>看整個關係網，適合探索</div></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><div class="h" style="color:var(--pur)">🍞 Breadcrumbs</div><div class="r">在<b>每篇筆記上方</b>顯示位置，適合按順序讀</div></div>
+  </div>
+  <div class="tip">💡 都用 <b>up、down</b> 這類屬性，<b>可以一起用</b>，<br>寫一次屬性，兩種導覽都有</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">加上麵包屑導覽</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Breadcrumbs</b><small>作者 SkepticMystic → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在筆記屬性加上 <b>up</b><small>指向上一層的筆記</small></p></div>
+    <div class="card"><div class="num">3</div><p>需要順序的筆記，加上 <b>prev、next</b></p></div>
+    <div class="card"><div class="num">4</div><p>筆記上方出現路徑導覽 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#04 Templater</b> 把 up 寫進範本，<br>新增筆記就自動加好階層</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">知道自己在哪<br>才不會迷路 🍞</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Waypoint<br>資料夾自動產生目錄 📑</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有課程筆記嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
