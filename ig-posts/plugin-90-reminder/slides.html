@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:26px;line-height:1.75;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.toast{background:#fff;border-radius:22px;box-shadow:0 18px 48px rgba(40,20,90,.28);padding:22px 26px;display:flex;gap:18px;align-items:flex-start}
+.toast .ic{width:64px;height:64px;border-radius:16px;background:var(--pur);color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center;flex:none}
+.toast b{display:block;font-size:30px;color:var(--ink)}
+.toast small{display:block;font-size:23px;color:var(--sub);margin-top:4px}
+.toast .bt{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.toast .bt span{font-size:22px;padding:8px 16px;border-radius:10px;background:#f3efff;color:var(--pur);font-weight:700}
+.toast .bt span.on{background:var(--pur);color:#fff}
+.list{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 24px}
+.list .g{font-size:23px;font-weight:900;margin:12px 0 6px}
+.list .r{display:flex;align-items:center;gap:14px;font-size:25px;color:var(--ink);padding:8px 6px}
+.list .r .t{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:21px;color:var(--sub)}
+.list .r.over{color:#e03131}
+.pick{background:#fff;border-radius:20px;box-shadow:0 14px 40px rgba(60,40,120,.22);padding:22px 26px;width:620px}
+.pick .h{font-size:28px;font-weight:900;color:var(--ink);text-align:center;margin-bottom:10px}
+.pick .gd{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.pick .gd span{font-size:26px;text-align:center;padding:8px 0;border-radius:8px;color:var(--ink)}
+.pick .gd span.w{color:var(--sub);font-weight:700}
+.pick .gd span.on{background:var(--pur);color:#fff;font-weight:700}
+.pick .tm{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.pick .tm span{font-family:'JetBrains Mono',monospace;font-size:26px;padding:6px 12px;border-radius:8px;background:#f3efff;color:var(--pur)}
+.pick .tm span.on{background:var(--pur);color:#fff}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #90</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Reminder</span><br>筆記裡<br><span class="hl">設定提醒通知</span> 🔔</h1>
+  <p style="margin-top:40px;font-size:44px">待辦寫上時間<br>到點自動跳通知</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">健忘星人必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>待辦寫好了<br><span style="color:var(--pur)">時間到卻忘記</span> 😱</h2>
+  <div class="pain">
+    <div class="card">📝 寫在筆記裡，沒打開就看不到</div>
+    <div class="card">📱 還要另外到手機設鬧鐘</div>
+    <div class="card">⏰ 截止日過了才想起來</div>
+  </div>
+  <div class="tip">💡 Reminder 讓筆記裡的待辦<b>到點自己提醒你</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>待辦後面<br><span style="color:var(--pur)">加上時間</span></h2>
+  <div class="code"><span class="kk">- [ ]</span> 繳電費 <span class="y">(@2026-12-10 09:00)</span>
+<span class="kk">- [ ]</span> 交 IG 貼文 <span class="y">(@2026-12-12 20:00)</span></div>
+  <div class="arrow">↓ 時間到</div>
+  <div class="toast"><div class="ic">🔔</div><div><b>繳電費</b><small>2026-12-10 09:00 · 生活待辦.md</small></div></div>
+  <div class="tip">✨ 在待辦後面寫 <b>(@日期 時間)</b>，<br>時間到 Obsidian 就跳出提醒</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Picker -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>打 (@<br><span style="color:var(--pur)">跳出日期選擇器</span></h2>
+  <div style="display:flex;flex-direction:column;gap:18px;align-items:center">
+    <div class="code" style="align-self:stretch;font-size:30px"><span class="kk">- [ ]</span> 繳電費 <span class="y">(@</span><span style="display:inline-block;width:3px;height:28px;background:#c3a6ff;vertical-align:middle"></span></div>
+    <div class="pick">
+      <div class="h">2026 年 12 月</div>
+      <div class="gd"><span class="w">一</span><span class="w">二</span><span class="w">三</span><span class="w">四</span><span class="w">五</span><span class="w">六</span><span class="w">日</span>
+        <span>7</span><span>8</span><span>9</span><span class="on">10</span><span>11</span><span>12</span><span>13</span></div>
+      <div class="tm"><span class="on">09:00</span><span>12:00</span><span>18:00</span></div>
+    </div>
+  </div>
+  <div class="tip">💡 不用記日期格式，<b>點選日期和時間</b>就自動填好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Snooze -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>還沒空處理？<br><span style="color:var(--pur)">稍後再提醒</span></h2>
+  <div class="toast">
+    <div class="ic">🔔</div>
+    <div><b>交 IG 貼文</b><small>2026-12-12 20:00 · 工作待辦.md</small>
+      <div class="bt"><span>✅ 完成</span><span class="on">⏳ 5 分鐘後</span><span>⏳ 1 小時後</span><span>☀️ 明天</span></div></div>
+  </div>
+  <div class="tip">✨ 通知上直接選<b>延後提醒</b>，或按完成打勾；<br>也能開啟<b>系統通知</b>，在其他視窗也看得到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 List -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>所有提醒<br><span style="color:var(--pur)">一個清單看完</span></h2>
+  <div class="list">
+    <div class="g" style="color:#e03131">⚠️ 已過期</div>
+    <div class="r over">☐ 回覆廠商報價<span class="t">12/05 10:00</span></div>
+    <div class="g" style="color:var(--pur)">今天</div>
+    <div class="r">☐ 讀書會準備<span class="t">19:00</span></div>
+    <div class="g" style="color:var(--sub)">之後</div>
+    <div class="r">☐ 繳電費<span class="t">12/10 09:00</span></div>
+    <div class="r">☐ 交 IG 貼文<span class="t">12/12 20:00</span></div>
+  </div>
+  <div class="tip">💡 側邊欄列出<b>全部筆記裡的提醒</b>，<br>點一下就跳到那篇筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記會提醒你</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Reminder</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>寫一個待辦 <b>- [ ]</b></p></div>
+    <div class="card"><div class="num">3</div><p>後面打 <b>(@</b>，選日期和時間</p></div>
+    <div class="card"><div class="num">4</div><p>時間到，通知跳出來 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 <b>Obsidian 要開著</b>才會跳通知；<br>重要的事情，記得手機也設一個鬧鐘</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">待辦不只寫下來<br>還會提醒你 🔔</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Dictionary<br>查單字不用切視窗 📖</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常忘記什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
