@@ -119,7 +119,8 @@
 | #115 | Daily Notes Viewer | 日記一頁連續看 | ✅ 完成 |
 | #116 | Easy Typing | 中英文自動加空格 | ✅ 完成 |
 | #117 | Automatic Table of Contents | 筆記自動產生目錄 | ✅ 完成 |
-| #118 | Leaflet | 做出互動地圖 | 待製作 |
+| #118 | Leaflet | 做出互動地圖 | ✅ 完成 |
+| #119 | Fantasy Statblocks | 角色卡、怪物卡 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
