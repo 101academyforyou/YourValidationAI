@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.rawurl{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px 20px;font-size:22px;color:#1c7ed6;text-decoration:underline;word-break:break-all;font-family:'JetBrains Mono',monospace}
+.lc{display:flex;background:#fff;border-radius:18px;box-shadow:0 12px 36px rgba(60,40,120,.18);overflow:hidden;border:2px solid #eee8fa}
+.lc .tx{flex:1;padding:18px 22px;min-width:0}
+.lc b{display:block;font-size:26px;color:var(--ink);line-height:1.35}
+.lc p{font-size:20px;color:var(--sub);line-height:1.5;margin:6px 0}
+.lc .u{font-size:18px;color:#a9a3bd;font-family:'JetBrains Mono',monospace}
+.lc .im{flex:0 0 200px}
+.code{font-size:23px;line-height:1.65;padding:20px 26px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.25);padding:10px;width:420px;margin:0 auto}
+.menu div{font-size:25px;padding:11px 16px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #104</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Link Embed</span><br>網址變成<br><span class="hl">預覽卡片</span> 🃏</h1>
+  <p style="margin-top:40px;font-size:44px">標題、圖片、摘要<br>一眼看懂連結內容</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">收藏控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>存了一堆網址<br><span style="color:var(--pur)">完全看不出是什麼</span> 😵</h2>
+  <div class="rawurl">https://example.com/blog/2026/11/second-brain-guide-xyz</div>
+  <div class="pain" style="margin-top:26px">
+    <div class="card">🔗 只有一串網址，要點開才知道</div>
+    <div class="card">📚 資源清單看起來亂糟糟</div>
+  </div>
+  <div class="tip">💡 Link Embed 把網址<b>變成漂亮卡片</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>一串網址<br><span style="color:var(--pur)">變成預覽卡片</span></h2>
+  <div class="lbl" style="color:var(--sub)">😵 原本</div>
+  <div class="rawurl">https://example.com/blog/how-to-build-a-second-brain</div>
+  <div class="lbl" style="color:var(--pur);margin-top:24px">😍 Link Embed</div>
+  <div class="lc">
+    <div class="tx"><b>打造第二大腦：用筆記整理你的人生</b><p>從收集、整理到輸出，一步步建立屬於你的知識系統……</p><span class="u">example.com</span></div>
+    <div class="im" style="background:linear-gradient(135deg,#b197fc,#7c4dff)"></div>
+  </div>
+  <div class="tip">✨ 標題、摘要、縮圖<b>自動抓下來</b>，<br>不用點開就知道內容</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Paste -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>貼上網址<br><span style="color:var(--pur)">選「變成卡片」</span></h2>
+  <div class="rawurl" style="margin-bottom:14px">https://example.com/pomodoro-guide</div>
+  <div class="menu"><div class="on">🃏 Embed 成卡片</div><div>🔗 一般連結</div><div>📋 只貼網址</div></div>
+  <div class="arrow">↓</div>
+  <div class="lc">
+    <div class="tx"><b>番茄工作法完整指南</b><p>25 分鐘專注、5 分鐘休息，提升效率的經典方法……</p><span class="u">example.com</span></div>
+    <div class="im" style="background:linear-gradient(135deg,#ffa8a8,#e03131)"></div>
+  </div>
+  <div class="tip">💡 也能設定成<b>貼上網址就自動變卡片</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Saved -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>卡片資料<br><span style="color:var(--pur)">存在筆記裡</span></h2>
+  <div class="code"><span class="cc">```</span><span class="kk">embed</span>
+<span class="kk">title:</span> <span class="y">"番茄工作法完整指南"</span>
+<span class="kk">image:</span> <span class="g">"https://…/cover.jpg"</span>
+<span class="kk">description:</span> <span class="y">"25 分鐘專注……"</span>
+<span class="kk">url:</span> <span class="g">"https://example.com/…"</span>
+<span class="cc">```</span></div>
+  <div class="tip">💡 抓下來的標題、摘要<b>直接寫進筆記</b>，<br>不滿意可以自己改；網頁下架也還留著資訊</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有連結的筆記<br><span style="color:var(--pur)">變得超好看</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>學習資源</b><small>文章、教學整理</small></div>
+    <div class="card"><div class="e">🛒</div><b>購物清單</b><small>想買的商品比較</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行計畫</b><small>訂房、景點網頁</small></div>
+    <div class="card"><div class="e">🎬</div><b>影片收藏</b><small>YouTube 待看清單</small></div>
+  </div>
+  <div class="tip">💡 只要標題當連結文字：<b>#22 Auto Link Title</b><br>想要圖文卡片預覽：<b>Link Embed</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">網址變卡片</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Link Embed</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>複製網址，回到筆記貼上</p></div>
+    <div class="card"><div class="num">3</div><p>選 <b>Embed</b>，卡片出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 抓取網頁資訊<b>要連網</b>；有些網站擋抓取，<br>抓不到時可以手動填標題</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">收藏的連結<br>一眼就看懂 🃏</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Wikipedia<br>一鍵抓維基百科 📚</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常存什麼網址</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
