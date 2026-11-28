@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.flow{display:flex;flex-direction:column;gap:10px}
+.flow .card{display:flex;align-items:center;gap:24px;padding:24px 32px}
+.flow .e{font-size:56px}
+.flow b{display:block;font-size:36px;color:var(--ink)}
+.flow small{display:block;font-size:28px;color:var(--sub);margin-top:4px}
+.flow .ar{text-align:center;font-size:36px;color:var(--pur);font-weight:900}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.types .card{padding:32px 30px}
+.types b{display:block;font-size:40px;color:var(--ink)}
+.types small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.types .w{grid-column:span 2}
+.qz{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:26px 28px}
+.qz .n{font-size:26px;color:var(--pur);font-weight:700}
+.qz .q{font-size:36px;color:var(--ink);font-weight:700;margin:8px 0 16px;line-height:1.5}
+.qz .o{font-size:33px;color:var(--ink);border:2px solid #e5defa;border-radius:14px;padding:14px 20px;margin-top:10px}
+.qz .o.ok{border-color:#40c057;background:#ebfbee;color:#2b8a3e;font-weight:700}
+.qz .fb{margin-top:16px;font-size:30px;color:#2b8a3e;background:#ebfbee;border-radius:12px;padding:12px 18px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #143</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Quiz Generator</span><br>筆記<br><span class="hl">自動出考題</span> 📝</h1>
+  <p style="margin-top:40px;font-size:44px">讀完筆記<br>AI 幫你出題考自己</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">考前複習必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記抄了一堆<br><span style="color:var(--pur)">考試還是想不起來</span> 😣</h2>
+  <div class="pain">
+    <div class="card">📖 只會一直重看，越看越想睡</div>
+    <div class="card">✍️ 自己出題太花時間</div>
+    <div class="card">❓ 不知道哪裡其實還不懂</div>
+  </div>
+  <div class="tip">💡 Quiz Generator 讓 AI <b>從筆記出題考你</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>選好筆記<br><span style="color:var(--pur)">AI 自動出題</span></h2>
+  <div class="flow">
+    <div class="card"><div class="e">📄</div><div><b>選筆記或資料夾</b><small>例如：生物 / 光合作用.md</small></div></div>
+    <div class="ar">↓</div>
+    <div class="card"><div class="e">🤖</div><div><b>AI 讀懂內容</b><small>抓出重點觀念</small></div></div>
+    <div class="ar">↓</div>
+    <div class="card"><div class="e">📝</div><div><b>產生一份考卷</b><small>題型、題數自己選</small></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Types -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>多種題型<br><span style="color:var(--pur)">任你挑</span></h2>
+  <div class="types">
+    <div class="card"><b>⭕ 是非題</b><small>快速檢查觀念</small></div>
+    <div class="card"><b>🔘 選擇題</b><small>四選一</small></div>
+    <div class="card"><b>✏️ 填空題</b><small>關鍵字背熟</small></div>
+    <div class="card"><b>🔗 配對題</b><small>名詞對解釋</small></div>
+    <div class="card w"><b>💬 簡答題</b><small>用自己的話說出來，理解最深</small></div>
+  </div>
+  <div class="tip">✨ 題型可以混搭，<b>題數也能自己設定</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Answer -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>直接作答<br><span style="color:var(--pur)">馬上對答案</span></h2>
+  <div class="qz">
+    <div class="n">第 3 題 / 共 10 題</div>
+    <div class="q">光合作用主要在植物細胞的哪個部位進行？</div>
+    <div class="o">A. 粒線體</div>
+    <div class="o ok">B. 葉綠體 ✅</div>
+    <div class="o">C. 細胞核</div>
+    <div class="fb">🎉 答對了！</div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Save + uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>題目存成筆記<br><span style="color:var(--pur)">隨時再考一次</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎒</div><b>考前複習</b><small>段考、會考</small></div>
+    <div class="card"><div class="e">📜</div><b>證照考試</b><small>重點反覆練</small></div>
+    <div class="card"><div class="e">👩‍🏫</div><b>老師備課</b><small>快速出練習題</small></div>
+    <div class="card"><div class="e">📚</div><b>讀書會</b><small>讀完互相考</small></div>
+  </div>
+  <div class="tip">💡 想定期複習，可以搭配 <b>#17 Spaced Repetition</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始考自己</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Quiz Generator</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定填入 AI 的 API Key<small>例如 OpenAI、Gemini</small></p></div>
+    <div class="card"><div class="num">3</div><p>選筆記、選題型，產生考題 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ API 依用量計費；AI 出的題目和答案<br><b>可能有錯</b>，記得對照課本核對</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">讀完就考<br>記得更牢 📝</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Heading Shifter<br>標題層級一鍵升降 ↕️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>考前用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在準備什麼考試</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
