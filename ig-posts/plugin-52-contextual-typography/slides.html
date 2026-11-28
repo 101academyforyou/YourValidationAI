@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.ba{display:flex;gap:18px}
+.ba>div{flex:1}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.page{background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(124,77,255,.15);padding:22px 22px;height:620px;overflow:hidden}
+.page h3{font-size:34px;color:var(--ink)}
+.page h4{font-size:28px;color:var(--ink)}
+.page p{font-size:23px;line-height:1.7;color:#555}
+.page li{font-size:23px;line-height:1.6;color:#555}
+.page img,.page .img{border-radius:10px}
+.flat h3,.flat h4,.flat p,.flat ul,.flat .img{margin:0}
+.nice h3{margin:0 0 14px}
+.nice h4{margin:24px 0 10px;padding-left:12px;border-left:5px solid var(--pur2)}
+.nice p{margin:0 0 14px}
+.nice ul{margin:0 0 18px;padding-left:24px}
+.nice .img{margin:18px 0 22px}
+.flat ul{padding-left:24px}
+.img{height:110px;background:linear-gradient(135deg,#d0bfff,#a5d8ff)}
+.code{font-size:26px;line-height:1.7;padding:24px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.rules{display:flex;flex-direction:column;gap:16px}
+.rules .card{display:flex;align-items:center;gap:20px;padding:22px 30px;font-size:29px;color:var(--ink)}
+.rules .e{font-size:42px;flex:none}
+.rules small{display:block;font-size:24px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #52</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Contextual Typography</span><br>閱讀模式<br><span class="hl">排版更好看</span> ✨</h1>
+  <p style="margin-top:36px;font-size:44px">標題、清單、圖片<br>間距自動調得剛剛好</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">給愛排版的你</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>閱讀模式<br><span style="color:var(--pur)">看起來擠成一團</span> 😵</h2>
+  <div class="pain">
+    <div class="card">📏 標題和內文黏在一起，分不出段落</div>
+    <div class="card">🖼️ 圖片跟文字貼太近，畫面很擠</div>
+    <div class="card">🎨 想微調樣式，卻不知道 CSS 怎麼寫</div>
+  </div>
+  <div class="tip">💡 Contextual Typography 讓排版<b>更有呼吸感</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>同一篇筆記<br><span style="color:var(--pur)">讀起來差很多</span></h2>
+  <div class="ba">
+    <div><div class="lbl" style="color:var(--sub)">😵 原本</div>
+      <div class="page flat"><h3>原子習慣</h3><p>每天進步 1%，一年後會進步 37 倍。</p><h4>四大法則</h4><ul><li>讓提示顯而易見</li><li>讓習慣有吸引力</li></ul><div class="img"></div><h4>我的應用</h4><p>每天早上先寫晨間日記。</p></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 調整後</div>
+      <div class="page nice"><h3>原子習慣</h3><p>每天進步 1%，一年後會進步 37 倍。</p><h4>四大法則</h4><ul><li>讓提示顯而易見</li><li>讓習慣有吸引力</li></ul><div class="img"></div><h4>我的應用</h4><p>每天早上先寫晨間日記。</p></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 How -->
+<section class="s mid">
+  <span class="step">功能 01 · 它做了什麼？</span>
+  <h2>幫每個區塊<br><span style="color:var(--pur)">貼上「身分標籤」</span></h2>
+  <div class="code"><span class="c">&lt;!-- 原本 --&gt;</span>
+&lt;div&gt; 四大法則 &lt;/div&gt;
+
+<span class="c">&lt;!-- 裝了外掛 --&gt;</span>
+&lt;div <span class="k">class</span>=<span class="g">"el-h2"</span>&gt; 四大法則 &lt;/div&gt;</div>
+  <div class="tip">💡 外掛幫每個區塊標上「標題、清單、圖片」，<br>主題和 CSS 才能<b>針對不同區塊調整間距</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Spacing -->
+<section class="s mid">
+  <span class="step">功能 02 ⭐ 最有感</span>
+  <h2>間距更有層次<br><span style="color:var(--pur)">段落一目了然</span></h2>
+  <div class="rules">
+    <div class="card"><span class="e">🏷️</span><div>標題上方多留空間<small>一看就知道新段落開始了</small></div></div>
+    <div class="card"><span class="e">📋</span><div>清單和內文分得開<small>不會黏成一大塊</small></div></div>
+    <div class="card"><span class="e">🖼️</span><div>圖片上下留白<small>圖文不擁擠</small></div></div>
+  </div>
+  <div class="tip">✨ 搭配支援的主題，<b>裝好就有效果</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 CSS -->
+<section class="s mid">
+  <span class="step">功能 03 · 進階玩法</span>
+  <h2>自己的 CSS<br><span style="color:var(--pur)">也能精準調整</span></h2>
+  <div class="code"><span class="c">/* 讓所有圖片置中、加圓角 */</span>
+<span class="g">.el-p</span> img {
+  <span class="k">display:</span> block;
+  <span class="k">margin:</span> 24px auto;
+  <span class="k">border-radius:</span> 12px;
+}</div>
+  <div class="tip">💡 放進 設定 → 外觀 → <b>CSS 片段</b>，<br>不會寫也沒關係，可以請 AI 幫你寫 🤖</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">排版升級</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Contextual Typography</b><small>作者 mgmeyers → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>搭配支援的主題，例如 <b>Minimal</b></p></div>
+    <div class="card"><div class="num">3</div><p>切到<b>閱讀模式</b>看看效果 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">⚠️ 主要影響<b>閱讀模式</b>；效果大小看主題而定，<br>沒感覺的話，可以搭配 <b>#16 Style Settings</b> 微調</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">排版舒服了<br>筆記更想讀 ✨</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Supercharged Links<br>連結自動上色 🌈</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用哪個主題</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

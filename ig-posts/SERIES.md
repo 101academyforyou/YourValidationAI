@@ -53,7 +53,8 @@
 | #49 | Charts | 筆記裡畫圖表 | ✅ 完成 |
 | #50 | Admonition | 彩色提示框 | ✅ 完成 |
 | #51 | Media Extended | 影片筆記一邊看一邊記 | ✅ 完成 |
-| #52 | Contextual Typography | 排版更美的閱讀模式 | 待製作 |
+| #52 | Contextual Typography | 排版更美的閱讀模式 | ✅ 完成 |
+| #53 | Supercharged Links | 連結自動上色 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
