@@ -100,7 +100,8 @@
 | #96 | Zoom | 聚焦單一段落 | ✅ 完成 |
 | #97 | Footnote Shortcut | 註腳一鍵插入 | ✅ 完成 |
 | #98 | Notebook Navigator | 全新的檔案總管 | ✅ 完成 |
-| #99 | Vertical Tabs | 分頁變直排好管理 | 待製作 |
+| #99 | Vertical Tabs | 分頁變直排好管理 | ✅ 完成 |
+| #100 | Meta Bind | 筆記裡放按鈕和輸入框 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
