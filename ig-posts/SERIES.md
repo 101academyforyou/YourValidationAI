@@ -137,7 +137,8 @@
 | #133 | Number Headings | 標題自動編號 | ✅ 完成 |
 | #134 | Word Sprint | 限時衝刺寫作 | ✅ 完成 |
 | #135 | Simple Embeds | YouTube 網址自動嵌入 | ✅ 完成 |
-| #136 | Copy as HTML | 筆記貼到 Email 不跑版 | 待製作 |
+| #136 | Copy as HTML | 筆記貼到 Email 不跑版 | ✅ 完成 |
+| #137 | LanguageTool | 英文文法自動檢查 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
