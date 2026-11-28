@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.url{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px 20px;font-size:22px;color:#1c7ed6;text-decoration:underline;font-family:'JetBrains Mono',monospace}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.rc{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);overflow:hidden}
+.rc .ph{height:200px;background:linear-gradient(135deg,#ffd8a8,#ff922b 60%,#e8590c);display:flex;align-items:center;justify-content:center;font-size:96px}
+.rc .bd{padding:20px 24px}
+.rc h4{font-size:32px;color:var(--ink)}
+.rc .meta{display:flex;gap:14px;margin:10px 0 6px;flex-wrap:wrap}
+.rc .meta span{font-size:20px;background:#f3efff;color:var(--pur);border-radius:999px;padding:4px 14px;font-weight:700}
+.rc .sec{font-size:22px;font-weight:900;color:var(--pur);margin:12px 0 4px}
+.rc li{font-size:22px;color:var(--ink);line-height:1.6;margin-left:26px}
+.ad{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px;display:flex;flex-direction:column;gap:8px}
+.ad .b{height:26px;border-radius:6px;background:#ece8f5}
+.ad .ad1{height:70px;border-radius:10px;background:repeating-linear-gradient(45deg,#ffe3e3,#ffe3e3 10px,#fff0f0 10px,#fff0f0 20px);display:flex;align-items:center;justify-content:center;font-size:20px;color:#e03131;font-weight:700}
+.vs{display:flex;gap:16px}
+.vs>div{flex:1}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #107</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Recipe Grabber</span><br>食譜一鍵<br><span class="hl">存成筆記</span> 🍳</h1>
+  <p style="margin-top:36px;font-size:44px">貼上網址<br>食材、步驟自動整理</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛下廚必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>收藏的食譜<br><span style="color:var(--pur)">要用時找不到</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📱 食譜網站廣告多，滑半天才看到</div>
+    <div class="card">🔖 書籤一堆，網站還可能下架</div>
+    <div class="card">🛒 買菜時想看食材，又要重新打開</div>
+  </div>
+  <div class="tip">💡 Recipe Grabber 把食譜<b>整理好存進筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>滿滿廣告<br><span style="color:var(--pur)">變成乾淨食譜</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😩 食譜網站</div>
+      <div class="ad"><div class="ad1">廣告</div><div class="b"></div><div class="b" style="width:70%"></div><div class="ad1">廣告</div><div class="b"></div><div class="ad1">彈出視窗</div></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 Obsidian 筆記</div>
+      <div class="rc"><div class="ph" style="height:120px;font-size:60px">🍝</div><div class="bd" style="padding:14px 18px"><h4 style="font-size:24px">番茄義大利麵</h4><div class="sec" style="font-size:19px">食材</div><ul><li style="font-size:18px">義大利麵 200g</li><li style="font-size:18px">番茄 3 顆</li></ul></div></div></div>
+  </div>
+  <div class="tip">✨ 只留下<b>食材和步驟</b>，沒有廣告、不怕網站下架</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Grab -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>貼上網址<br><span style="color:var(--pur)">自動抓下食譜</span></h2>
+  <div class="url">https://example-recipe.com/tomato-pasta</div>
+  <div class="arrow">↓ Grab Recipe</div>
+  <div class="rc">
+    <div class="ph">🍝</div>
+    <div class="bd">
+      <h4>番茄義大利麵</h4>
+      <div class="meta"><span>⏱️ 25 分鐘</span><span>🍽️ 2 人份</span></div>
+      <div class="sec">🥕 食材</div>
+      <ul><li>義大利麵 200g、番茄 3 顆、蒜頭 2 瓣</li></ul>
+      <div class="sec">👩‍🍳 步驟</div>
+      <ul><li>煮麵 → 炒香蒜頭 → 加入番茄燉煮 → 拌勻</li></ul>
+    </div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Template -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>照片、份量、時間<br><span style="color:var(--pur)">全部整理好</span></h2>
+  <div class="card" style="padding:26px 30px">
+    <div style="font-size:28px;color:var(--ink);line-height:2">📸 料理照片<br>🍽️ 份量、⏱️ 準備與烹調時間<br>🥕 食材清單（可以打勾）<br>👩‍🍳 步驟一條一條列好<br>🔗 原始網址</div>
+  </div>
+  <div class="tip">💡 格式可以用<b>範本自訂</b>，例如加上<br>「我的評分」「下次想調整」欄位</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>打造自己的<br><span style="color:var(--pur)">私房食譜庫</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📖</div><b>私房食譜</b><small>收藏愛吃的料理</small></div>
+    <div class="card"><div class="e">🛒</div><b>買菜清單</b><small>食材直接打勾</small></div>
+    <div class="card"><div class="e">🗓️</div><b>一週菜單</b><small>連到日記規劃</small></div>
+    <div class="card"><div class="e">✍️</div><b>料理筆記</b><small>記下自己的改良</small></div>
+  </div>
+  <div class="tip">💡 加上 <b>#早餐 #便當 #甜點</b> 標籤，<br>想煮什麼一搜就有</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">存下第一份食譜</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Recipe Grabber</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>複製食譜網址</p></div>
+    <div class="card"><div class="num">3</div><p>指令面板執行 <b>Grab Recipe</b>，貼上網址 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 網站要有<b>標準食譜格式</b>才抓得到，<br>大型食譜網站比較穩，抓不到的就手動整理</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">好吃的食譜<br>一個都不漏 🍳</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Mermaid Tools<br>流程圖不用背語法 🔀</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>下廚時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的拿手菜</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

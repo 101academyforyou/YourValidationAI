@@ -108,7 +108,8 @@
 | #104 | Link Embed | 網址變成預覽卡片 | ✅ 完成 |
 | #105 | Wikipedia | 一鍵抓維基百科 | ✅ 完成 |
 | #106 | Media DB | 電影、影集、遊戲資料庫 | ✅ 完成 |
-| #107 | Recipe Grabber | 食譜一鍵存成筆記 | 待製作 |
+| #107 | Recipe Grabber | 食譜一鍵存成筆記 | ✅ 完成 |
+| #108 | Mermaid Tools | 流程圖不用背語法 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
