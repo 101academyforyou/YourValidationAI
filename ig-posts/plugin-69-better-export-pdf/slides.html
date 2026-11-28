@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.page{background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(124,77,255,.18);padding:26px 24px;height:430px;position:relative;overflow:hidden}
+.page .ln{height:14px;border-radius:7px;background:#e9e5f3;margin:12px 0}
+.page .t{height:24px;border-radius:8px;background:var(--pur);width:70%;margin-bottom:18px}
+.page .cut{position:absolute;left:0;right:0;border-top:3px dashed #e03131}
+.page .cut span{position:absolute;right:10px;top:-34px;font-size:22px;color:#e03131;font-weight:700}
+.page .pn{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:20px;color:var(--sub)}
+.page .hd{position:absolute;top:10px;left:24px;right:24px;font-size:18px;color:var(--sub);display:flex;justify-content:space-between}
+.prev{display:flex;gap:18px}
+.prev .pane{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 24px}
+.set .row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:2px solid #f6f2ff;font-size:25px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set .v{font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--pur);background:#efe8ff;border-radius:10px;padding:4px 12px}
+.sw{width:64px;height:36px;border-radius:999px;background:var(--pur);position:relative;flex:none}
+.sw::after{content:"";position:absolute;right:4px;top:4px;width:28px;height:28px;border-radius:50%;background:#fff}
+.outline{display:flex;gap:16px}
+.outline .bm{flex:0 0 40%;background:#2b2540;border-radius:18px;padding:20px 20px;color:#e6dcff}
+.outline .bm div{font-size:24px;padding:7px 0}
+.outline .bm .l2{padding-left:28px;font-size:22px;color:#b9acd9}
+.ways{display:flex;flex-direction:column;gap:16px}
+.ways .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.ways .e{font-size:42px;flex:none}
+.ways b{display:block;font-size:29px;color:var(--ink)}
+.ways small{display:block;font-size:24px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #69</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Better Export PDF</span><br>筆記匯出<br><span class="hl">漂亮 PDF</span> 📄</h1>
+  <p style="margin-top:36px;font-size:44px">有目錄、有頁碼<br>直接交報告、印講義</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">分享筆記必備</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>內建匯出 PDF<br><span style="color:var(--pur)">總是差一點</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🙈 匯出前看不到長什麼樣子</div>
+    <div class="card">✂️ 表格、圖片被切成兩半</div>
+    <div class="card">📑 沒有目錄書籤、沒有頁碼</div>
+  </div>
+  <div class="tip">💡 Better Export PDF 讓匯出<b>先預覽、再調整</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>一樣的筆記<br><span style="color:var(--pur)">印出來差很多</span></h2>
+  <div style="display:flex;gap:22px">
+    <div style="flex:1"><div class="lbl" style="color:var(--sub)">😩 內建匯出</div>
+      <div class="page"><div class="t" style="background:#c9c3d8"></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln"></div><div class="ln" style="width:75%"></div>
+        <div class="cut" style="top:300px"><span>圖片被切斷</span></div></div></div>
+    <div style="flex:1"><div class="lbl" style="color:var(--pur)">😍 Better Export PDF</div>
+      <div class="page"><div class="hd"><span>Obsidian 課程講義</span><span>2026</span></div><div style="height:24px"></div><div class="t"></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:75%"></div>
+        <div class="pn">— 2 / 12 —</div></div></div>
+  </div>
+  <div class="tip">✨ 有頁首、有頁碼，<b>像正式文件一樣</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Preview -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>匯出前<br><span style="color:var(--pur)">邊調邊預覽</span></h2>
+  <div class="prev">
+    <div class="pane set" style="flex:1.15">
+      <div class="row">紙張大小<span class="v">A4</span></div>
+      <div class="row">邊界<span class="v">標準</span></div>
+      <div class="row">縮放<span class="v">100%</span></div>
+      <div class="row">頁首頁尾<div class="sw"></div></div>
+      <div class="row">目錄書籤<div class="sw"></div></div>
+    </div>
+    <div style="flex:1"><div class="page" style="height:330px"><div class="t"></div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:65%"></div><div class="ln"></div><div class="pn">1 / 12</div></div></div>
+  </div>
+  <div class="tip">💡 改設定，右邊<b>馬上看到結果</b>，<br>不用匯出好幾次</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Outline -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>標題自動變成<br><span style="color:var(--pur)">PDF 目錄書籤</span></h2>
+  <div class="outline">
+    <div class="bm"><div style="font-weight:700;color:#fff">📑 書籤</div><div>第 1 章 入門</div><div class="l2">安裝</div><div class="l2">建立 Vault</div><div>第 2 章 連結</div><div class="l2">雙向連結</div></div>
+    <div style="flex:1"><div class="page" style="height:340px"><div class="t"></div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:65%"></div><div class="ln"></div><div class="ln" style="width:85%"></div></div></div>
+  </div>
+  <div class="tip">✨ 筆記裡的 # 標題，變成 PDF 側邊的書籤，<br><b>點一下就跳到那一章</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>筆記寫完<br><span style="color:var(--pur)">直接變成品</span></h2>
+  <div class="ways">
+    <div class="card"><span class="e">🎓</span><div><b>課程講義</b><small>上課筆記整理好，印給學生</small></div></div>
+    <div class="card"><span class="e">💼</span><div><b>工作報告</b><small>會議紀錄、提案直接寄出</small></div></div>
+    <div class="card"><span class="e">🎨</span><div><b>自訂樣式</b><small>搭配 CSS 片段，字體顏色自己調</small></div></div>
+  </div>
+  <div class="tip">💡 用 Obsidian 寫，<b>不用再貼到 Word 重排</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">匯出漂亮 PDF</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Better Export PDF</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開要匯出的筆記<small>右上角「⋯」選單</small></p></div>
+    <div class="card"><div class="num">3</div><p>選 <b>Better Export PDF</b><small>調整紙張、邊界、頁碼</small></p></div>
+    <div class="card"><div class="num">4</div><p>預覽沒問題，按匯出 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 電腦版才能用；匯出前先切到<br><b>閱讀模式</b>檢查一次，排版更安心</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記寫得好<br>也要印得漂亮 📄</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Highlightr<br>彩色螢光筆畫重點 🖍️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>要交報告時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會匯出什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

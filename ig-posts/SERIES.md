@@ -70,7 +70,8 @@
 | #66 | Waypoint | 資料夾自動產生目錄 | ✅ 完成 |
 | #67 | File Explorer Note Count | 資料夾筆記數一眼看 | ✅ 完成 |
 | #68 | Custom File Explorer Sorting | 資料夾自訂排序 | ✅ 完成 |
-| #69 | Better Export PDF | 筆記匯出漂亮 PDF | 待製作 |
+| #69 | Better Export PDF | 筆記匯出漂亮 PDF | ✅ 完成 |
+| #70 | Highlightr | 彩色螢光筆畫重點 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
