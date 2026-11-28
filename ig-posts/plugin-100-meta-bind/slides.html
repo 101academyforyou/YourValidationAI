@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:24px;line-height:1.7;padding:20px 26px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.ui{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:22px 26px}
+.ui .row{display:flex;align-items:center;gap:18px;padding:14px 0;border-bottom:2px solid #f6f2ff;font-size:27px;color:var(--ink)}
+.ui .row:last-child{border-bottom:0}
+.ui .k{flex:0 0 150px;color:var(--sub);font-size:25px}
+.sw{width:78px;height:42px;border-radius:999px;background:var(--pur);position:relative;flex:none}
+.sw::after{content:"";position:absolute;right:5px;top:5px;width:32px;height:32px;border-radius:50%;background:#fff}
+.sl{flex:1;height:12px;border-radius:999px;background:linear-gradient(90deg,var(--pur) 70%,#e9e3f7 70%);position:relative}
+.sl::after{content:"";position:absolute;left:70%;top:50%;width:34px;height:34px;border-radius:50%;background:#fff;border:5px solid var(--pur);transform:translate(-50%,-50%)}
+.sel{display:flex;gap:8px}
+.sel span{font-size:22px;padding:6px 14px;border-radius:10px;background:#f3efff;color:var(--sub);font-weight:700}
+.sel span.on{background:var(--pur);color:#fff}
+.dt{font-family:'JetBrains Mono',monospace;font-size:24px;background:#f6f2ff;border:2px solid #ddd0ff;border-radius:10px;padding:6px 14px}
+.stars{font-size:32px;letter-spacing:4px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btns span{font-size:28px;padding:16px 26px;border-radius:16px;background:var(--pur);color:#fff;font-weight:700;box-shadow:0 8px 20px rgba(124,77,255,.3)}
+.btns span.alt{background:#fff;color:var(--pur);border:3px solid var(--pur);box-shadow:none}
+.big{font-family:'JetBrains Mono',monospace;font-size:64px;font-weight:700;color:var(--pur)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #100</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Meta Bind</span><br>筆記裡放<br><span class="hl">按鈕和輸入框</span> 🎛️</h1>
+  <p style="margin-top:40px;font-size:44px">開關、滑桿、選單<br>筆記變成小 App</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">進階玩家必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>改屬性<br><span style="color:var(--pur)">每次都要打字</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">⌨️ 狀態、評分、日期，都要手動輸入</div>
+    <div class="card">🔤 拼錯一個字，Dataview 就抓不到</div>
+    <div class="card">🔁 常用的動作，每次都找指令</div>
+  </div>
+  <div class="tip">💡 Meta Bind 讓筆記裡出現<b>可以點的介面</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>一行語法<br><span style="color:var(--pur)">變成互動元件</span></h2>
+  <div class="code">已讀完：<span class="y">`INPUT[toggle:done]`</span></div>
+  <div class="arrow">↓</div>
+  <div class="ui"><div class="row"><span class="k">已讀完</span><div class="sw"></div></div></div>
+  <div class="tip">✨ 點開關，筆記屬性 <b>done</b> 自動變成 true；<br>元件和屬性<b>綁在一起</b>，改哪邊都同步</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Inputs -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>各種輸入元件<br><span style="color:var(--pur)">點一點就填好</span></h2>
+  <div class="ui">
+    <div class="row"><span class="k">📖 狀態</span><div class="sel"><span>想讀</span><span class="on">閱讀中</span><span>讀完</span></div></div>
+    <div class="row"><span class="k">⭐ 評分</span><span class="stars">⭐⭐⭐⭐☆</span></div>
+    <div class="row"><span class="k">😊 心情</span><div class="sl"></div><b style="font-family:'JetBrains Mono';color:var(--pur)">7</b></div>
+    <div class="row"><span class="k">🗓️ 截止日</span><span class="dt">2026-12-31</span></div>
+    <div class="row"><span class="k">✅ 完成</span><div class="sw"></div></div>
+  </div>
+  <div class="tip">💡 選單、滑桿、日期、開關……<br><b>不用打字也不會拼錯</b>，資料整整齊齊</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Buttons -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>做出自己的<br><span style="color:var(--pur)">按鈕</span></h2>
+  <div class="btns">
+    <span>📔 開今天日記</span><span>➕ 新增讀書筆記</span><span class="alt">🍅 開始番茄鐘</span><span class="alt">🔄 同步筆記</span>
+  </div>
+  <div class="code" style="margin-top:22px"><span class="cc">```meta-bind-button</span>
+<span class="kk">label:</span> <span class="y">新增讀書筆記</span>
+<span class="kk">action:</span> <span class="g">執行指令 / 套用範本</span>
+<span class="cc">```</span></div>
+  <div class="tip">✨ 按鈕可以<b>執行指令、打開筆記、套用範本</b>，<br>做一個首頁控制台超方便</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 View -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>即時計算<br><span style="color:var(--pur)">數字自動更新</span></h2>
+  <div class="ui">
+    <div class="row"><span class="k">📖 已讀頁數</span><div class="sl" style="background:linear-gradient(90deg,var(--pur) 64%,#e9e3f7 64%)"></div><b style="font-family:'JetBrains Mono';color:var(--pur)">192</b></div>
+    <div class="row"><span class="k">📚 總頁數</span><span class="dt">300</span></div>
+  </div>
+  <div class="card" style="margin-top:18px;padding:26px;text-align:center"><div style="font-size:26px;color:var(--sub)">閱讀進度</div><div class="big">64%</div></div>
+  <div class="tip">💡 用 <b>VIEW</b> 欄位把屬性拿來計算，<br>拉一下滑桿，進度<b>馬上跟著變</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記變小 App</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Meta Bind</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記裡輸入 <b>`INPUT[toggle:done]`</b></p></div>
+    <div class="card"><div class="num">3</div><p>切到閱讀或即時預覽，點點看</p></div>
+    <div class="card"><div class="num">4</div><p>放進範本，每篇筆記都有 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#06 Dataview</b> 或 <b>#55 Bases</b>，<br>填好的屬性馬上變成<b>表格</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">點一點<br>筆記就是你的 App 🎛️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">TagFolder<br>標籤變成資料夾 🏷️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來玩</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想做什麼按鈕</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
