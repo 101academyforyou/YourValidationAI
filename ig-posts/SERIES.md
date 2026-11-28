@@ -147,7 +147,8 @@
 | #143 | Quiz Generator | 筆記自動出考題 | ✅ 完成 |
 | #144 | Heading Shifter | 標題層級一鍵升降 | ✅ 完成 |
 | #145 | PodNotes | 邊聽 Podcast 邊做筆記 | ✅ 完成 |
-| #146 | Whisper | 錄音自動轉文字 | 待製作 |
+| #146 | Whisper | 錄音自動轉文字 | ✅ 完成 |
+| #147 | Lineage | 卡片式分層寫作 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
