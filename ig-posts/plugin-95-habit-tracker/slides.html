@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.ht{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:20px 22px}
+.ht .hd,.ht .row{display:grid;grid-template-columns:150px repeat(14,1fr);gap:4px;align-items:center}
+.ht .hd{font-family:'JetBrains Mono',monospace;font-size:15px;color:var(--sub);text-align:center;margin-bottom:6px}
+.ht .row{margin:6px 0}
+.ht .n{font-size:22px;color:var(--ink);font-weight:700;white-space:nowrap}
+.ht .c{aspect-ratio:1;border-radius:6px;background:#f1eef8}
+.ht .c.on{background:var(--pur)}
+.ht .c.st{background:#5b2fd6;box-shadow:0 0 0 2px #c3b1ff inset}
+.ht .c.today{outline:3px solid #fab005}
+.code{font-size:25px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.tree{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 24px}
+.tree .f{font-size:25px;color:var(--ink);padding:6px 0}
+.tree .f.l2{padding-left:38px}
+.vs{display:flex;flex-direction:column;gap:14px}
+.vs .card{padding:18px 26px;display:flex;align-items:center;gap:18px}
+.vs .n2{flex:0 0 260px;font-size:26px;font-weight:900;color:var(--ink)}
+.vs .d{font-size:24px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #95</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Habit Tracker 21</span><br>習慣打卡<br><span class="hl">一格一格</span> ✅</h1>
+  <p style="margin-top:36px;font-size:44px">點一下就打卡<br>21 天養成新習慣</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">自律控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想養成習慣<br><span style="color:var(--pur)">三天就放棄</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📱 打卡 App 下載了，用沒幾天就忘</div>
+    <div class="card">📝 每天寫日記打卡，步驟太麻煩</div>
+    <div class="card">👀 看不到累積，提不起勁</div>
+  </div>
+  <div class="tip">💡 Habit Tracker 21 讓你<b>點一下格子就打卡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Look -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>一張表<br><span style="color:var(--pur)">所有習慣一起看</span></h2>
+  <div class="ht">
+    <div class="hd"><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span></div>
+    <div class="row"><span class="n">📖 讀書</span><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c today on"></i></div>
+    <div class="row"><span class="n">🏃 運動</span><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c today"></i></div>
+    <div class="row"><span class="n">💧 喝水</span><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c today on"></i></div>
+    <div class="row"><span class="n">✍️ 寫日記</span><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c today"></i></div>
+  </div>
+  <div class="tip">✨ 紫色是完成的天數，<b>黃框是今天</b>，<br>哪個習慣最穩定，一眼就看出來</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Click -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最簡單</span>
+  <h2>點一下格子<br><span style="color:var(--pur)">就完成打卡</span></h2>
+  <div class="ht" style="padding:30px 26px">
+    <div class="hd" style="grid-template-columns:170px repeat(7,1fr);font-size:20px"><span></span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+    <div class="row" style="grid-template-columns:170px repeat(7,1fr);gap:10px"><span class="n" style="font-size:28px">🏃 運動</span><i class="c on"></i><i class="c"></i><i class="c on"></i><i class="c on"></i><i class="c"></i><i class="c today on" style="transform:scale(1.15);box-shadow:0 8px 20px rgba(124,77,255,.5)"></i><i class="c"></i></div>
+  </div>
+  <div style="text-align:center;font-size:34px;color:var(--pur);margin-top:16px;font-weight:700">👆 今天運動完，點一下 → 變紫色</div>
+  <div class="tip">💡 不用開日記、不用打字，<b>點格子就打卡</b>；<br>點錯了再點一次就取消</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Streak -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>連續天數<br><span style="color:var(--pur)">越連越有成就感</span></h2>
+  <div class="ht">
+    <div class="row"><span class="n">💧 喝水</span><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st"></i><i class="c st today"></i></div>
+  </div>
+  <div class="card" style="margin-top:20px;padding:30px;text-align:center"><div style="font-size:70px;font-weight:900;color:var(--pur);font-family:'JetBrains Mono',monospace">🔥 14 天</div><div style="font-size:28px;color:var(--sub);margin-top:6px">連續喝水打卡</div></div>
+  <div class="tip">✨ 連續完成的格子會<b>串成一條</b>，<br>看著它變長，就捨不得中斷</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Setup -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>一個習慣<br><span style="color:var(--pur)">一篇筆記</span></h2>
+  <div class="tree">
+    <div class="f">📁 習慣</div>
+    <div class="f l2">📄 讀書</div><div class="f l2">📄 運動</div><div class="f l2">📄 喝水</div>
+  </div>
+  <div class="code" style="margin-top:18px"><span class="cc">```</span><span class="kk">habittracker</span>
+{ <span class="y">"path"</span>: <span class="g">"習慣"</span> }
+<span class="cc">```</span></div>
+  <div class="tip">💡 在「習慣」資料夾新增筆記就多一個習慣，<br>貼上這段到任何筆記，<b>打卡表就出現</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">開始 21 天挑戰</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Habit Tracker 21</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>建「習慣」資料夾，每個習慣一篇筆記</p></div>
+    <div class="card"><div class="num">3</div><p>首頁或日記貼上 habittracker 區塊</p></div>
+    <div class="card"><div class="num">4</div><p>每天點格子打卡 🎉</p></div>
+  </div>
+  <div class="vs" style="margin-top:20px">
+    <div class="card"><span class="n2">#77 Tracker</span><span class="d">日記數字畫成折線圖</span></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="n2">Habit Tracker 21</span><span class="d">點格子打卡，最簡單</span></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每天點一格<br>21 天後見真章 ✅</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Zoom<br>聚焦單一段落 🔍</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>今天開始</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>想養成的習慣</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

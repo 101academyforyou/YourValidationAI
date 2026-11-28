@@ -96,7 +96,8 @@
 | #92 | Beautitab | 新分頁變漂亮 | ✅ 完成 |
 | #93 | Lazy Plugin Loader | 外掛裝太多也不卡 | ✅ 完成 |
 | #94 | Plugin Update Tracker | 外掛更新一次管理 | ✅ 完成 |
-| #95 | Habit Tracker 21 | 習慣打卡一格一格 | 待製作 |
+| #95 | Habit Tracker 21 | 習慣打卡一格一格 | ✅ 完成 |
+| #96 | Zoom | 聚焦單一段落 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
