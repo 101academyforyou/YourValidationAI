@@ -120,7 +120,8 @@
 | #116 | Easy Typing | 中英文自動加空格 | ✅ 完成 |
 | #117 | Automatic Table of Contents | 筆記自動產生目錄 | ✅ 完成 |
 | #118 | Leaflet | 做出互動地圖 | ✅ 完成 |
-| #119 | Fantasy Statblocks | 角色卡、怪物卡 | 待製作 |
+| #119 | Fantasy Statblocks | 角色卡、怪物卡 | ✅ 完成 |
+| #120 | Dice Roller | 筆記裡擲骰子 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

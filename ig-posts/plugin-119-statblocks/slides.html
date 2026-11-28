@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:30px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.sb{background:#fdf6e3;border-radius:14px;box-shadow:0 14px 40px rgba(90,50,20,.22);padding:22px 26px;border-top:8px solid #9c2b1e;border-bottom:8px solid #9c2b1e;color:#3b2a1a}
+.sb h3{font-family:'Noto Serif TC',serif;font-size:46px;color:#7a1f14;font-weight:900}
+.sb .sub{font-size:25px;font-style:italic;color:#6b5a48;margin-bottom:8px}
+.sb hr{border:0;height:3px;background:linear-gradient(90deg,#9c2b1e,transparent);margin:10px 0}
+.sb .ln{font-size:28px;line-height:1.6}
+.sb .ln b{color:#7a1f14}
+.ab{display:grid;grid-template-columns:repeat(6,1fr);text-align:center;margin:6px 0}
+.ab div{font-size:26px;color:#3b2a1a}
+.ab b{display:block;color:#7a1f14;font-size:24px}
+.sb .act{font-size:27px;line-height:1.55;margin-top:6px}
+.sb .act b{font-style:italic;color:#3b2a1a}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #119</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Fantasy Statblocks</span><br>角色卡<br><span class="hl">怪物卡</span> ⚔️</h1>
+  <p style="margin-top:36px;font-size:44px">跑團、寫小說<br>角色資料排成精美卡片</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">跑團玩家必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>角色資料<br><span style="color:var(--pur)">寫成一堆文字</span> 😵</h2>
+  <div class="pain">
+    <div class="card">🎲 跑團時找怪物數值，翻半天</div>
+    <div class="card">✍️ 小說角色設定，散在好幾篇</div>
+    <div class="card">📋 寫成清單，看起來沒有氣氛</div>
+  </div>
+  <div class="tip">💡 Fantasy Statblocks 把資料<b>排成精美的能力卡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫幾行資料<br><span style="color:var(--pur)">變成能力卡</span></h2>
+  <div class="code"><span class="cc">```</span><span class="kk">statblock</span>
+<span class="kk">name:</span> <span class="y">森林守護狼</span>
+<span class="kk">hp:</span> <span class="g">45</span>
+<span class="kk">ac:</span> <span class="g">14</span>
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="sb"><h3>森林守護狼</h3><div class="sub">大型野獸，守序中立</div><hr><div class="ln"><b>護甲等級</b> 14　<b>生命值</b> 45</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Full card -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最好看</span>
+  <h2>完整能力卡<br><span style="color:var(--pur)">像官方規則書</span></h2>
+  <div class="sb">
+    <h3>森林守護狼</h3><div class="sub">大型野獸，守序中立</div><hr>
+    <div class="ln"><b>護甲等級</b> 14　<b>生命值</b> 45　<b>速度</b> 50 尺</div><hr>
+    <div class="ab"><div><b>力量</b>16</div><div><b>敏捷</b>15</div><div><b>體質</b>14</div><div><b>智力</b>6</div><div><b>感知</b>13</div><div><b>魅力</b>8</div></div><hr>
+    <div class="act"><b>敏銳嗅覺。</b>依靠嗅覺的察覺檢定具有優勢。</div>
+    <div class="act"><b>撕咬。</b>近戰攻擊，命中 +5，造成 2d6+3 穿刺傷害。</div>
+  </div>
+  <div class="tip">💡 數值、能力、動作<b>自動排版</b>，跑團時一眼就找到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Bestiary -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>內建怪物圖鑑<br><span style="color:var(--pur)">打名字就出現</span></h2>
+  <div class="code"><span class="cc">```</span><span class="kk">statblock</span>
+<span class="kk">monster:</span> <span class="y">Goblin</span>
+<span class="cc">```</span></div>
+  <div class="tip">✨ 內建 D&amp;D 的<b>開放規則怪物</b>，<br>打英文名字就能叫出完整能力卡</div>
+  <div class="tip" style="margin-top:18px;background:#f3efff">🧬 也能用 <b>extends</b> 拿現成怪物改一改，<br>做出自己的強化版</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>不只跑團<br><span style="color:var(--pur)">創作也好用</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎲</div><b>跑團主持</b><small>怪物、NPC 資料</small></div>
+    <div class="card"><div class="e">✍️</div><b>小說角色</b><small>人物設定卡</small></div>
+    <div class="card"><div class="e">🎮</div><b>遊戲設計</b><small>角色數值表</small></div>
+    <div class="card"><div class="e">🎨</div><b>自訂版型</b><small>欄位樣式自己改</small></div>
+  </div>
+  <div class="tip">💡 搭配 <b>#118 Leaflet</b> 做世界地圖，<br>整個奇幻世界都在 Obsidian 裡</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">做出第一張卡</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Fantasy Statblocks</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記裡輸入 statblock 區塊</p></div>
+    <div class="card"><div class="num">3</div><p>填上名字、數值，切到閱讀模式 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 預設版型是<b>英文規則書</b>風格，<br>欄位名稱、版面都能在設定裡改成中文</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">你的奇幻世界<br>從一張卡開始 ⚔️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Dice Roller<br>筆記裡擲骰子 🎲</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>跑團時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有在跑團嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
