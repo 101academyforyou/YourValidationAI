@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:25px;line-height:1.65;padding:20px 26px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+table.tb{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(124,77,255,.15);font-size:25px}
+.tb th,.tb td{border:2px solid #ece8f5;padding:14px 12px;text-align:center;color:var(--ink)}
+.tb th{background:#f3efff;color:var(--pur);font-weight:900}
+.tb td.m{background:#fff9db;font-weight:700}
+.tb.plain th{background:#f6f6f8;color:var(--sub)}
+.wrap{background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:4px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #111</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Sheets Extended</span><br>表格<br><span class="hl">合併儲存格</span> 📊</h1>
+  <p style="margin-top:36px;font-size:44px">像 Excel 一樣<br>做出複雜表格</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">表格控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>Markdown 表格<br><span style="color:var(--pur)">太陽春了</span> 😕</h2>
+  <div class="pain">
+    <div class="card">🔲 不能合併儲存格，課表做不出來</div>
+    <div class="card">📑 表頭只能一層，分類很難看</div>
+    <div class="card">🎨 想調樣式，只能截圖貼 Excel</div>
+  </div>
+  <div class="tip">💡 Sheets Extended 讓表格<b>可以合併儲存格</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>一樣的課表<br><span style="color:var(--pur)">清楚很多</span></h2>
+  <div class="lbl" style="color:var(--sub)">😕 一般表格：重複的字一直出現</div>
+  <table class="tb plain"><tr><th>時間</th><th>週一</th><th>週二</th></tr><tr><td>09:00</td><td>英文</td><td>數學</td></tr><tr><td>10:00</td><td>英文</td><td>數學</td></tr></table>
+  <div class="lbl" style="color:var(--pur);margin-top:24px">😍 Sheets Extended：合併起來</div>
+  <table class="tb"><tr><th>時間</th><th>週一</th><th>週二</th></tr><tr><td>09:00</td><td class="m" rowspan="2">英文</td><td class="m" rowspan="2">數學</td></tr><tr><td>10:00</td></tr></table>
+  <div class="tip">✨ 連續兩堂課<b>合併成一格</b>，一眼看懂</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Merge -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>用符號<br><span style="color:var(--pur)">合併儲存格</span></h2>
+  <div class="code"><span class="cc">```</span><span class="kk">sheet</span>
+| 時間  | 週一 | 週二 |
+| ----- | ---- | ---- |
+| 09:00 | 英文 | 數學 |
+| 10:00 | <span class="y">^</span>    | <span class="y">^</span>    |
+<span class="cc">```</span></div>
+  <div class="tip">💡 <b>^</b> 跟上面那格合併、<b>&lt;</b> 跟左邊那格合併，<br>用熟悉的 Markdown 表格寫法就能做</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Header -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>多層表頭<br><span style="color:var(--pur)">分類更清楚</span></h2>
+  <table class="tb">
+    <tr><th rowspan="2">月份</th><th colspan="2">IG</th><th colspan="2">部落格</th></tr>
+    <tr><th>貼文</th><th>粉絲</th><th>文章</th><th>瀏覽</th></tr>
+    <tr><td>10 月</td><td>12</td><td>+320</td><td>4</td><td>2,100</td></tr>
+    <tr><td>11 月</td><td>15</td><td>+480</td><td>5</td><td>2,850</td></tr>
+  </table>
+  <div class="tip">✨ 「IG」「部落格」橫跨兩欄當大分類，<br>報表、統計表<b>專業又好讀</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些表格<br><span style="color:var(--pur)">終於做得出來</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🗓️</div><b>課表、班表</b><small>連堂合併一格</small></div>
+    <div class="card"><div class="e">📈</div><b>數據報表</b><small>多層分類表頭</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行行程</b><small>同一天合併</small></div>
+    <div class="card"><div class="e">💰</div><b>預算表</b><small>大項目跨欄</small></div>
+  </div>
+  <div class="tip">💡 還能用 CSS 幫表格<b>自訂顏色、樣式</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">做出合併表格</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Sheets Extended</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>表格外面包上 <b>```sheet</b> 區塊</p></div>
+    <div class="card"><div class="num">3</div><p>在要合併的格子打 <b>^</b> 或 <b>&lt;</b> 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 一般表格編輯用 <b>#09 Advanced Tables</b>；<br>要合併儲存格，再用 Sheets Extended</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">表格不再陽春<br>報表輕鬆做 📊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Kanban Status Updater<br>看板移動自動改狀態 🔄</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>做表時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想做什麼表</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
