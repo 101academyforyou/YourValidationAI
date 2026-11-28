@@ -55,7 +55,8 @@
 | #51 | Media Extended | 影片筆記一邊看一邊記 | ✅ 完成 |
 | #52 | Contextual Typography | 排版更美的閱讀模式 | ✅ 完成 |
 | #53 | Supercharged Links | 連結自動上色 | ✅ 完成 |
-| #54 | Metadata Menu | 屬性管理更輕鬆 | 待製作 |
+| #54 | Metadata Menu | 屬性管理更輕鬆 | ✅ 完成 |
+| #55 | Projects | 筆記變成表格、看板、行事曆 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

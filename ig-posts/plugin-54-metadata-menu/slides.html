@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}.code .bad{background:rgba(255,107,107,.3);border-radius:6px;padding:0 4px}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.form{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:14px 30px}
+.form .row{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:28px;color:var(--ink)}
+.form .row:last-child{border-bottom:0}
+.form .row span:first-child{color:var(--sub);width:160px}
+.sel{flex:1;border:3px solid #e3d8ff;border-radius:12px;padding:8px 16px;font-size:26px;display:flex;justify-content:space-between;color:var(--ink)}
+.chips{flex:1;display:flex;gap:8px;flex-wrap:wrap}
+.chips i{font-style:normal;font-size:23px;font-weight:700;padding:4px 12px;border-radius:999px}
+.stars{flex:1;font-size:30px;color:#fcc419;letter-spacing:4px}
+.drop{background:#fff;border-radius:18px;box-shadow:0 20px 50px rgba(42,33,64,.2);border:2px solid #e3d8ff;padding:8px;margin:-6px 0 0 160px}
+.drop div{font-size:26px;padding:12px 18px;border-radius:10px;color:var(--ink)}
+.drop div.on{background:var(--pur);color:#fff;font-weight:700}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.types .card{padding:22px 24px;display:flex;align-items:center;gap:16px}
+.types .e{font-size:40px;flex:none}
+.types b{display:block;font-size:28px;color:var(--ink)}
+.types small{display:block;font-size:23px;color:var(--sub)}
+.cls{display:flex;flex-direction:column;gap:16px}
+.cls .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.cls .e{font-size:44px;flex:none}
+.cls p{font-size:29px;color:var(--ink)}
+.cls small{display:block;font-size:24px;color:var(--sub);font-family:'JetBrains Mono','Noto Sans TC',monospace}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #54</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Metadata Menu</span><br>筆記屬性<br><span class="hl">用選的就好</span> 🗃️</h1>
+  <p style="margin-top:40px;font-size:44px">下拉選單、星星評分<br>再也不會打錯字</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">Dataview 好搭檔</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>手打屬性<br><span style="color:var(--pur)">每次都不太一樣</span> 😩</h2>
+  <div class="code"><span class="c"># 三篇讀書筆記的 status</span>
+<span class="k">status:</span> 已讀完
+<span class="k">status:</span> <span class="bad">讀完了</span>
+<span class="k">status:</span> <span class="bad">done</span></div>
+  <div class="pain" style="margin-top:24px">
+    <div class="card">🔍 寫法不一致，Dataview 查不到</div>
+    <div class="card">🤔 忘記當初有哪些選項可以填</div>
+  </div>
+  <div class="tip">💡 Metadata Menu 讓屬性<b>變成表單用選的</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>屬性變成<br><span style="color:var(--pur)">漂亮的表單</span></h2>
+  <div class="form">
+    <div class="row"><span>📖 狀態</span><div class="sel">已讀完 <b>▾</b></div></div>
+    <div class="row"><span>⭐ 評分</span><div class="stars">★★★★☆</div></div>
+    <div class="row"><span>🏷️ 分類</span><div class="chips"><i style="background:#efe8ff;color:var(--pur)">自我成長</i><i style="background:#d3f9d8;color:#2b8a3e">習慣</i></div></div>
+    <div class="row"><span>👤 作者</span><div class="sel">[[James Clear]] <b>🔗</b></div></div>
+  </div>
+  <div class="tip">✨ 不用記格式、不用打字，<b>點一點就填好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Dropdown -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>下拉選單<br><span style="color:var(--pur)">寫法永遠一致</span></h2>
+  <div class="form"><div class="row"><span>📖 狀態</span><div class="sel">選擇… <b>▾</b></div></div></div>
+  <div class="drop"><div>想讀</div><div>在讀</div><div class="on">已讀完</div><div>放棄</div></div>
+  <div class="tip">💡 選項事先設定好，大家都從清單選，<br>搭配 <b>#06 Dataview</b> 查詢<b>再也不會漏掉</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Types -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>多種欄位類型<br><span style="color:var(--pur)">什麼資料都能存</span></h2>
+  <div class="types">
+    <div class="card"><span class="e">🔽</span><div><b>單選</b><small>狀態、類型</small></div></div>
+    <div class="card"><span class="e">☑️</span><div><b>多選</b><small>分類、標籤</small></div></div>
+    <div class="card"><span class="e">🔢</span><div><b>數字</b><small>頁數、分數</small></div></div>
+    <div class="card"><span class="e">🗓️</span><div><b>日期</b><small>開始、完成日</small></div></div>
+    <div class="card"><span class="e">🔗</span><div><b>筆記連結</b><small>作者、專案</small></div></div>
+    <div class="card"><span class="e">✅</span><div><b>是／否</b><small>是否推薦</small></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Classes -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>欄位範本<br><span style="color:var(--pur)">不同筆記不同欄位</span></h2>
+  <div class="cls">
+    <div class="card"><span class="e">📚</span><div><p><b>書籍</b></p><small>狀態・評分・作者・分類</small></div></div>
+    <div class="card"><span class="e">📁</span><div><p><b>專案</b></p><small>進度・截止日・負責人</small></div></div>
+    <div class="card"><span class="e">👤</span><div><p><b>人物</b></p><small>公司・認識場合・生日</small></div></div>
+  </div>
+  <div class="tip">✨ 筆記設定 <b>fileClass: 書籍</b>，<br>就自動出現書籍該有的欄位</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">屬性管理升級</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>安裝 <b>Metadata Menu</b> 和 <b>#06 Dataview</b><small>作者 mdelobelle</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定裡新增欄位<small>例如 status：想讀／在讀／已讀完</small></p></div>
+    <div class="card"><div class="num">3</div><p>在筆記屬性旁點<b>選單圖示</b></p></div>
+    <div class="card"><div class="num">4</div><p>從選單挑選，屬性自動寫入 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 跟 <b>#53 Supercharged Links</b> 同一位作者，<br>屬性填得整齊，連結上色也更準</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">屬性整齊了<br>筆記庫更好查 🗃️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Projects<br>筆記變成表格、看板、行事曆 📋</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常用的屬性</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
