@@ -74,7 +74,8 @@
 | #70 | Highlightr | 彩色螢光筆畫重點 | ✅ 完成 |
 | #71 | Emoji Toolbar | 表情符號一鍵插入 | ✅ 完成 |
 | #72 | Longform | 長篇寫作好管理 | ✅ 完成 |
-| #73 | Pomodoro Timer | 番茄鐘專注計時 | 待製作 |
+| #73 | Pomodoro Timer | 番茄鐘專注計時 | ✅ 完成 |
+| #74 | Full Calendar | 行事曆排程看得到 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
