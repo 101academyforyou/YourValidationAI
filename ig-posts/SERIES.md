@@ -136,7 +136,8 @@
 | #132 | Contribution Graph | 寫作打卡熱力圖 | ✅ 完成 |
 | #133 | Number Headings | 標題自動編號 | ✅ 完成 |
 | #134 | Word Sprint | 限時衝刺寫作 | ✅ 完成 |
-| #135 | Simple Embeds | YouTube 網址自動嵌入 | 待製作 |
+| #135 | Simple Embeds | YouTube 網址自動嵌入 | ✅ 完成 |
+| #136 | Copy as HTML | 筆記貼到 Email 不跑版 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

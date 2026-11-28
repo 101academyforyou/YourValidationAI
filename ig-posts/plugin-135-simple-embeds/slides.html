@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.url{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:18px 22px;font-size:25px;color:#1c7ed6;text-decoration:underline;font-family:'JetBrains Mono',monospace;word-break:break-all}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:8px 0}
+.yt{border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(40,20,90,.28);background:#111}
+.yt .v{height:330px;background:linear-gradient(135deg,#2b2540,#5b2fd6);display:flex;align-items:center;justify-content:center;position:relative}
+.yt .play{width:120px;height:84px;border-radius:22px;background:#ff0000;display:flex;align-items:center;justify-content:center}
+.yt .play::after{content:"";border-left:36px solid #fff;border-top:22px solid transparent;border-bottom:22px solid transparent;margin-left:8px}
+.yt .ttl{position:absolute;left:20px;top:16px;color:#fff;font-size:26px;font-weight:700}
+.yt .bar{height:8px;background:#444}.yt .bar i{display:block;width:35%;height:100%;background:#ff0000}
+.tw{background:#fff;border-radius:18px;box-shadow:0 12px 34px rgba(60,40,120,.18);padding:20px 24px}
+.tw .h{display:flex;align-items:center;gap:12px;font-size:24px;color:var(--ink);font-weight:700}
+.tw .h i{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#b197fc,#7c4dff);display:inline-block}
+.tw p{font-size:26px;color:var(--ink);line-height:1.6;margin-top:10px}
+.src{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.src .card{padding:22px 10px;text-align:center}
+.src .e{font-size:46px}
+.src b{display:block;font-size:24px;color:var(--ink);margin-top:6px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #135</span>
+  <h1 style="margin-top:70px;font-size:90px"><span style="color:var(--pur)">Simple Embeds</span><br>YouTube 網址<br><span class="hl">自動嵌入</span> 🎬</h1>
+  <p style="margin-top:36px;font-size:44px">貼上連結<br>影片直接在筆記播放</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">影片筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>影片筆記<br><span style="color:var(--pur)">只有一串網址</span> 😕</h2>
+  <div class="pain">
+    <div class="card">🔗 要點出去才能看，又被推薦影片拐走</div>
+    <div class="card">🧩 嵌入影片要貼一大段程式碼</div>
+    <div class="card">🎬 邊看邊記，要開兩個視窗</div>
+  </div>
+  <div class="tip">💡 Simple Embeds 讓網址<b>自動變成播放器</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>貼上網址<br><span style="color:var(--pur)">影片就出現</span></h2>
+  <div class="url">https://www.youtube.com/watch?v=abc123</div>
+  <div class="arrow">↓ 切到閱讀模式</div>
+  <div class="yt"><div class="v"><span class="ttl">Obsidian 新手入門教學</span><div class="play"></div></div><div class="bar"><i></i></div></div>
+  <div class="tip">✨ 不用寫程式碼，<b>貼網址就好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Watch + note -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>邊看影片<br><span style="color:var(--pur)">邊寫筆記</span></h2>
+  <div class="yt"><div class="v" style="height:270px"><span class="ttl">如何做讀書筆記</span><div class="play"></div></div><div class="bar"><i></i></div></div>
+  <div class="card" style="margin-top:16px;padding:22px 28px;font-size:28px;line-height:1.8;color:var(--ink)">📝 重點 1：先讀目錄，抓架構<br>📝 重點 2：每章寫一句話摘要</div>
+  <div class="tip">💡 影片就在筆記上方，<b>不用切視窗</b>，<br>也不會被推薦影片分心</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Sources -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不只 YouTube<br><span style="color:var(--pur)">多種網站都支援</span></h2>
+  <div class="src">
+    <div class="card"><div class="e">▶️</div><b>YouTube</b></div>
+    <div class="card"><div class="e">𝕏</div><b>X 貼文</b></div>
+    <div class="card"><div class="e">🎵</div><b>Spotify</b></div>
+    <div class="card"><div class="e">💻</div><b>CodePen</b></div>
+    <div class="card"><div class="e">🎨</div><b>Figma</b></div>
+    <div class="card"><div class="e">📍</div><b>更多…</b></div>
+  </div>
+  <div class="tw" style="margin-top:20px"><div class="h"><i></i>Salima 老師</div><p>今天介紹第 135 個 Obsidian 外掛 🎉</p></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>影音內容<br><span style="color:var(--pur)">直接收進筆記</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎓</div><b>線上課程</b><small>影片 + 筆記</small></div>
+    <div class="card"><div class="e">🍳</div><b>料理影片</b><small>邊看邊記食譜</small></div>
+    <div class="card"><div class="e">🎧</div><b>Podcast</b><small>收聽清單</small></div>
+    <div class="card"><div class="e">💡</div><b>靈感收集</b><small>好影片存起來</small></div>
+  </div>
+  <div class="tip">💡 想抓影片字幕做筆記，可以試 <b>#51 Media Extended</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">影片進筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Simple Embeds</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>複製 YouTube 網址，貼進筆記</p></div>
+    <div class="card"><div class="num">3</div><p>切到閱讀模式，影片出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 網址要<b>單獨一行</b>才會變成播放器；<br>播放影片需要連網</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">貼上網址<br>影片就在筆記裡 🎬</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Copy as HTML<br>筆記貼到 Email 不跑版 📧</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常看什麼影片</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
