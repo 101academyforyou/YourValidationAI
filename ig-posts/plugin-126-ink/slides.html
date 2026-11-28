@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&family=LXGW+WenKai+TC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.note{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:22px 26px}
+.note p{font-size:28px;color:var(--ink);line-height:1.7}
+.pad{position:relative;margin:14px 0;border:3px dashed #d9cffa;border-radius:16px;background:repeating-linear-gradient(#fff,#fff 43px,#f1edfa 43px,#f1edfa 45px);height:260px;overflow:hidden}
+.pad .hw{position:absolute;font-family:'LXGW WenKai TC',cursive;color:#2b4fa8}
+.pad svg{position:absolute;inset:0}
+.pad .tag2{position:absolute;right:12px;top:10px;font-size:20px;background:var(--pur);color:#fff;border-radius:999px;padding:3px 12px;font-weight:700}
+.tools{display:flex;gap:12px;justify-content:center;margin-bottom:14px}
+.tools span{width:72px;height:72px;border-radius:18px;background:#fff;box-shadow:0 6px 18px rgba(124,77,255,.15);display:flex;align-items:center;justify-content:center;font-size:36px}
+.tools span.on{outline:4px solid var(--pur)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.vs{display:flex;flex-direction:column;gap:14px}
+.vs .card{padding:20px 28px;display:flex;align-items:center;gap:18px}
+.vs .n{flex:0 0 260px;font-size:30px;font-weight:900;color:var(--ink)}
+.vs .d{font-size:27px;color:var(--sub);line-height:1.5}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #126</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Ink</span><br>筆記裡<br><span class="hl">直接手寫</span> ✍️</h1>
+  <p style="margin-top:40px;font-size:44px">平板加觸控筆<br>打字、手寫一篇搞定</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">平板族必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>有些東西<br><span style="color:var(--pur)">用手寫比較快</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">✏️ 數學算式、箭頭圖，打字好難表達</div>
+    <div class="card">📱 手寫要開別的 App，再截圖貼回來</div>
+    <div class="card">🧩 手寫和打字的筆記分在兩個地方</div>
+  </div>
+  <div class="tip">💡 Ink 讓你在 Obsidian 筆記裡<b>直接手寫</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Look -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>打字的段落中間<br><span style="color:var(--pur)">插入手寫區</span></h2>
+  <div class="note">
+    <p>📖 今天上課重點：一元二次方程式</p>
+    <div class="pad"><span class="tag2">✍️ 手寫區</span>
+      <span class="hw" style="left:30px;top:30px;font-size:46px">x² − 5x + 6 = 0</span>
+      <span class="hw" style="left:60px;top:110px;font-size:44px">(x − 2)(x − 3) = 0</span>
+      <span class="hw" style="left:90px;top:186px;font-size:44px;color:#c92a2a">x = 2 或 3 ✓</span>
+    </div>
+    <p>📝 記得先試著因式分解，再用公式解</p>
+  </div>
+  <div class="tip">✨ 一篇筆記裡，<b>打字和手寫自由穿插</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Write -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>手寫區<br><span style="color:var(--pur)">寫字、畫圖都行</span></h2>
+  <div class="note">
+    <div class="pad" style="height:380px;margin:0"><span class="tag2">✍️ 手寫區</span>
+      <svg viewBox="0 0 860 380"><g fill="none" stroke="#2b4fa8" stroke-width="5" stroke-linecap="round"><rect x="60" y="60" width="200" height="90" rx="16"/><rect x="560" y="60" width="220" height="90" rx="16"/><path d="M270 105 C380 70 450 70 550 105"/><path d="M535 92 L552 106 L532 118"/><rect x="310" y="240" width="240" height="90" rx="16"/><path d="M160 160 C180 230 240 270 300 280"/><path d="M670 160 C650 230 600 270 560 280"/></g></svg>
+      <span class="hw" style="left:100px;top:80px;font-size:38px">想法</span>
+      <span class="hw" style="left:610px;top:80px;font-size:38px">寫草稿</span>
+      <span class="hw" style="left:360px;top:260px;font-size:38px">發 IG 🎉</span>
+    </div>
+  </div>
+  <div class="tip">💡 用觸控筆<b>寫字、畫流程圖、圈重點</b>，<br>像在紙上一樣自然</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Tools -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>筆、橡皮擦<br><span style="color:var(--pur)">基本工具都有</span></h2>
+  <div class="tools"><span class="on">🖊️</span><span>🖍️</span><span>🧽</span><span>↩️</span></div>
+  <div class="note"><div class="pad" style="height:220px;margin:0">
+    <span class="hw" style="left:40px;top:40px;font-size:42px">重點：</span>
+    <span class="hw" style="left:200px;top:40px;font-size:42px;background:rgba(255,212,59,.5);border-radius:6px;padding:0 6px">每天進步 1%</span>
+    <span class="hw" style="left:40px;top:130px;font-size:38px;color:#c92a2a">→ 一年後 37 倍！</span>
+  </div></div>
+  <div class="tip">✨ 筆、螢光筆、橡皮擦、復原，<br>手寫區大小也能<b>往下拉長</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses + compare -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>手寫的時候<br><span style="color:var(--pur)">不用換 App</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">➗</div><b>數學算式</b><small>計算過程</small></div>
+    <div class="card"><div class="e">🗺️</div><b>隨手畫圖</b><small>流程、示意圖</small></div>
+  </div>
+  <div class="vs" style="margin-top:20px">
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="n">✍️ Ink</span><span class="d">嵌在筆記裡<br>邊打字邊手寫</span></div>
+    <div class="card"><span class="n">🎨 Excalidraw</span><span class="d">#03 介紹過，獨立白板<br>適合大張圖解</span></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始手寫</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Ink</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板執行「插入手寫區」</p></div>
+    <div class="card"><div class="num">3</div><p>拿起觸控筆開始寫 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 最適合 <b>iPad + Apple Pencil</b> 或<br>有觸控筆的平板、筆電</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">打字、手寫<br>一篇筆記全包 ✍️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Annotator<br>PDF、網頁直接畫重點 🖍️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用平板做筆記嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
