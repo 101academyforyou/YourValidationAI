@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.modal{background:#fff;border-radius:20px;box-shadow:0 14px 44px rgba(60,40,120,.22);padding:22px}
+.fld{display:flex;align-items:center;gap:14px;border:2px solid #e5defa;border-radius:12px;padding:14px 18px;font-size:34px;color:var(--ink);margin-bottom:12px}
+.fld i{font-style:normal;font-size:26px;color:var(--sub);flex:0 0 90px}
+.fld.on{border-color:var(--pur)}
+.res{border-top:2px solid #f1eef8;padding:14px 8px}
+.res .f{font-size:25px;color:var(--sub);font-family:'JetBrains Mono',monospace}
+.res .t{font-size:32px;color:var(--ink);margin-top:4px}
+.res.sel{background:#f6f2ff;border-radius:12px;border-top-color:transparent}
+.m{background:#ffe8a3;border-radius:6px;padding:0 6px}
+.del{background:#ffe3e3;color:#c92a2a;text-decoration:line-through;border-radius:6px;padding:0 6px}
+.add{background:#d3f9d8;color:#2b8a3e;border-radius:6px;padding:0 6px;font-weight:700}
+.res.big .f{font-size:28px}.res.big .t{font-size:38px;line-height:1.6}
+.btns{display:flex;gap:14px;margin-top:16px}
+.btns span{flex:1;text-align:center;font-size:34px;font-weight:700;padding:16px;border-radius:12px;background:#f1eef8;color:var(--pur)}
+.btns span.p{background:var(--pur);color:#fff}
+.cnt{font-size:26px;color:var(--sub);margin:4px 8px 6px}
+.vs{display:flex;gap:16px}
+.vs .card{flex:1;padding:28px 24px;text-align:center}
+.vs .e{font-size:54px}
+.vs b{display:block;font-size:32px;color:var(--ink);margin-top:8px}
+.vs small{display:block;font-size:27px;color:var(--sub);margin-top:6px;line-height:1.5}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #139</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Global Search<br>and Replace</span><br>全部筆記<br><span class="hl">一次取代</span> 🔁</h1>
+  <p style="margin-top:36px;font-size:42px">改名、改錯字<br>不用一篇篇打開</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">整理筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>同一個詞要改<br><span style="color:var(--pur)">散在幾十篇筆記</span> 😵</h2>
+  <div class="pain">
+    <div class="card">📂 一篇篇打開、一個個改</div>
+    <div class="card">🔍 內建搜尋只能找，不能取代</div>
+    <div class="card">😰 改完才發現漏了好幾篇</div>
+  </div>
+  <div class="tip">💡 Global Search and Replace<br><b>整個筆記庫一次搜尋、一次取代</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>輸入要找的字<br><span style="color:var(--pur)">跟要換成的字</span></h2>
+  <div class="modal">
+    <div class="fld on"><i>搜尋</i>Obsdian</div>
+    <div class="fld"><i>取代為</i>Obsidian</div>
+    <div class="cnt">找到 3 個地方</div>
+    <div class="res sel"><div class="f">📄 讀書筆記.md</div><div class="t">用 <span class="m">Obsdian</span> 整理重點</div></div>
+    <div class="res"><div class="f">📄 每日筆記/11-20.md</div><div class="t">今天學了 <span class="m">Obsdian</span> 外掛</div></div>
+    <div class="res"><div class="f">📄 課程大綱.md</div><div class="t"><span class="m">Obsdian</span> 新手入門</div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Preview + replace -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最安心</span>
+  <h2>先看清楚<br><span style="color:var(--pur)">再決定要不要換</span></h2>
+  <div class="modal">
+    <div class="cnt" style="font-size:30px">找到 3 個地方</div>
+    <div class="res sel big"><div class="f">📄 讀書筆記.md</div><div class="t">用 <span class="del">Obsdian</span> <span class="add">Obsidian</span> 整理重點</div></div>
+    <div class="res big"><div class="f">📄 每日筆記/11-20.md</div><div class="t">今天學了 <span class="del">Obsdian</span> <span class="add">Obsidian</span> 外掛</div></div>
+    <div class="btns"><span>取代這一筆</span><span class="p">全部取代</span></div>
+  </div>
+  <div class="tip">💡 每一筆都看得到<b>在哪篇筆記、前後文是什麼</b>，<br>可以一筆筆換，也能一次全換</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Uses -->
+<section class="s mid">
+  <span class="step">功能 02 · 適合拿來</span>
+  <h2>這些情況<br><span style="color:var(--pur)">一次搞定</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">✏️</div><b>錯字統一</b><small>Obsdian → Obsidian</small></div>
+    <div class="card"><div class="e">🏷️</div><b>名稱改掉</b><small>舊課程名 → 新課程名</small></div>
+    <div class="card"><div class="e">🔤</div><b>用字統一</b><small>台灣 → 臺灣</small></div>
+    <div class="card"><div class="e">🔗</div><b>網址更新</b><small>舊網站 → 新網址</small></div>
+  </div>
+  <div class="tip">✨ 筆記越多，<b>省下的時間越多</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 vs built-in -->
+<section class="s mid">
+  <span class="step">功能 03 · 跟內建比</span>
+  <h2>內建搜尋<br><span style="color:var(--pur)">少了取代這一步</span></h2>
+  <div class="vs">
+    <div class="card"><div class="e">🔍</div><b>內建搜尋</b><small>找得到<br>但要自己一篇篇改</small></div>
+    <div class="card" style="border:3px solid var(--pur2)"><div class="e">🔁</div><b>這個外掛</b><small>找得到<br>還能直接取代</small></div>
+  </div>
+  <div class="tip">💡 標籤改名用 <b>#24 Tag Wrangler</b>；<br>筆記改名，Obsidian 會自動更新連結</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">全部筆記一次改</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋<br><b>Global Search and Replace</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板搜尋 Global Search</p></div>
+    <div class="card"><div class="num">3</div><p>輸入搜尋和取代的字，確認後取代 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 一次改很多篇，<b>先備份</b>比較安心，<br>可以用 <b>#47 Git</b> 留版本紀錄</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">改一次<br>全部筆記都更新 🔁</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Sort &amp; Permute Lines<br>清單一鍵排序 🔤</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>整理時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常改什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
