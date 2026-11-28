@@ -17,6 +17,6 @@ Fantasy Statblocks 把資料排成精美的能力卡：
 
 👉 先收藏 🔖，跑團時就用得到
 💬 留言告訴我：你有在跑團或寫奇幻小說嗎？
-下一個外掛：Dice Roller 筆記裡擲骰子 🎲 追蹤 @ai.help.365 每集一個好用外掛 ✨
+下一個外掛：Copy Block Link 一鍵複製段落連結 🔗 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #Obsidian外掛 #FantasyStatblocks #跑團 #TRPG #DnD #角色設定 #小說創作 #世界觀 #第二大腦 #筆記術 #數位筆記 #知識管理 #PKM
