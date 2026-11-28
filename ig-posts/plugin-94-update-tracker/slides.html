@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.sbar{display:flex;justify-content:flex-end;align-items:center;gap:26px;background:#2b2540;border-radius:14px;padding:14px 22px;font-size:24px;color:#cfc6e6;font-family:'JetBrains Mono',monospace}
+.sbar .up{background:var(--pur);color:#fff;border-radius:999px;padding:4px 16px;font-weight:700;font-family:'Noto Sans TC'}
+.panel{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:20px 24px}
+.panel h4{font-size:28px;color:var(--ink);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.panel h4 span{font-size:22px;background:var(--pur);color:#fff;border-radius:12px;padding:8px 16px}
+.pl{display:flex;align-items:center;gap:14px;padding:12px 6px;border-bottom:2px solid #f6f2ff;font-size:25px;color:var(--ink)}
+.pl:last-child{border-bottom:0}
+.pl .cb{width:28px;height:28px;border-radius:7px;background:var(--pur);flex:none;position:relative}
+.pl .cb::after{content:"✓";color:#fff;font-size:20px;position:absolute;left:5px;top:-3px;font-weight:900}
+.pl .cb.off{background:#fff;border:3px solid #c3b1ff}.pl .cb.off::after{content:""}
+.pl .ver{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:20px;color:var(--sub)}
+.pl .ver b{color:#2b8a3e}
+.notes{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 28px}
+.notes h4{font-size:28px;color:var(--ink)}
+.notes .v{font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--pur);margin:4px 0 12px}
+.notes li{font-size:24px;color:var(--ink);line-height:1.7;margin-left:28px}
+.opts{display:flex;flex-direction:column;gap:14px}
+.opts .card{display:flex;align-items:center;gap:20px;padding:22px 28px}
+.opts .e{font-size:44px;flex:none}
+.opts b{display:block;font-size:29px;color:var(--ink)}
+.opts small{display:block;font-size:23px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #94</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Plugin Update Tracker</span><br>外掛更新<br><span class="hl">一次管理</span> 🔄</h1>
+  <p style="margin-top:36px;font-size:44px">哪些外掛有更新<br>狀態列直接告訴你</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">外掛控必裝</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>外掛有沒有更新<br><span style="color:var(--pur)">完全不知道</span> 🤷</h2>
+  <div class="pain">
+    <div class="card">🔍 要自己點進設定，按「檢查更新」</div>
+    <div class="card">❓ 更新了什麼？看不到說明</div>
+    <div class="card">🐞 一更新就出問題，想等等再更新</div>
+  </div>
+  <div class="tip">💡 Plugin Update Tracker 幫你<b>自動追蹤更新</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Status bar -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>狀態列<br><span style="color:var(--pur)">顯示更新數量</span></h2>
+  <div class="sbar"><span>1,240 字</span><span class="up">🔌 3 個外掛可更新</span></div>
+  <div style="text-align:center;font-size:40px;color:var(--pur);margin:10px 0">↓ 點一下</div>
+  <div class="panel">
+    <h4>🔄 可更新的外掛<span>更新勾選的 (2)</span></h4>
+    <div class="pl"><span class="cb"></span>Excalidraw<span class="ver">2.6.1 → <b>2.7.0</b></span></div>
+    <div class="pl"><span class="cb"></span>Tasks<span class="ver">7.14 → <b>7.15</b></span></div>
+    <div class="pl"><span class="cb off"></span>Copilot<span class="ver">2.8.2 → <b>2.9.0</b></span></div>
+  </div>
+  <div class="tip">✨ 不用再自己去設定裡找，<b>有更新就看得到</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Changelog -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>更新前<br><span style="color:var(--pur)">先看更新了什麼</span></h2>
+  <div class="notes">
+    <h4>🎨 Excalidraw</h4>
+    <div class="v">v2.7.0 更新說明</div>
+    <ul><li>新增：多種筆刷樣式</li><li>改善：大型畫布更順暢</li><li>修正：匯出圖片偶爾空白的問題</li></ul>
+  </div>
+  <div class="tip">💡 直接看到每個外掛的<b>更新說明</b>，<br>知道改了什麼，再決定要不要更新</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Select -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>勾選後<br><span style="color:var(--pur)">一次全部更新</span></h2>
+  <div class="panel">
+    <h4>🔄 可更新的外掛<span>更新勾選的 (4)</span></h4>
+    <div class="pl"><span class="cb"></span>Excalidraw<span class="ver">→ <b>2.7.0</b></span></div>
+    <div class="pl"><span class="cb"></span>Tasks<span class="ver">→ <b>7.15</b></span></div>
+    <div class="pl"><span class="cb"></span>Dataview<span class="ver">→ <b>0.5.68</b></span></div>
+    <div class="pl"><span class="cb"></span>Calendar<span class="ver">→ <b>1.5.11</b></span></div>
+    <div class="pl"><span class="cb off"></span>Copilot<span class="ver">→ <b>2.9.0</b></span></div>
+  </div>
+  <div class="tip">✨ 想更新的打勾，<b>一鍵更新完</b>；<br>不想更新的先不勾，留著之後再說</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Safety -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>新版先觀望<br><span style="color:var(--pur)">避開有問題的更新</span></h2>
+  <div class="opts">
+    <div class="card"><span class="e">⏳</span><div><b>延後幾天才提醒</b><small>新版上架先等幾天，讓別人先試</small></div></div>
+    <div class="card"><span class="e">🙈</span><div><b>略過某個版本</b><small>知道有問題的版本，直接隱藏</small></div></div>
+    <div class="card"><span class="e">🔕</span><div><b>不追蹤某個外掛</b><small>不想更新的就不再提醒</small></div></div>
+  </div>
+  <div class="tip">💡 新版剛出常有小問題，<b>等 3～7 天再更新</b>最安心</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">輕鬆管理更新</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Plugin Update Tracker</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定：設定延後提醒天數</p></div>
+    <div class="card"><div class="num">3</div><p>狀態列出現數字，點一下</p></div>
+    <div class="card"><div class="num">4</div><p>看說明、勾選、更新 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 更新前先<b>備份</b>最保險；搭配<br><b>#93 Lazy Plugin Loader</b>，外掛多也好管理</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">外掛保持最新<br>又不怕出包 🔄</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Habit Tracker 21<br>習慣打卡一格一格 ✅</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你多久更新一次</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
