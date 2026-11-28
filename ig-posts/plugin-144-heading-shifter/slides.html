@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.md{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.14);padding:22px 26px;font-size:34px;line-height:1.8;color:var(--ink);font-size:40px}
+.md.ok{border:3px solid var(--pur2)}
+.md .h{font-family:'JetBrains Mono',monospace;color:var(--pur);font-weight:700;margin-right:12px}
+.md .b{color:#7f7699;font-size:29px}
+.md .i1{padding-left:28px}.md .i2{padding-left:56px}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.vs{display:flex;gap:16px}.vs>div{flex:1}
+.vs .md{font-size:36px;padding:22px 24px}
+.keys{display:flex;flex-direction:column;gap:14px}
+.keys .card{display:flex;align-items:center;justify-content:space-between;padding:26px 34px}
+.keys .k{font-size:37px;color:var(--ink)}
+.keys kbd{font-size:28px}
+.keys .r{font-family:"JetBrains Mono",monospace;font-size:40px;font-weight:700;color:var(--pur)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #144</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Heading Shifter</span><br>標題層級<br><span class="hl">一鍵升降</span> ↕️</h1>
+  <p style="margin-top:36px;font-size:42px">整段標題一起調<br>不用一個個改 #</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">整理長文必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>標題層級要改<br><span style="color:var(--pur)">改到手軟</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🔢 H2 改 H3，底下子標題全要跟著改</div>
+    <div class="card">#️⃣ 一個個加減 # 號，很容易漏</div>
+    <div class="card">📦 段落搬到別篇，層級全亂掉</div>
+  </div>
+  <div class="tip">💡 Heading Shifter 讓標題<b>整段一起升降</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>選取段落<br><span style="color:var(--pur)">按一下就降一級</span></h2>
+  <div class="md"><span class="h">##</span>讀書方法<br><span class="h">###</span>番茄鐘<br><span class="h">###</span>費曼學習法</div>
+  <div class="arrow">↓ 降一級</div>
+  <div class="md ok"><span class="h">###</span>讀書方法<br><span class="h">####</span>番茄鐘<br><span class="h">####</span>費曼學習法</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Children -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>子標題<br><span style="color:var(--pur)">自動跟著動</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😵 手動改</div><div class="md"><span class="h">###</span>讀書方法<br><span class="h">###</span>番茄鐘 ⚠️<br><span class="h">###</span>費曼 ⚠️</div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 Heading Shifter</div><div class="md ok"><span class="h">###</span>讀書方法<br><span class="h">####</span>番茄鐘<br><span class="h">####</span>費曼</div></div>
+  </div>
+  <div class="tip">💡 上下層的關係<b>一直保持正確</b>，<br>大綱不會亂掉</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Hotkeys -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>快捷鍵<br><span style="color:var(--pur)">直接變 H1～H6</span></h2>
+  <div class="keys">
+    <div class="card"><span class="k">升一級</span><span class="r">H3 → H2</span></div>
+    <div class="card"><span class="k">降一級</span><span class="r">H2 → H3</span></div>
+    <div class="card"><span class="k">直接設成 H1</span><span class="r">→ H1</span></div>
+    <div class="card"><span class="k">變回內文</span><span class="r">→ 內文</span></div>
+  </div>
+  <div class="tip">✨ 每個動作都能<b>設成自己的快捷鍵</b>，<br>手不用離開鍵盤</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>調整大綱<br><span style="color:var(--pur)">變得很輕鬆</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📑</div><b>整理長文</b><small>章節重新分層</small></div>
+    <div class="card"><div class="e">🧩</div><b>合併筆記</b><small>貼進來再降一級</small></div>
+    <div class="card"><div class="e">🎓</div><b>寫報告</b><small>大綱隨時調整</small></div>
+    <div class="card"><div class="e">📚</div><b>課程講義</b><small>單元拆成小節</small></div>
+  </div>
+  <div class="tip">💡 搭配 <b>#133 Number Headings</b> 自動編號、<br><b>#117 Table of Contents</b> 自動目錄</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">標題一鍵升降</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Heading Shifter</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定 → 快捷鍵，搜尋 Heading Shifter<small>幫升級、降級設快捷鍵</small></p></div>
+    <div class="card"><div class="num">3</div><p>選取段落，按快捷鍵升降 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 快捷鍵選自己好記的組合，<br>注意<b>不要跟其他快捷鍵撞到</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">大綱隨時調<br>層級不會亂 ↕️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">PodNotes<br>邊聽 Podcast 邊做筆記 🎧</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>整理時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常用幾層標題</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

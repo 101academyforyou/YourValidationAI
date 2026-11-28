@@ -145,7 +145,8 @@
 | #141 | Simple Time Tracker | 記錄時間花去哪 | ✅ 完成 |
 | #142 | Multi-Column Markdown | 筆記分欄排版 | ✅ 完成 |
 | #143 | Quiz Generator | 筆記自動出考題 | ✅ 完成 |
-| #144 | Heading Shifter | 標題層級一鍵升降 | 待製作 |
+| #144 | Heading Shifter | 標題層級一鍵升降 | ✅ 完成 |
+| #145 | PodNotes | 邊聽 Podcast 邊做筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
