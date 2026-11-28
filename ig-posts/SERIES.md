@@ -130,7 +130,8 @@
 | #126 | Ink | 筆記裡直接手寫 | ✅ 完成 |
 | #127 | Annotator | PDF、網頁直接畫重點 | ✅ 完成 |
 | #128 | Excel to Markdown Table | 貼上 Excel 自動變表格 | ✅ 完成 |
-| #129 | File Color | 資料夾、檔案上色 | 待製作 |
+| #129 | File Color | 資料夾、檔案上色 | ✅ 完成 |
+| #130 | Better Command Palette | 指令面板升級版 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
