@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.xl{background:#fff;border-radius:14px;box-shadow:0 12px 34px rgba(30,110,60,.18);overflow:hidden;border:2px solid #d3e8d8}
+.xl .bar{background:#1d6f42;color:#fff;font-size:22px;font-weight:700;padding:8px 16px}
+.xl table{width:100%;border-collapse:collapse;font-size:26px}
+.xl th{background:#eef5f0;color:#555;font-weight:500;font-size:20px;padding:6px;border:1px solid #d9e2dc}
+.xl td{border:1px solid #d9e2dc;padding:10px 12px;color:#222}
+.xl td.sel{background:#d3f0dc;outline:2px solid #1d6f42}
+.raw{background:#2a2140;color:#e6dcff;border-radius:16px;padding:22px 26px;font-family:'JetBrains Mono',monospace;font-size:32px;line-height:1.6;white-space:pre;font-variant-ligatures:none}
+.raw .bad{color:#ff8787}
+.md{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(124,77,255,.15);font-size:27px}
+.md th{background:#f3efff;color:var(--pur);padding:14px 16px;text-align:left}
+.md td{border-top:2px solid #f3efff;padding:14px 16px;color:var(--ink)}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:8px 0}
+kbd{font-size:30px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.grd{background:#2a2140;border-radius:16px;padding:20px 24px;font-family:'JetBrains Mono',monospace;color:#e6dcff;font-size:30px;line-height:1.7}
+.grd div{display:grid;grid-template-columns:24px 170px 24px 110px 24px 110px 24px}
+.grd i{font-style:normal;color:#c3a6ff}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #128</span>
+  <h1 style="margin-top:70px;font-size:76px"><span style="color:var(--pur)">Excel to Markdown Table</span><br>貼上 Excel<br><span class="hl">自動變表格</span> 📊</h1>
+  <p style="margin-top:36px;font-size:44px">試算表複製過來<br>直接變成整齊表格</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">上班族必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>Excel 貼過來<br><span style="color:var(--pur)">變成一團亂</span> 😵</h2>
+  <div class="raw">品項	數量	金額
+筆記本	3	<span class="bad">450</span>
+螢光筆	5	<span class="bad">250</span></div>
+  <div class="pain" style="margin-top:26px">
+    <div class="card">🔣 Markdown 表格要手打一堆 |</div>
+    <div class="card">⏰ 資料一多，打到懷疑人生</div>
+  </div>
+  <div class="tip">💡 這個外掛讓 Excel <b>貼上就是表格</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>複製、貼上<br><span style="color:var(--pur)">就這麼簡單</span></h2>
+  <div class="xl"><div class="bar">📗 文具採購.xlsx</div>
+    <table><tr><th></th><th>A</th><th>B</th><th>C</th></tr>
+      <tr><th>1</th><td class="sel">品項</td><td class="sel">數量</td><td class="sel">金額</td></tr>
+      <tr><th>2</th><td class="sel">筆記本</td><td class="sel">3</td><td class="sel">450</td></tr>
+      <tr><th>3</th><td class="sel">螢光筆</td><td class="sel">5</td><td class="sel">250</td></tr></table></div>
+  <div class="arrow"><kbd>Ctrl</kbd> + <kbd>C</kbd> → <kbd>Ctrl</kbd> + <kbd>V</kbd></div>
+  <table class="md"><tr><th>品項</th><th>數量</th><th>金額</th></tr><tr><td>筆記本</td><td>3</td><td>450</td></tr><tr><td>螢光筆</td><td>5</td><td>250</td></tr></table>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Behind -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>自動轉成<br><span style="color:var(--pur)">Markdown 語法</span></h2>
+  <div class="grd"><div><i>|</i><span>品項</span><i>|</i><span>數量</span><i>|</i><span>金額</span><i>|</i></div><div><i>|</i><span>------</span><i>|</i><span>----</span><i>|</i><span>----</span><i>|</i></div><div><i>|</i><span>筆記本</span><i>|</i><span>3</span><i>|</i><span>450</span><i>|</i></div><div><i>|</i><span>螢光筆</span><i>|</i><span>5</span><i>|</i><span>250</span><i>|</i></div></div>
+  <div class="tip">💡 背後自動寫好 <b>| 和 ---</b>，一個符號都不用打；<br>筆記是純文字，<b>永遠打得開</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Sources -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不只 Excel<br><span style="color:var(--pur)">試算表都可以</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📗</div><b>Excel</b><small>微軟試算表</small></div>
+    <div class="card"><div class="e">📊</div><b>Google 試算表</b><small>雲端表格</small></div>
+    <div class="card"><div class="e">🍎</div><b>Numbers</b><small>Mac 試算表</small></div>
+    <div class="card"><div class="e">🌐</div><b>網頁表格</b><small>部分網站也行</small></div>
+  </div>
+  <div class="tip">✨ 只要是<b>用 Tab 分隔欄位</b>的資料，<br>都能自動轉換</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>工作資料<br><span style="color:var(--pur)">搬進筆記超快</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">💼</div><b>會議數據</b><small>報表貼進紀錄</small></div>
+    <div class="card"><div class="e">💰</div><b>預算記帳</b><small>花費整理</small></div>
+    <div class="card"><div class="e">📈</div><b>IG 成效</b><small>每月數據比較</small></div>
+    <div class="card"><div class="e">🎓</div><b>成績名單</b><small>學生資料</small></div>
+  </div>
+  <div class="tip">💡 貼好後用 <b>#09 Advanced Tables</b> 調整，<br>排序、加欄位都很方便</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">貼出第一張表</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Excel to Markdown Table</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在 Excel 選取儲存格，複製</p></div>
+    <div class="card"><div class="num">3</div><p>回到 Obsidian 貼上，表格出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 合併儲存格、公式、顏色<b>不會帶過來</b>，<br>只會保留文字和數字</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">Excel 一貼<br>表格秒完成 📊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">File Color<br>資料夾、檔案上色 🎨</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>上班時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常貼什麼資料</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
