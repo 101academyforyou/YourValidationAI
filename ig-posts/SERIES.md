@@ -110,7 +110,8 @@
 | #106 | Media DB | 電影、影集、遊戲資料庫 | ✅ 完成 |
 | #107 | Recipe Grabber | 食譜一鍵存成筆記 | ✅ 完成 |
 | #108 | Mermaid Tools | 流程圖不用背語法 | ✅ 完成 |
-| #109 | Image Gallery | 圖片排成照片牆 | 待製作 |
+| #109 | Image Gallery | 圖片排成照片牆 | ✅ 完成 |
+| #110 | Colored Tags | 標籤自動上色 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
