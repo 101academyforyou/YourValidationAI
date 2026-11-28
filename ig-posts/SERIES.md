@@ -64,7 +64,8 @@
 | #60 | Tab Switcher | 分頁切換更順手 | ✅ 完成 |
 | #61 | Workspaces Plus | 一鍵切換工作版面 | ✅ 完成 |
 | #62 | Make.md | 讓 Obsidian 像 Notion | ✅ 完成 |
-| #63 | Readwise Official | 劃線重點自動匯入 | 待製作 |
+| #63 | Readwise Official | 劃線重點自動匯入 | ✅ 完成 |
+| #64 | Excalibrain | 知識網立體導覽 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
