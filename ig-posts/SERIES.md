@@ -122,7 +122,8 @@
 | #118 | Leaflet | 做出互動地圖 | ✅ 完成 |
 | #119 | Fantasy Statblocks | 角色卡、怪物卡 | ✅ 完成 |
 | #120 | Copy Block Link | 一鍵複製段落連結 | ✅ 完成 |
-| #121 | Remember Cursor Position | 打開筆記回到上次位置 | 待製作 |
+| #121 | Remember Cursor Position | 打開筆記回到上次位置 | ✅ 完成 |
+| #122 | Slash Commander | 斜線選單自己排 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

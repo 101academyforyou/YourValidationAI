@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.doc{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 22px;position:relative;overflow:hidden}
+.doc .h{font-size:30px;font-weight:900;color:var(--ink);margin:6px 0}
+.doc .ln{height:13px;border-radius:7px;background:#ece8f5;margin:11px 0}
+.doc .here{background:#f3efff;border-radius:10px;padding:10px 12px;font-size:28px;color:var(--pur);font-weight:700;margin:8px 0;display:flex;align-items:center;gap:8px}
+.cur{display:inline-block;width:3px;height:26px;background:var(--pur)}
+.sbar{position:absolute;right:8px;top:16px;bottom:16px;width:10px;border-radius:5px;background:#f1eef8}
+.sbar i{position:absolute;left:0;right:0;border-radius:5px;background:var(--pur)}
+.vs{display:flex;gap:16px}
+.vs>div{flex:1}
+.flow{display:flex;flex-direction:column;gap:14px}
+.flow .card{display:flex;align-items:center;gap:20px;padding:26px 30px;font-size:32px;color:var(--ink)}
+.flow .e{font-size:42px;flex:none}
+.flow .ar{text-align:center;font-size:34px;color:var(--pur)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.set{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px 30px}
+.set .row{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:28px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set small{display:block;font-size:22px;color:var(--sub)}
+.set .v{font-family:'JetBrains Mono',monospace;font-size:24px;color:var(--pur);background:#efe8ff;border-radius:10px;padding:4px 14px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #121</span>
+  <h1 style="margin-top:70px;font-size:76px"><span style="color:var(--pur)">Remember Cursor Position</span><br>打開筆記<br><span class="hl">回到上次位置</span> 📍</h1>
+  <p style="margin-top:36px;font-size:44px">看到哪、寫到哪<br>下次打開接著來</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">小外掛大方便</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>長筆記一打開<br><span style="color:var(--pur)">又回到最上面</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📜 讀到一半關掉，下次要重新捲</div>
+    <div class="card">✍️ 寫到中間，切個筆記就找不到位置</div>
+    <div class="card">📖 讀書筆記很長，每次都在找進度</div>
+  </div>
+  <div class="tip">💡 這個外掛幫你<b>記住每篇筆記的位置</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>再次打開<br><span style="color:var(--pur)">直接接著看</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😮‍💨 原本</div>
+      <div class="doc" style="height:500px"><div class="sbar"><i style="top:0;height:18%"></i></div>
+        <div class="h">📖 原子習慣筆記</div><div class="here" style="background:#fff0f0;color:#c92a2a">⬆ 又回到最上面</div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln"></div></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 裝了外掛</div>
+      <div class="doc" style="height:500px"><div class="sbar"><i style="top:62%;height:18%"></i></div>
+        <div class="ln"></div><div class="ln" style="width:80%"></div><div class="h">第 6 章 環境設計</div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="here">📍 上次看到這裡<span class="cur"></span></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln"></div></div></div>
+  </div>
+  <div class="tip">✨ 捲動位置和游標位置都會<b>自動還原</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 How -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>每篇筆記<br><span style="color:var(--pur)">各自記住位置</span></h2>
+  <div class="flow">
+    <div class="card"><span class="e">📖</span>讀《原子習慣》到第 6 章</div>
+    <div class="ar">↓ 切去寫日記</div>
+    <div class="card"><span class="e">📔</span>日記寫到一半</div>
+    <div class="ar">↓ 切回讀書筆記</div>
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="e">📍</span>直接回到第 6 章，日記也記得寫到哪</div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Restart -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>關掉 Obsidian<br><span style="color:var(--pur)">位置也不會忘</span></h2>
+  <div class="flow">
+    <div class="card"><span class="e">🌙</span>晚上讀到一半，關掉電腦</div>
+    <div class="ar">↓ 隔天</div>
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="e">☀️</span>打開筆記，直接從昨天停下的地方繼續</div>
+  </div>
+  <div class="tip">💡 位置資料存在筆記庫裡，<b>重開也記得</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>越長的筆記<br><span style="color:var(--pur)">越需要它</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📖</div><b>讀書筆記</b><small>記住讀到哪章</small></div>
+    <div class="card"><div class="e">🎓</div><b>課程講義</b><small>上次上到哪</small></div>
+    <div class="card"><div class="e">✍️</div><b>長篇寫作</b><small>接著寫下去</small></div>
+    <div class="card"><div class="e">📋</div><b>大型清單</b><small>整理到哪一項</small></div>
+  </div>
+  <div class="tip">💡 搭配 <b>#117 Automatic Table of Contents</b>，<br>想跳章節也很快</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>2 步驟<br><span style="color:var(--pur)">馬上有記憶</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Remember Cursor Position</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>照常使用，切換筆記時自動記住 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 不用任何設定；如果用<b>連結跳到特定段落</b>，<br>會以連結的位置優先</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">不用再找<br>上次看到哪 📍</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Slash Commander<br>斜線選單自己排 ⚡</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最長的筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
