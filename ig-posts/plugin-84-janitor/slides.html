@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.scan{background:#fff;border-radius:24px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:22px 26px}
+.scan h4{font-size:28px;color:var(--ink);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.scan h4 small{font-size:22px;color:var(--sub);font-weight:500}
+.grp{font-size:23px;font-weight:900;color:var(--pur);margin:14px 0 6px}
+.it{display:flex;align-items:center;gap:14px;font-size:23px;color:var(--ink);padding:8px 10px;border-radius:10px}
+.it .cb{width:28px;height:28px;border-radius:7px;border:3px solid #c3b1ff;flex:none}
+.it .cb.on{background:var(--pur);border-color:var(--pur);position:relative}
+.it .cb.on::after{content:"✓";color:#fff;font-size:20px;position:absolute;left:4px;top:-3px;font-weight:900}
+.it .sz{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:20px;color:var(--sub)}
+.btns{display:flex;gap:12px;justify-content:flex-end;margin-top:14px}
+.btns span{font-size:23px;padding:10px 22px;border-radius:12px;font-weight:700}
+.btns .d{background:#fa5252;color:#fff}.btns .c{background:#f3efff;color:var(--sub)}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.types .card{padding:26px 24px;text-align:center}
+.types .e{font-size:50px}
+.types b{display:block;font-size:29px;color:var(--ink);margin-top:8px}
+.types small{display:block;font-size:23px;color:var(--sub);margin-top:4px}
+.code{font-size:27px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.vs{display:flex;gap:18px}
+.vs .card{flex:1;padding:28px 22px;text-align:center}
+.vs .big{font-size:60px;font-weight:900;font-family:'JetBrains Mono',monospace}
+.vs small{display:block;font-size:24px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #84</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Janitor</span><br>筆記庫<br><span class="hl">大掃除</span> 🧹</h1>
+  <p style="margin-top:40px;font-size:44px">沒用到的圖片、空白筆記<br>一次找出來清掉</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">年底大掃除</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記庫<br><span style="color:var(--pur)">越用越亂</span> 🗑️</h2>
+  <div class="pain">
+    <div class="card">🖼️ 刪了筆記，圖片還留在附件夾</div>
+    <div class="card">📄 一堆「未命名」的空白筆記</div>
+    <div class="card">💾 不知道是哪個檔案佔了空間</div>
+  </div>
+  <div class="tip">💡 Janitor 幫你<b>掃描整個筆記庫</b>，垃圾一次找出來！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Scan -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>一鍵掃描<br><span style="color:var(--pur)">列出所有垃圾</span></h2>
+  <div class="scan">
+    <h4>🧹 掃描結果<small>找到 5 個檔案</small></h4>
+    <div class="grp">🖼️ 沒被用到的附件</div>
+    <div class="it"><span class="cb on"></span>Pasted image 20260312.png<span class="sz">2.1 MB</span></div>
+    <div class="it"><span class="cb on"></span>screenshot-old.png<span class="sz">1.4 MB</span></div>
+    <div class="grp">📄 空白筆記</div>
+    <div class="it"><span class="cb on"></span>未命名.md<span class="sz">0 KB</span></div>
+    <div class="it"><span class="cb on"></span>未命名 1.md<span class="sz">0 KB</span></div>
+    <div class="grp">💾 超大檔案</div>
+    <div class="it"><span class="cb"></span>課程錄影.mp4<span class="sz">380 MB</span></div>
+    <div class="btns"><span class="c">取消</span><span class="d">🗑️ 刪除勾選的</span></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Orphans -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>找出沒被用到的<br><span style="color:var(--pur)">圖片和附件</span></h2>
+  <div class="vs">
+    <div class="card"><div class="big" style="color:#e03131">126</div><small>附件夾裡的檔案</small></div>
+    <div class="card"><div class="big" style="color:var(--pur)">38</div><small>沒有任何筆記用到</small></div>
+  </div>
+  <div class="scan" style="margin-top:20px">
+    <div class="it"><span class="cb on"></span>🖼️ Pasted image 20260312.png<span class="sz">2.1 MB</span></div>
+    <div class="it"><span class="cb on"></span>🖼️ 舊封面草稿.jpg<span class="sz">3.6 MB</span></div>
+    <div class="it"><span class="cb on"></span>📎 已刪筆記的附件.pdf<span class="sz">5.8 MB</span></div>
+    <div class="it" style="color:var(--sub)">⋯ 還有 35 個</div>
+  </div>
+  <div class="tip">💡 刪掉筆記時，圖片常常被留下來，<br>Janitor 幫你找出這些<b>「孤兒附件」</b>，一次清掉</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Types -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>四種垃圾<br><span style="color:var(--pur)">一次掃乾淨</span></h2>
+  <div class="types">
+    <div class="card"><div class="e">🖼️</div><b>孤兒附件</b><small>沒被連結的檔案</small></div>
+    <div class="card"><div class="e">📄</div><b>空白筆記</b><small>建了卻沒寫</small></div>
+    <div class="card"><div class="e">💾</div><b>超大檔案</b><small>超過設定大小</small></div>
+    <div class="card"><div class="e">⏳</div><b>過期筆記</b><small>設定到期日的</small></div>
+  </div>
+  <div class="tip">✨ 每一種都能在設定裡<b>開關</b>，只掃你想清的</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Expire -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>暫時的筆記<br><span style="color:var(--pur)">設定到期日</span></h2>
+  <div class="code"><span class="cc">--- 活動報名資訊.md ---</span>
+<span class="kk">expires:</span> <span class="g">2026-12-31</span>
+<span class="cc">---</span>
+年底講座報名連結、注意事項……</div>
+  <div class="tip">💡 過了日期，下次掃描就會列出來提醒你清掉；<br>活動資訊、暫存筆記<b>不會永遠堆著</b></div>
+  <div class="tip" style="margin-top:18px;background:#fff0f0">🛡️ 刪除前都會<b>列出清單讓你確認</b>，也能選擇<br>丟到垃圾桶，不小心刪錯還救得回來</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記庫煥然一新</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Janitor</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定：選要掃描的類型<small>刪除方式選「垃圾桶」</small></p></div>
+    <div class="card"><div class="num">3</div><p>點左側掃把圖示，開始掃描</p></div>
+    <div class="card"><div class="num">4</div><p>檢查清單，勾選後刪除 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 大掃除前先<b>備份</b>一次最安心，<br>可以用 <b>#47 Obsidian Git</b> 或 <b>#14 Remotely Save</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">定期掃一掃<br>筆記庫清清爽爽 🧹</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Paste URL into selection<br>選字貼網址變連結 🔗</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>年底大掃除</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你掃出幾個垃圾</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
