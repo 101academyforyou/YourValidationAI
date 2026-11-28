@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.win{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);overflow:hidden}
+.win .tb{display:flex;align-items:center;gap:8px;background:#f6f2ff;padding:12px 18px;font-size:22px;color:var(--sub)}
+.win .tb i{width:14px;height:14px;border-radius:50%;background:#ddd5f3;display:inline-block}
+.win .body{padding:22px 28px}
+.win h4{font-size:32px;color:var(--ink);margin-bottom:12px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;padding:12px 0 16px;border-bottom:2px solid #f3efff;margin-bottom:14px}
+.bar span{font-size:23px;padding:9px 16px;border-radius:12px;background:#f3efff;color:var(--pur);font-weight:700;white-space:nowrap}
+.bar span.hi{background:var(--pur);color:#fff}
+.ln{height:14px;border-radius:7px;background:#ece8f5;margin:12px 0}
+.drop{position:absolute;background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.25);padding:10px;width:270px}
+.drop div{font-size:23px;padding:10px 14px;border-radius:10px;color:var(--ink)}
+.drop div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.phone{width:380px;height:640px;border-radius:46px;background:#2a2140;padding:14px;margin:0 auto;position:relative}
+.phone .scr{background:#fff;border-radius:34px;height:100%;padding:44px 22px 20px;position:relative;overflow:hidden}
+.phone h5{font-size:26px;color:var(--ink);margin-bottom:12px}
+.fab{position:absolute;right:22px;bottom:30px;width:76px;height:76px;border-radius:50%;background:var(--pur);color:#fff;font-size:40px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(124,77,255,.5)}
+.fabmenu{position:absolute;right:22px;bottom:120px;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fabmenu span{background:#fff;border-radius:999px;box-shadow:0 6px 18px rgba(60,40,120,.2);padding:9px 18px;font-size:21px;color:var(--ink);font-weight:700}
+.map{display:flex;flex-direction:column;gap:14px}
+.map .card{display:flex;align-items:center;gap:16px;padding:20px 26px}
+.map .f{font-size:27px;color:var(--ink);font-weight:700;flex:0 0 200px}
+.map .ar{color:var(--pur);font-size:30px;flex:none}
+.map .chips{display:flex;gap:8px;flex-wrap:wrap}
+.map .chips span{font-size:21px;padding:6px 12px;border-radius:10px;background:#f3efff;color:var(--pur);font-weight:700}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #78</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Note Toolbar</span><br>筆記上方<br><span class="hl">自訂工具列</span> 🧰</h1>
+  <p style="margin-top:40px;font-size:44px">常用功能做成按鈕<br>不同筆記不同工具</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">效率控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>常用功能<br><span style="color:var(--pur)">每次都要找</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">⌨️ 快捷鍵太多，根本記不住</div>
+    <div class="card">🔍 每次都要打開指令面板搜尋</div>
+    <div class="card">📱 手機上操作更麻煩</div>
+  </div>
+  <div class="tip">💡 把常用功能<b>變成按鈕</b>，放在筆記上方！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Look -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>筆記上方<br><span style="color:var(--pur)">多一排按鈕</span></h2>
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><span style="margin-left:10px">2026-12-08.md</span></div>
+    <div class="body">
+      <h4>2026-12-08 週二</h4>
+      <div class="bar"><span>⬅️ 昨天</span><span>➡️ 明天</span><span class="hi">✅ 新增待辦</span><span>🍅 番茄鐘</span><span>🔗 行事曆</span></div>
+      <div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div>
+    </div>
+  </div>
+  <div class="tip">✨ 按鈕可以放<b>指令、網址、筆記、資料夾</b>，<br>點一下就執行</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Per folder -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最聰明</span>
+  <h2>不同資料夾<br><span style="color:var(--pur)">顯示不同工具列</span></h2>
+  <div class="map">
+    <div class="card"><span class="f">📔 日記</span><span class="ar">→</span><div class="chips"><span>⬅️ 昨天</span><span>➡️ 明天</span><span>✅ 待辦</span></div></div>
+    <div class="card"><span class="f">📚 讀書筆記</span><span class="ar">→</span><div class="chips"><span>🖍️ 畫重點</span><span>🔖 書籍資訊</span></div></div>
+    <div class="card"><span class="f">💼 工作專案</span><span class="ar">→</span><div class="chips"><span>📋 會議範本</span><span>🔗 雲端</span></div></div>
+  </div>
+  <div class="tip">💡 打開日記就出現日記的按鈕，打開讀書筆記<br>就換成讀書的按鈕，<b>只看到需要的工具</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Menus -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>按鈕裡還能<br><span style="color:var(--pur)">放下拉選單</span></h2>
+  <div style="position:relative;height:380px">
+    <div class="win">
+      <div class="body">
+        <div class="bar" style="border-bottom:0;margin-bottom:0"><span>✅ 待辦</span><span class="hi">📋 插入範本 ▾</span><span>🌐 常用網站 ▾</span></div>
+        <div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:60%"></div>
+      </div>
+    </div>
+    <div class="drop" style="left:200px;top:95px"><div class="on">📝 會議紀錄</div><div>📖 讀書心得</div><div>💡 靈感筆記</div><div>✈️ 旅行計畫</div></div>
+  </div>
+  <div class="tip">✨ 一個按鈕收好幾個功能，<b>工具列不會太擠</b>；<br>網址還能帶入筆記標題，一鍵搜尋</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Mobile -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>手機上<br><span style="color:var(--pur)">變成懸浮按鈕</span></h2>
+  <div class="phone"><div class="scr">
+    <h5>📔 2026-12-08</h5>
+    <div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:65%"></div><div class="ln"></div><div class="ln" style="width:75%"></div>
+    <div class="fabmenu"><span>✅ 新增待辦</span><span>🍅 番茄鐘</span><span>➡️ 明天</span></div>
+    <div class="fab">＋</div>
+  </div></div>
+  <div class="tip">💡 手機螢幕小，工具列可以收成<b>右下角的按鈕</b>，<br>大拇指一點就展開</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">做出你的工具列</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Note Toolbar</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定 → 新增工具列<small>幫它取個名字，例如「日記」</small></p></div>
+    <div class="card"><div class="num">3</div><p>加入按鈕：選指令、網址或筆記</p></div>
+    <div class="card"><div class="num">4</div><p>指定要顯示的資料夾 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 <b>#29 Editing Toolbar</b> 管格式（粗體、顏色）；<br>Note Toolbar 管功能，兩個可以一起用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">常用的功能<br>一點就到 🧰</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Zotero Integration<br>論文文獻一鍵匯入 🎓</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最想放哪個按鈕</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

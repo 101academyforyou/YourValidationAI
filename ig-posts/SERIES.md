@@ -79,7 +79,8 @@
 | #75 | Map View | 把筆記放上地圖 | ✅ 完成 |
 | #76 | Image Converter | 圖片自動壓縮轉檔 | ✅ 完成 |
 | #77 | Tracker | 習慣追蹤變圖表 | ✅ 完成 |
-| #78 | Note Toolbar | 筆記上方自訂工具列 | 待製作 |
+| #78 | Note Toolbar | 筆記上方自訂工具列 | ✅ 完成 |
+| #79 | Zotero Integration | 論文文獻一鍵匯入 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
