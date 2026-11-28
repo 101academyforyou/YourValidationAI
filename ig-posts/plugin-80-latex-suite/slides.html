@@ -2,6 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&family=Noto+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/katex/katex.min.css">
 <style>
 .s.mid{justify-content:center;padding-bottom:150px}
 .pain{display:flex;flex-direction:column;gap:26px}
@@ -33,6 +34,18 @@
 .num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
 .steps p{font-size:34px;color:var(--ink);line-height:1.4}
 .steps small{display:block;font-size:27px;color:var(--sub)}
+.tex{color:var(--ink)}
+.toks{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#2a2140;border-radius:18px;padding:18px 22px}
+.toks span{font-family:'JetBrains Mono',monospace;font-size:26px;color:#e6dcff;padding:4px 10px;border-radius:8px;background:#3a3156}
+.toks span.g{background:#2f6b45;color:#c3fad0;font-weight:700}
+.conv{background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px 34px}
+.conv .row{display:grid;grid-template-columns:1fr 150px 60px 190px;align-items:center;padding:24px 0;border-bottom:2px solid #f3efff}
+.conv .row:last-child{border-bottom:0}
+.conv .d{font-size:28px;color:var(--ink);font-weight:700}
+.conv .d small{display:block;font-size:22px;color:var(--sub);font-weight:400;margin-top:4px}
+.conv .in{font-family:'JetBrains Mono',monospace;font-size:32px;background:#2a2140;color:#e6dcff;border-radius:12px;padding:10px 0;text-align:center}
+.conv .ar{font-size:34px;color:var(--pur);text-align:center}
+.conv .out{font-size:42px;text-align:center}
 </style></head><body>
 
 <!-- 1 Cover -->
@@ -65,10 +78,10 @@
   <div class="lbl" style="color:var(--sub)">😵 原本要打</div>
   <div class="raw mono">\frac{-b \pm \sqrt{b^2-4ac}}{2a}</div>
   <div class="lbl" style="color:var(--pur);margin-top:24px">😍 用 Latex Suite</div>
-  <div class="raw mono"><span class="g">//</span> -b <span class="g">pm sq</span> b<span class="g">sr</span>-4ac <span class="g">Tab Tab</span> 2a</div>
+  <div class="toks"><span class="g">//</span><span>-b</span><span class="g">pm</span><span class="g">sq</span><span>b</span><span class="g">sr</span><span>-4ac</span><span class="g">Tab</span><span class="g">Tab</span><span>2a</span></div>
   <div class="tip" style="margin-top:20px;font-size:28px">💡 <b>//</b> 分數、<b>pm</b> 正負號、<b>sq</b> 根號、<b>sr</b> 平方、<b>Tab</b> 跳下一格</div>
   <div class="box" style="margin-top:20px">
-    <span class="math">x <span class="up">=</span> <span class="frac"><span>−b ± <span class="rad">√</span><span class="sqrt">b² − 4ac</span></span><span>2a</span></span></span>
+    <span class="tex dm" style="font-size:40px" data-tex="x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}"></span>
   </div>
   <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
 </section>
@@ -78,11 +91,11 @@
   <span class="step">功能 01 ⭐ 最核心</span>
   <h2>縮寫自動展開<br><span style="color:var(--pur)">一打就變身</span></h2>
   <div class="snip">
-    <div class="row"><span class="k mono">mk</span><span class="ar">→</span><span class="o">行內公式 $ $</span><span class="r math">x²</span></div>
+    <div class="row"><span class="k mono">mk</span><span class="ar">→</span><span class="o">行內公式 $ $</span><span class="r tex" data-tex="x^2"></span></div>
     <div class="row"><span class="k mono">dm</span><span class="ar">→</span><span class="o">整行公式 $$ $$</span><span class="r">▭</span></div>
-    <div class="row"><span class="k mono">sr</span><span class="ar">→</span><span class="o">平方 ^2</span><span class="r math">a²</span></div>
-    <div class="row"><span class="k mono">@a</span><span class="ar">→</span><span class="o">希臘字母 \alpha</span><span class="r math">α</span></div>
-    <div class="row"><span class="k mono">sq</span><span class="ar">→</span><span class="o">根號 \sqrt{}</span><span class="r math"><span class="rad">√</span><span class="sqrt">x</span></span></div>
+    <div class="row"><span class="k mono">sr</span><span class="ar">→</span><span class="o">平方 ^2</span><span class="r tex" data-tex="a^2"></span></div>
+    <div class="row"><span class="k mono">@a</span><span class="ar">→</span><span class="o">希臘字母 \alpha</span><span class="r tex" data-tex="\alpha"></span></div>
+    <div class="row"><span class="k mono">sq</span><span class="ar">→</span><span class="o">根號 \sqrt{}</span><span class="r tex" data-tex="\sqrt{x}"></span></div>
   </div>
   <div class="tip">💡 內建上百個縮寫，<b>也能自己新增</b></div>
   <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
@@ -92,11 +105,12 @@
 <section class="s mid">
   <span class="step">功能 02</span>
   <h2>分數、下標<br><span style="color:var(--pur)">自動幫你轉</span></h2>
-  <div class="lbl" style="color:var(--sub)">➗ 打斜線，自動變分數</div>
-  <div class="type"><span class="t mono">1/2</span><span class="ar">→</span><span class="box" style="min-height:0;padding:14px 30px;font-size:44px"><span class="math"><span class="frac"><span>1</span><span>2</span></span></span></span></div>
-  <div class="lbl" style="color:var(--sub);margin-top:30px">🔢 字母接數字，自動變下標</div>
-  <div class="type"><span class="t mono">x1</span><span class="ar">→</span><span class="box" style="min-height:0;padding:14px 30px;font-size:44px"><span class="math">x<sub style="font-size:28px">1</sub></span></span></div>
-  <div class="tip" style="margin-top:30px">✨ 按 <b>Tab</b> 跳到下一個空格，<br>分子打完跳分母，<b>不用移游標</b></div>
+  <div class="conv">
+    <div class="row"><div class="d">➗ 打斜線<small>自動變分數</small></div><div class="in">1/2</div><div class="ar">→</div><div class="out tex" data-tex="\dfrac{1}{2}"></div></div>
+    <div class="row"><div class="d">🔢 字母接數字<small>自動變下標</small></div><div class="in">x1</div><div class="ar">→</div><div class="out tex" data-tex="x_1"></div></div>
+    <div class="row"><div class="d">✖️ 次方<small>sr 平方、cb 立方</small></div><div class="in">xsr</div><div class="ar">→</div><div class="out tex" data-tex="x^2"></div></div>
+  </div>
+  <div class="tip" style="margin-top:28px">✨ 按 <b>Tab</b> 跳到下一個空格，<br>分子打完跳分母，<b>不用移游標</b></div>
   <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
 </section>
 
@@ -106,7 +120,7 @@
   <h2>邊打邊預覽<br><span style="color:var(--pur)">原始碼也好讀</span></h2>
   <div class="raw mono" style="font-size:26px">$$ \int_0^1 x^2 \, dx = \frac{1}{3}<span class="cur"></span> $$</div>
   <div class="box" style="margin-top:-6px;border-radius:0 0 22px 22px;font-size:44px">
-    <span class="math"><span class="up" style="font-size:64px">∫</span><span style="display:inline-flex;flex-direction:column;font-size:22px;margin-left:-6px"><span>1</span><span style="margin-top:20px">0</span></span> x² dx <span class="up">=</span> <span class="frac"><span>1</span><span>3</span></span></span>
+    <span class="tex dm" data-tex="\int_0^1 x^2 \, dx = \frac{1}{3}"></span>
   </div>
   <div class="tip">💡 游標下方<b>即時顯示公式長相</b>，打錯馬上發現；<br>還能把 \alpha 直接顯示成 α，原始碼更好讀</div>
   <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
@@ -139,4 +153,6 @@
   <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
 </section>
 
+<script src="../shared/katex/katex.min.js"></script>
+<script>document.querySelectorAll('.tex').forEach(e=>katex.render(e.dataset.tex,e,{displayMode:e.classList.contains('dm'),throwOnError:false}));</script>
 </body></html>
