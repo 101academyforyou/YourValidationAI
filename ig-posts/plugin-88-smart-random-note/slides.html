@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.dice{display:flex;align-items:center;justify-content:center;gap:26px}
+.dice .d{width:150px;height:150px;border-radius:30px;background:var(--pur);color:#fff;font-size:90px;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(124,77,255,.4);transform:rotate(-8deg)}
+.dice .ar{font-size:50px;color:var(--pur)}
+.note{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 28px;flex:1}
+.note h4{font-size:30px;color:var(--ink);margin-bottom:6px}
+.note .meta{font-size:21px;color:var(--sub);margin-bottom:10px}
+.note .ln{height:13px;border-radius:7px;background:#ece8f5;margin:10px 0}
+.qs{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:16px}
+.qs .in{display:flex;align-items:center;gap:10px;background:#f6f2ff;border:2px solid #ddd0ff;border-radius:12px;padding:12px 16px;font-size:27px;color:var(--ink);font-family:'JetBrains Mono',monospace}
+.qs .r{display:flex;align-items:center;gap:12px;font-size:25px;color:var(--ink);padding:10px 14px;border-radius:10px;margin-top:6px}
+.qs .r.on{background:#f3efff;color:var(--pur);font-weight:700}
+.qs .r small{margin-left:auto;font-size:20px;color:var(--sub);font-weight:400}
+.tags{display:flex;gap:12px;flex-wrap:wrap}
+.tags span{font-size:28px;padding:12px 24px;border-radius:999px;background:#fff;color:var(--sub);font-weight:700;box-shadow:0 6px 18px rgba(124,77,255,.12)}
+.tags span.on{background:var(--pur);color:#fff}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #88</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Smart Random Note</span><br>隨機複習<br><span class="hl">舊筆記</span> 🎲</h1>
+  <p style="margin-top:36px;font-size:44px">擲一次骰子<br>和過去的想法重逢</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">複習神器</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記越寫越多<br><span style="color:var(--pur)">卻從來不回顧</span> 😶</h2>
+  <div class="pain">
+    <div class="card">📚 寫完就忘，再也沒打開過</div>
+    <div class="card">💡 好點子沉在筆記庫深處</div>
+    <div class="card">🤷 想複習，不知道從哪篇開始</div>
+  </div>
+  <div class="tip">💡 讓骰子幫你決定，<b>每天隨機翻出一篇</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>點一下骰子<br><span style="color:var(--pur)">打開一篇舊筆記</span></h2>
+  <div class="dice">
+    <div class="d">🎲</div>
+    <div class="ar">→</div>
+    <div class="note"><h4>📖 原子習慣讀書心得</h4><div class="meta">寫於 2025 年 3 月</div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div></div>
+  </div>
+  <div class="tip" style="margin-top:34px">✨ 「原來我以前寫過這個！」<br>每次打開都是<b>意外的驚喜</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Search -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最聰明</span>
+  <h2>從搜尋結果裡<br><span style="color:var(--pur)">隨機挑一篇</span></h2>
+  <div class="qs">
+    <div class="in">🔍 讀書心得</div>
+    <div class="r">📖 原子習慣<small>2025/03</small></div>
+    <div class="r on">🎲 深度工作力<small>2024/11</small></div>
+    <div class="r">📖 被討厭的勇氣<small>2024/06</small></div>
+    <div class="r">📖 刻意練習<small>2023/12</small></div>
+  </div>
+  <div class="tip">💡 先用內建搜尋縮小範圍，再<b>從結果中隨機挑</b>，<br>只複習你想複習的主題</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Tag -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>指定標籤<br><span style="color:var(--pur)">隨機抽一篇</span></h2>
+  <div class="tags"><span>#讀書</span><span class="on">#靈感</span><span>#課程</span><span>#金句</span><span>#旅行</span></div>
+  <div style="display:flex;margin-top:24px"><div class="note"><h4>💡 IG 貼文：用 Obsidian 做讀書計畫</h4><div class="meta">#靈感 · 寫於 2025 年 8 月</div><div class="ln"></div><div class="ln" style="width:75%"></div><div class="ln" style="width:85%"></div></div></div>
+  <div class="tip">✨ 從 <b>#靈感</b> 抽一篇，舊點子變成<b>新內容</b>；<br>從 <b>#金句</b> 抽一句，當作今天的提醒</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>每天一顆骰子<br><span style="color:var(--pur)">養成回顧習慣</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">☀️</div><b>晨間回顧</b><small>早上翻一篇舊筆記</small></div>
+    <div class="card"><div class="e">🔗</div><b>建立新連結</b><small>舊筆記連到新想法</small></div>
+    <div class="card"><div class="e">✍️</div><b>找寫作題材</b><small>從靈感庫抽題目</small></div>
+    <div class="card"><div class="e">🧹</div><b>順手整理</b><small>過時的就更新或刪</small></div>
+  </div>
+  <div class="tip">💡 筆記不是寫完就結束，<b>被重新看見才有價值</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">開始擲骰子</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Smart Random Note</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>點左側骰子圖示<small>隨機打開一篇</small></p></div>
+    <div class="card"><div class="num">3</div><p>指令面板搜尋 <b>Random</b><small>選「從搜尋結果」或「指定標籤」</small></p></div>
+    <div class="card"><div class="num">4</div><p>每天擲一次，和舊筆記重逢 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 Obsidian 內建的「隨機筆記」只能全庫亂抽；<br>這個外掛多了<b>搜尋、標籤篩選</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每天擲一次<br>舊筆記變新靈感 🎲</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Pandoc Plugin<br>筆記匯出 Word 檔 📝</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>明天開始擲</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你抽到哪篇筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
