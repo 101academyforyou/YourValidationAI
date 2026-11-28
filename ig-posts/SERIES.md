@@ -60,7 +60,8 @@
 | #56 | QuickAdd | 一鍵快速新增筆記 | ✅ 完成 |
 | #57 | Thino | 像發動態一樣記筆記 | ✅ 完成 |
 | #58 | Hider | 隱藏介面，畫面更清爽 | ✅ 完成 |
-| #59 | Minimal Theme Settings | Minimal 主題微調 | 待製作 |
+| #59 | Minimal Theme Settings | Minimal 主題微調 | ✅ 完成 |
+| #60 | Tab Switcher | 分頁切換更順手 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
