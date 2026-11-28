@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.pane{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 22px}
+.pane .tabs{display:flex;gap:8px;margin-bottom:12px}
+.pane .tabs span{font-size:22px;padding:6px 16px;border-radius:999px;background:#f3efff;color:var(--sub);font-weight:700}
+.pane .tabs span.on{background:var(--pur);color:#fff}
+.pane .pj{font-size:28px;font-weight:900;color:var(--ink);padding:6px 4px 10px;border-bottom:2px solid #f3efff;margin-bottom:6px}
+.sc{display:flex;align-items:center;gap:12px;font-size:26px;color:var(--ink);padding:9px 10px;border-radius:10px}
+.sc .h{color:#c9c0e0;font-size:22px}
+.sc .w{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:20px;color:var(--sub)}
+.sc.l2{padding-left:46px;font-size:24px}
+.sc.on{background:#f3efff;color:var(--pur);font-weight:700}
+.sc.drag{background:#fff;box-shadow:0 10px 26px rgba(124,77,255,.3);outline:3px solid var(--pur);transform:rotate(-1.5deg)}
+.messy{background:#faf8ff;border-radius:20px;border:2px solid #ece6ff;padding:14px 18px}
+.messy .f{font-size:24px;color:var(--ink);padding:6px 0}
+.flow{display:flex;align-items:center;gap:14px}
+.flow .pane{flex:1}
+.flow .ar{font-size:48px;color:var(--pur);flex:none}
+.doc{background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(124,77,255,.18);padding:22px 22px;height:360px;overflow:hidden}
+.doc .t{font-size:26px;font-weight:900;color:var(--ink);margin-bottom:8px}
+.doc .h2{font-size:21px;font-weight:700;color:var(--pur);margin:10px 0 6px}
+.doc .ln{height:11px;border-radius:6px;background:#e9e5f3;margin:8px 0}
+.goal{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 30px}
+.goal .row{display:flex;justify-content:space-between;font-size:28px;color:var(--ink);margin:8px 0}
+.goal .row b{font-family:'JetBrains Mono',monospace;color:var(--pur)}
+.bar{height:26px;border-radius:999px;background:#efe8ff;overflow:hidden;margin:6px 0 18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#9b7bff,#7c4dff);border-radius:999px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #72</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Longform</span><br>長篇寫作<br><span class="hl">好管理</span> ✍️</h1>
+  <p style="margin-top:40px;font-size:44px">小說、論文、電子書<br>拆成小段慢慢寫</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫作者必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>寫長篇<br><span style="color:var(--pur)">越寫越亂</span> 😵‍💫</h2>
+  <div class="pain">
+    <div class="card">📜 全寫在一篇，捲到手痠找不到段落</div>
+    <div class="card">🔀 拆成很多篇，順序又搞不清楚</div>
+    <div class="card">📦 寫完要一篇篇複製貼上合併</div>
+  </div>
+  <div class="tip">💡 Longform 把長篇拆成<b>場景</b>，再一鍵合併！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Pane -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>一個專案<br><span style="color:var(--pur)">章節清清楚楚</span></h2>
+  <div style="display:flex;gap:18px">
+    <div style="flex:1"><div class="lbl" style="color:var(--sub)">😵 一般資料夾</div>
+      <div class="messy"><div class="f">📄 主角登場</div><div class="f">📄 結局草稿</div><div class="f">📄 第一次衝突</div><div class="f">📄 開場</div><div class="f">📄 回憶片段</div><div class="f">📄 轉折</div></div></div>
+    <div style="flex:1.1"><div class="lbl" style="color:var(--pur)">😍 Longform 面板</div>
+      <div class="pane"><div class="pj">📘 我的第一本書</div>
+        <div class="sc"><span class="h">⋮⋮</span>開場</div>
+        <div class="sc"><span class="h">⋮⋮</span>主角登場</div>
+        <div class="sc l2"><span class="h">⋮⋮</span>回憶片段</div>
+        <div class="sc"><span class="h">⋮⋮</span>第一次衝突</div>
+        <div class="sc"><span class="h">⋮⋮</span>轉折</div>
+        <div class="sc"><span class="h">⋮⋮</span>結局草稿</div></div></div>
+  </div>
+  <div class="tip">✨ 每個場景是一篇筆記，<b>照故事順序排好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Drag -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>拖曳就能<br><span style="color:var(--pur)">調整章節順序</span></h2>
+  <div class="pane">
+    <div class="tabs"><span class="on">Scenes</span><span>Project</span><span>Compile</span></div>
+    <div class="pj">📘 我的第一本書</div>
+    <div class="sc"><span class="h">⋮⋮</span>開場<span class="w">1,240 字</span></div>
+    <div class="sc drag"><span class="h">⋮⋮</span>第一次衝突<span class="w">2,080 字</span></div>
+    <div class="sc"><span class="h">⋮⋮</span>主角登場<span class="w">1,860 字</span></div>
+    <div class="sc l2"><span class="h">⋮⋮</span>回憶片段<span class="w">720 字</span></div>
+    <div class="sc"><span class="h">⋮⋮</span>轉折<span class="w">1,530 字</span></div>
+  </div>
+  <div class="tip">💡 拖上拖下換順序，往右拖可以<b>縮排成子場景</b>；<br>每個場景旁邊還有字數</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Compile -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>一鍵合併<br><span style="color:var(--pur)">變成完整稿件</span></h2>
+  <div class="flow">
+    <div class="pane" style="padding:16px 18px">
+      <div class="sc" style="font-size:24px">📄 開場</div>
+      <div class="sc" style="font-size:24px">📄 主角登場</div>
+      <div class="sc" style="font-size:24px">📄 第一次衝突</div>
+      <div class="sc" style="font-size:24px">📄 轉折</div>
+      <div class="sc" style="font-size:24px">📄 結局</div>
+    </div>
+    <div class="ar">→</div>
+    <div style="flex:1.1"><div class="doc"><div class="t">📘 我的第一本書</div>
+      <div class="h2">開場</div><div class="ln"></div><div class="ln" style="width:80%"></div>
+      <div class="h2">主角登場</div><div class="ln"></div><div class="ln" style="width:70%"></div>
+      <div class="h2">第一次衝突</div><div class="ln"></div><div class="ln" style="width:85%"></div></div></div>
+  </div>
+  <div class="tip">✨ 按 <b>Compile</b>，所有場景照順序合成一篇，<br>可以選擇加上場景標題、移除屬性</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Goal -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>寫作目標<br><span style="color:var(--pur)">每天看得到進度</span></h2>
+  <div class="goal">
+    <div class="row"><span>🎯 今日目標</span><b>820 / 1,000 字</b></div>
+    <div class="bar"><i style="width:82%"></i></div>
+    <div class="row"><span>📘 整個專案</span><b>7,430 字</b></div>
+    <div class="row"><span>📄 這個場景</span><b>2,080 字</b></div>
+  </div>
+  <div class="tip">💡 設定每日字數目標，<b>寫到了會通知你</b> 🎉<br>適合 NaNoWriMo、每日寫作挑戰</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">開始寫長篇</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Longform</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>對資料夾按右鍵<small>選 Create Longform Project</small></p></div>
+    <div class="card"><div class="num">3</div><p>打開側邊欄的 Longform 面板<small>輸入場景名稱，一篇篇新增</small></p></div>
+    <div class="card"><div class="num">4</div><p>寫完按 Compile 合併 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 寫完想印出來？合併後用<br><b>#69 Better Export PDF</b> 匯出成 PDF</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一次寫一小段<br>長篇也寫得完 ✍️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Pomodoro Timer<br>番茄鐘專注計時 🍅</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>開始寫時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想寫什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
