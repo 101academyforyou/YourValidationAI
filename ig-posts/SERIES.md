@@ -102,7 +102,8 @@
 | #98 | Notebook Navigator | 全新的檔案總管 | ✅ 完成 |
 | #99 | Vertical Tabs | 分頁變直排好管理 | ✅ 完成 |
 | #100 | Meta Bind | 筆記裡放按鈕和輸入框 | ✅ 完成 |
-| #101 | TagFolder | 標籤變成資料夾 | 待製作 |
+| #101 | TagFolder | 標籤變成資料夾 | ✅ 完成 |
+| #102 | Image Captions | 圖片加上說明文字 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
