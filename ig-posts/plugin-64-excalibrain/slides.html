@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.brain{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px}
+.brain svg{display:block}
+.brain text{font-family:'Noto Sans TC',sans-serif}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}
+.rel{display:flex;flex-direction:column;gap:16px}
+.rel .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.rel .dot{width:26px;height:26px;border-radius:50%;flex:none}
+.rel b{font-size:30px;color:var(--ink)}
+.rel small{display:block;font-size:24px;color:var(--sub)}
+.vs{display:flex;flex-direction:column;gap:20px}
+.vs .card{padding:28px 34px}
+.vs .h{font-size:28px;font-weight:900;margin-bottom:10px}
+.vs .r{font-size:30px;color:var(--ink);line-height:1.6}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #64</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">ExcaliBrain</span><br>知識網<br><span class="hl">立體導覽</span> 🧭</h1>
+  <p style="margin-top:40px;font-size:44px">上層、下層、相關筆記<br>一張圖看清楚</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">比關聯圖譜更有條理</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>關聯圖譜<br><span style="color:var(--pur)">變成一團毛線球</span> 🧶</h2>
+  <div class="pain">
+    <div class="card">🕸️ 筆記一多，圖譜密密麻麻看不懂</div>
+    <div class="card">🤔 只知道有連結，不知道是什麼關係</div>
+    <div class="card">🧭 想順著主題往下逛，卻找不到路</div>
+  </div>
+  <div class="tip">💡 ExcaliBrain 把連結<b>分層排好</b>，像地圖一樣導覽！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>目前的筆記在中間<br><span style="color:var(--pur)">關係分方向排好</span></h2>
+  <div class="brain"><svg width="892" height="600" viewBox="0 0 892 600">
+    <g stroke="#d0bfff" stroke-width="3" fill="none">
+      <line x1="446" y1="300" x2="300" y2="110"/><line x1="446" y1="300" x2="592" y2="110"/>
+      <line x1="446" y1="300" x2="250" y2="490"/><line x1="446" y1="300" x2="446" y2="490"/><line x1="446" y1="300" x2="642" y2="490"/>
+      <line x1="446" y1="300" x2="130" y2="300"/><line x1="446" y1="300" x2="762" y2="300"/>
+    </g>
+    <text x="446" y="40" text-anchor="middle" font-size="22" fill="#6b6385" font-weight="700">⬆️ 上層（屬於哪個主題）</text>
+    <text x="446" y="580" text-anchor="middle" font-size="22" fill="#6b6385" font-weight="700">⬇️ 下層（包含哪些細節）</text>
+    <text x="130" y="250" text-anchor="middle" font-size="22" fill="#6b6385" font-weight="700">↔️ 相關</text>
+    <text x="762" y="250" text-anchor="middle" font-size="22" fill="#6b6385" font-weight="700">↔️ 相關</text>
+    <g font-size="24" font-weight="700" text-anchor="middle">
+      <rect x="210" y="84" width="180" height="52" rx="12" fill="#e7f5ff" stroke="#1971c2" stroke-width="3"/><text x="300" y="118" fill="#1971c2">自我成長</text>
+      <rect x="502" y="84" width="180" height="52" rx="12" fill="#e7f5ff" stroke="#1971c2" stroke-width="3"/><text x="592" y="118" fill="#1971c2">讀書清單</text>
+      <rect x="336" y="268" width="220" height="64" rx="16" fill="#7c4dff"/><text x="446" y="309" fill="#fff" font-size="28">原子習慣</text>
+      <rect x="40" y="274" width="180" height="52" rx="12" fill="#fff3bf" stroke="#f08c00" stroke-width="3"/><text x="130" y="308" fill="#a86200">深度工作力</text>
+      <rect x="672" y="274" width="180" height="52" rx="12" fill="#fff3bf" stroke="#f08c00" stroke-width="3"/><text x="762" y="308" fill="#a86200">晨間例行</text>
+      <rect x="160" y="464" width="180" height="52" rx="12" fill="#ebfbee" stroke="#2f9e44" stroke-width="3"/><text x="250" y="498" fill="#2b8a3e">1% 法則</text>
+      <rect x="356" y="464" width="180" height="52" rx="12" fill="#ebfbee" stroke="#2f9e44" stroke-width="3"/><text x="446" y="498" fill="#2b8a3e">四大法則</text>
+      <rect x="552" y="464" width="180" height="52" rx="12" fill="#ebfbee" stroke="#2f9e44" stroke-width="3"/><text x="642" y="498" fill="#2b8a3e">身分認同</text>
+    </g>
+  </svg></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Relations -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>三種關係<br><span style="color:var(--pur)">一眼分清楚</span></h2>
+  <div class="rel">
+    <div class="card"><span class="dot" style="background:#1971c2"></span><div><b>上層 Parent</b><small>這篇屬於哪個大主題</small></div></div>
+    <div class="card"><span class="dot" style="background:#2f9e44"></span><div><b>下層 Child</b><small>這篇底下的細節、子主題</small></div></div>
+    <div class="card"><span class="dot" style="background:#f08c00"></span><div><b>相關 Friend</b><small>同一層級、彼此有關的筆記</small></div></div>
+  </div>
+  <div class="tip">✨ 連結從「一團亂」變成「<b>有方向的地圖</b>」</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Define -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>用屬性<br><span style="color:var(--pur)">告訴它是什麼關係</span></h2>
+  <div class="code"><span class="c">--- 原子習慣.md ---</span>
+<span class="k">up:</span> <span class="g">"[[自我成長]]"</span>
+<span class="k">down:</span> <span class="g">"[[四大法則]]"</span>
+<span class="k">related:</span> <span class="g">"[[晨間例行]]"</span></div>
+  <div class="tip">💡 寫上 <b>up、down、related</b> 這類屬性，<br>ExcaliBrain 就知道要把筆記放在哪個方向；<br>屬性名稱也能在設定裡<b>改成你習慣的</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Navigate -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>點一下<br><span style="color:var(--pur)">順著知識網逛下去</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--pur)">① 點「四大法則」</div><div class="r">它變成新的中心</div></div>
+    <div class="card"><div class="h" style="color:var(--pur)">② 周圍自動換成它的關係</div><div class="r">上層、下層、相關筆記重新排好</div></div>
+    <div class="card"><div class="h" style="color:var(--pur)">③ 一路逛下去</div><div class="r">像在知識網裡探險 🧭</div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">打開知識地圖</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>先裝好 <b>#03 Excalidraw</b> 和 <b>#06 Dataview</b><small>ExcaliBrain 需要這兩個外掛</small></p></div>
+    <div class="card"><div class="num">2</div><p>社群外掛搜尋 <b>ExcaliBrain</b><small>作者 Zsolt Viczián → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">3</div><p><kbd>Ctrl/⌘</kbd>+<kbd>P</kbd> 搜尋 <b>ExcaliBrain</b> 開啟</p></div>
+    <div class="card"><div class="num">4</div><p>打開任一篇筆記，地圖自動更新 🎉</p></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">知識有了方向<br>思考更清楚 🧭</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Breadcrumbs<br>筆記階層麵包屑導覽 🍞</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來試</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的圖譜亂嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
