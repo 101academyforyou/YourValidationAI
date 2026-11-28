@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.exp{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:14px 18px}
+.exp .r{display:flex;align-items:center;gap:12px;font-size:27px;color:var(--ink);padding:10px 12px;border-radius:12px}
+.exp .r.hl{background:#f3efff;color:var(--pur);font-weight:700}
+.exp .r.l2{padding-left:44px;font-size:25px}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.ways{display:flex;flex-direction:column;gap:16px}
+.ways .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.ways .e{font-size:42px;flex:none}
+.ways b{display:block;font-size:29px;color:var(--ink)}
+.ways small{display:block;font-size:24px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #68</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Custom File Explorer Sorting</span><br>資料夾<br><span class="hl">想怎麼排就怎麼排</span> ↕️</h1>
+  <p style="margin-top:36px;font-size:44px">不用再加 01、02<br>也能照你的順序</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">整理控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>資料夾只能照<br><span style="color:var(--pur)">字母或時間排</span> 😑</h2>
+  <div class="pain">
+    <div class="card">🔤 最常用的資料夾，被排在最下面</div>
+    <div class="card">🔢 只好在名稱前加 01、02、03</div>
+    <div class="card">📚 課程「第 10 堂」跑到「第 2 堂」前面</div>
+  </div>
+  <div class="tip">💡 這個外掛讓你<b>自訂資料夾順序</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>常用的<br><span style="color:var(--pur)">排在最上面</span></h2>
+  <div style="display:flex;gap:18px">
+    <div style="flex:1"><div class="lbl" style="color:var(--sub)">😑 預設排序</div>
+      <div class="exp"><div class="r">📁 工作專案</div><div class="r">📁 日記</div><div class="r">📁 附件</div><div class="r">📁 封存</div><div class="r">📁 範本</div><div class="r">📁 首頁</div></div></div>
+    <div style="flex:1"><div class="lbl" style="color:var(--pur)">😍 自訂排序</div>
+      <div class="exp"><div class="r hl">🏠 首頁</div><div class="r hl">📔 日記</div><div class="r">💼 工作專案</div><div class="r">📋 範本</div><div class="r">📎 附件</div><div class="r">🗄️ 封存</div></div></div>
+  </div>
+  <div class="tip">✨ 照<b>使用頻率</b>排，不用改資料夾名稱</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Spec -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>寫一份排序規則<br><span style="color:var(--pur)">側邊欄自動照著排</span></h2>
+  <div class="code"><span class="c">--- 在 sortspec 筆記的屬性 ---</span>
+<span class="k">sorting-spec:</span> |
+  <span class="g">首頁</span>
+  <span class="g">日記</span>
+  <span class="g">工作專案</span>
+  <span class="c">...</span>
+  <span class="g">封存</span></div>
+  <div class="tip">💡 依序寫下資料夾名稱，<b>...</b> 代表「其他的放這裡」，<br>最不常用的就寫在最後面</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Natural -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>數字排序<br><span style="color:var(--pur)">終於正確了</span></h2>
+  <div style="display:flex;gap:18px">
+    <div style="flex:1"><div class="lbl" style="color:var(--sub)">😵 原本</div>
+      <div class="exp"><div class="r">第 1 堂</div><div class="r" style="color:#e03131">第 10 堂</div><div class="r" style="color:#e03131">第 11 堂</div><div class="r">第 2 堂</div><div class="r">第 3 堂</div></div></div>
+    <div style="flex:1"><div class="lbl" style="color:var(--pur)">😍 照數字排</div>
+      <div class="exp"><div class="r">第 1 堂</div><div class="r">第 2 堂</div><div class="r">第 3 堂</div><div class="r hl">第 10 堂</div><div class="r hl">第 11 堂</div></div></div>
+  </div>
+  <div class="tip">✨ 課程、章節、Day 1～Day 30，<b>順序不再亂跳</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 More -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>更多排序方式<br><span style="color:var(--pur)">每個資料夾都能不同</span></h2>
+  <div class="ways">
+    <div class="card"><span class="e">🕒</span><div><b>依修改時間</b><small>日記資料夾，最新的在上面</small></div></div>
+    <div class="card"><span class="e">📌</span><div><b>指定置頂</b><small>重要筆記永遠在最上面</small></div></div>
+    <div class="card"><span class="e">🗂️</span><div><b>資料夾和檔案分開</b><small>資料夾在前、筆記在後</small></div></div>
+  </div>
+  <div class="tip">💡 不同資料夾可以用<b>不同的排序規則</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">自訂資料夾順序</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Custom File Explorer sorting</b><small>作者 SebastianMC → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在筆記庫最上層新增筆記<small>取名 sortspec</small></p></div>
+    <div class="card"><div class="num">3</div><p>在屬性加上 <b>sorting-spec</b>，寫下順序</p></div>
+    <div class="card"><div class="num">4</div><p>點側邊欄上方的排序圖示套用 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#07 Iconize</b> 和 <b>#67 Note Count</b>，<br>側邊欄又漂亮、又整齊、又好找</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">你的筆記庫<br>你決定順序 ↕️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Better Export PDF<br>筆記匯出漂亮 PDF 📄</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常用哪個資料夾</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
