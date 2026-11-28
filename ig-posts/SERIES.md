@@ -113,7 +113,8 @@
 | #109 | Image Gallery | 圖片排成照片牆 | ✅ 完成 |
 | #110 | Colored Tags | 標籤自動上色 | ✅ 完成 |
 | #111 | Sheets Extended | 表格合併儲存格 | ✅ 完成 |
-| #112 | Kanban Status Updater | 看板移動自動改狀態 | 待製作 |
+| #112 | Kanban Status Updater | 看板移動自動改狀態 | ✅ 完成 |
+| #113 | Projects | 專案用表格、看板、日曆看 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

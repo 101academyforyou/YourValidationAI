@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.board{display:flex;gap:12px}
+.col{flex:1;background:#efeaf9;border-radius:16px;padding:12px}
+.col h5{font-size:27px;color:var(--ink);margin:2px 4px 10px;display:flex;justify-content:space-between}
+.col h5 small{color:var(--sub);font-size:22px}
+.kc{background:#fff;border-radius:12px;box-shadow:0 4px 12px rgba(60,40,120,.1);padding:16px 12px;font-size:25px;color:var(--ink);margin-bottom:10px}
+.kc.mv{outline:3px solid var(--pur);box-shadow:0 12px 26px rgba(124,77,255,.35);transform:rotate(-2deg)}
+.kc.ghost{border:3px dashed #c3b1ff;background:transparent;box-shadow:none;color:#b1a6cf}
+.code{font-size:26px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}.code .old{color:#ff8787;text-decoration:line-through}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+table.tb{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(124,77,255,.15);font-size:25px}
+.tb th,.tb td{border-bottom:2px solid #f3efff;padding:14px 16px;text-align:left;color:var(--ink)}
+.tb th{background:var(--pur);color:#fff}
+.st{font-size:20px;font-weight:700;border-radius:8px;padding:3px 12px}
+.s1{background:#f1f0f4;color:#868e96}.s2{background:#fff3bf;color:#e67700}.s3{background:#d3f9d8;color:#2b8a3e}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #112</span>
+  <h1 style="margin-top:70px;font-size:80px"><span style="color:var(--pur)">Kanban Status Updater</span><br>看板移動<br><span class="hl">自動改狀態</span> 🔄</h1>
+  <p style="margin-top:36px;font-size:44px">卡片拖到哪一欄<br>筆記狀態就跟著改</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">看板派必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>看板拖好了<br><span style="color:var(--pur)">筆記狀態卻沒變</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🗂️ 卡片拖到「完成」，筆記還寫「進行中」</div>
+    <div class="card">✍️ 要再打開筆記，手動改屬性</div>
+    <div class="card">📊 Dataview 表格的狀態對不上</div>
+  </div>
+  <div class="tip">💡 這個外掛讓<b>看板和筆記屬性同步</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>拖一下卡片<br><span style="color:var(--pur)">狀態自動更新</span></h2>
+  <div class="board">
+    <div class="col"><h5>📝 待辦<small>2</small></h5><div class="kc">IG #113 企劃</div><div class="kc">讀書會簡報</div></div>
+    <div class="col"><h5>🚧 進行中<small>0</small></h5><div class="kc ghost">IG #112 貼文</div></div>
+    <div class="col"><h5>✅ 完成<small>1</small></h5><div class="kc mv">IG #112 貼文</div></div>
+  </div>
+  <div class="arrow">↓ 筆記屬性自動改成</div>
+  <div class="code"><span class="kk">status:</span> <span class="old">進行中</span> → <span class="g">完成</span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Column = status -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>欄位名稱<br><span style="color:var(--pur)">就是狀態</span></h2>
+  <div class="code"><span class="cc">--- IG #112 貼文.md ---</span>
+<span class="kk">status:</span> <span class="g">完成</span>
+<span class="kk">date:</span> <span class="y">2026-12-20</span>
+<span class="cc">---</span></div>
+  <div class="tip">💡 卡片連到筆記，拖到哪一欄，<br>筆記的 <b>status</b> 屬性就改成<b>那一欄的名稱</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Dataview -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>搭配表格<br><span style="color:var(--pur)">狀態永遠正確</span></h2>
+  <table class="tb">
+    <tr><th>貼文</th><th>狀態</th></tr>
+    <tr><td>IG #111 Sheets</td><td><span class="st s3">完成</span></td></tr>
+    <tr><td>IG #112 貼文</td><td><span class="st s3">完成</span></td></tr>
+    <tr><td>IG #113 企劃</td><td><span class="st s1">待辦</span></td></tr>
+    <tr><td>讀書會簡報</td><td><span class="st s1">待辦</span></td></tr>
+  </table>
+  <div class="tip">✨ 搭配 <b>#06 Dataview</b> 或 <b>#55 Bases</b>，<br>看板拖完，表格<b>馬上跟著更新</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Custom -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>屬性名稱<br><span style="color:var(--pur)">自己決定</span></h2>
+  <div class="card" style="padding:14px 34px">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:29px;color:var(--ink)">要更新的屬性<span style="font-family:'JetBrains Mono';font-size:25px;color:var(--pur);background:#efe8ff;border-radius:10px;padding:4px 14px">status</span></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:29px;color:var(--ink)">也可以改成<span style="font-family:'JetBrains Mono';font-size:25px;color:var(--pur);background:#efe8ff;border-radius:10px;padding:4px 14px">階段 / 進度</span></div>
+  </div>
+  <div class="tip">💡 已經有自己的屬性系統？<br>在設定裡改成你用的<b>屬性名稱</b>就好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">看板自動同步</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>先安裝 <b>#08 Kanban</b> 看板外掛</p></div>
+    <div class="card"><div class="num">2</div><p>社群外掛搜尋 <b>Kanban Status Updater</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">3</div><p>看板卡片連到筆記 <b>[[筆記名稱]]</b></p></div>
+    <div class="card"><div class="num">4</div><p>拖動卡片，狀態自動更新 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 卡片要<b>連到筆記</b>才會更新，<br>純文字卡片不會有屬性可以改</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">拖一下<br>狀態全部同步 🔄</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Projects<br>專案用表格、看板、日曆看 📁</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用看板管什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
