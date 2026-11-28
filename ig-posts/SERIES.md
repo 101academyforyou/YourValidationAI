@@ -90,7 +90,8 @@
 | #86 | Quick Switcher++ | 快速切換更強大 | ✅ 完成 |
 | #87 | Text Generator | AI 幫你續寫筆記 | ✅ 完成 |
 | #88 | Smart Random Note | 隨機複習舊筆記 | ✅ 完成 |
-| #89 | Pandoc Plugin | 筆記匯出 Word 檔 | 待製作 |
+| #89 | Pandoc Plugin | 筆記匯出 Word 檔 | ✅ 完成 |
+| #90 | Reminder | 筆記裡設定提醒通知 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
