@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.player{background:#1f1a2e;border-radius:22px;overflow:hidden;box-shadow:0 12px 34px rgba(42,33,64,.3)}
+.player .scr{aspect-ratio:16/9;background:linear-gradient(135deg,#4c3a8a,#2a2140);display:flex;align-items:center;justify-content:center;position:relative}
+.player .play{width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;font-size:44px;color:var(--pur);padding-left:8px}
+.player .ttl{position:absolute;left:22px;top:18px;color:#fff;font-size:26px;font-weight:700}
+.player .bar{height:8px;background:#3b3550;position:relative}
+.player .bar i{position:absolute;left:0;top:0;bottom:0;width:38%;background:#ff6b6b}
+.player .ctl{display:flex;justify-content:space-between;color:#cfc8e6;font-size:22px;padding:10px 18px;font-family:'JetBrains Mono',monospace}
+.split{display:flex;flex-direction:column;gap:18px}
+.note{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px 28px}
+.note h5{font-size:28px;color:var(--ink);margin-bottom:10px}
+.note .r{font-size:26px;color:var(--ink);line-height:1.6;padding:8px 0;border-bottom:2px solid #f6f2ff;display:flex;gap:14px;align-items:baseline}
+.note .r:last-child{border-bottom:0}
+.ts{flex:none;font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:#fff;background:var(--pur);border-radius:8px;padding:2px 10px}
+.ts.on{background:#ff6b6b}
+.src{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.src .card{padding:26px;text-align:center}
+.src .e{font-size:52px}
+.src b{display:block;font-size:30px;margin-top:8px;color:var(--ink)}
+.src small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.keys{display:flex;flex-direction:column;gap:16px}
+.keys .card{display:flex;align-items:center;gap:20px;padding:22px 30px;font-size:30px;color:var(--ink)}
+.keys .k{flex:none;width:90px;font-size:46px;text-align:center}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:6px 0}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #51</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Media Extended</span><br>影片筆記<br><span class="hl">邊看邊記</span> 🎬</h1>
+  <p style="margin-top:40px;font-size:44px">點時間戳記<br>直接跳回那一秒</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">看線上課程必備</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>看影片做筆記<br><span style="color:var(--pur)">一直切來切去</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🔀 影片一個視窗、筆記一個視窗</div>
+    <div class="card">⏸️ 暫停、記下時間、再回去播放</div>
+    <div class="card">🔍 複習時找不到那段在影片第幾分</div>
+  </div>
+  <div class="tip">💡 Media Extended 讓影片和筆記<b>放在一起</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>影片在上面<br><span style="color:var(--pur)">筆記在下面</span></h2>
+  <div class="split">
+    <div class="player"><div class="scr"><span class="ttl">▶ 5 分鐘學會雙向連結</span><div class="play">▶</div></div><div class="bar"><i></i></div><div class="ctl"><span>01:54 / 05:00</span><span>1.25x</span></div></div>
+    <div class="note"><h5>📄 雙向連結課程筆記</h5>
+      <div class="r"><span class="ts">00:32</span>用 [[ ]] 建立連結</div>
+      <div class="r"><span class="ts on">01:54</span>反向連結在右側欄</div>
+      <div class="r"><span class="ts">03:10</span>關聯圖譜看全貌</div>
+    </div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Timestamp -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最強</span>
+  <h2>一鍵插入時間戳記<br><span style="color:var(--pur)">點一下就跳回去</span></h2>
+  <div class="note"><div class="r" style="border:0"><span class="ts on">01:54</span>反向連結在右側欄，可以看到誰連到這篇</div></div>
+  <div class="arrow">↓ 點時間戳記</div>
+  <div class="player"><div class="scr" style="aspect-ratio:16/7"><span class="ttl">⏩ 跳到 01:54</span><div class="play">▶</div></div><div class="bar"><i></i></div></div>
+  <div class="tip">✨ 複習時點時間戳記，影片<b>直接跳到那一秒</b>，<br>不用拖進度條找半天</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Sources -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>支援的影片<br><span style="color:var(--pur)">網路和本機都可以</span></h2>
+  <div class="src">
+    <div class="card"><div class="e">▶️</div><b>YouTube</b><small>貼上網址就能開</small></div>
+    <div class="card"><div class="e">📺</div><b>Bilibili 等平台</b><small>線上影片</small></div>
+    <div class="card"><div class="e">🎞️</div><b>本機影片</b><small>mp4 等檔案</small></div>
+    <div class="card"><div class="e">🎧</div><b>音檔、Podcast</b><small>mp3 也能記</small></div>
+  </div>
+  <div class="tip">💡 線上課程、演講、Podcast，<b>都能邊聽邊做筆記</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Keys -->
+<section class="s mid">
+  <span class="step">功能 03 · 收藏這頁 🔖</span>
+  <h2>不離開鍵盤<br><span style="color:var(--pur)">控制影片</span></h2>
+  <div class="keys">
+    <div class="card"><div class="k">⏯️</div>播放／暫停</div>
+    <div class="card"><div class="k">⏩</div>倒轉、快轉幾秒</div>
+    <div class="card"><div class="k">🕒</div>插入目前時間戳記</div>
+    <div class="card"><div class="k">🐇</div>調整播放速度</div>
+  </div>
+  <div class="tip">⌨️ 到 設定 → 快捷鍵，搜尋 <b>Media Extended</b>，<br>幫這些動作設成順手的按鍵</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">開始影片筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Media Extended</b><small>作者 AidenLx → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>複製 YouTube 影片網址</p></div>
+    <div class="card"><div class="num">3</div><p><kbd>Ctrl/⌘</kbd>+<kbd>P</kbd> 搜尋<small>Media Extended，選擇開啟網址</small></p></div>
+    <div class="card"><div class="num">4</div><p>邊看邊記，插入時間戳記 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#17 Spaced Repetition</b>，<br>把課程重點做成記憶卡，學得更扎實</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">看過的影片<br>都變成你的筆記 🎬</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Contextual Typography<br>排版更美的閱讀模式 ✨</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都看什麼課</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
