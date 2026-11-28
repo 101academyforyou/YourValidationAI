@@ -152,7 +152,8 @@
 | #148 | Link Favicons | 連結自動加網站圖示 | ✅ 完成 |
 | #149 | Image Inserter | 免費圖庫一鍵插圖 | ✅ 完成 |
 | #150 | Rollover Daily Todos | 沒做完的待辦自動移到今天 | ✅ 完成 |
-| #151 | Translate | 選取文字一鍵翻譯 | 待製作 |
+| #151 | Translate | 選取文字一鍵翻譯 | ✅ 完成 |
+| #152 | Virtual Linker | 筆記名稱自動變連結 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
