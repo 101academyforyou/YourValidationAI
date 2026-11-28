@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.sbar{display:flex;justify-content:flex-end;align-items:center;gap:26px;background:#2b2540;border-radius:14px;padding:16px 24px;font-size:28px;color:#cfc6e6;font-family:'JetBrains Mono',monospace}
+.sbar .sp{background:var(--pur);color:#fff;border-radius:999px;padding:4px 18px;font-weight:700}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px;font-size:34px;line-height:1.85;color:var(--ink)}
+.cur{display:inline-block;width:3px;height:32px;background:var(--pur);vertical-align:middle}
+.big{display:flex;gap:16px}
+.big .card{flex:1;text-align:center;padding:28px 12px}
+.big .v{font-family:'JetBrains Mono',monospace;font-size:62px;font-weight:700;color:var(--pur)}
+.big small{display:block;font-size:24px;color:var(--sub);margin-top:6px}
+.res{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:26px 30px;text-align:center}
+.res h4{font-size:40px;color:var(--ink);margin-bottom:14px}
+.res .row{display:flex;justify-content:space-between;font-size:34px;color:var(--ink);padding:16px 0;border-bottom:2px solid #f6f2ff}
+.res .row:last-child{border-bottom:0}
+.res .row b{font-family:'JetBrains Mono',monospace;color:var(--pur)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #134</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Word Sprint</span><br>限時<br><span class="hl">衝刺寫作</span> ⏱️</h1>
+  <p style="margin-top:40px;font-size:44px">設定時間一口氣寫<br>不再對著空白發呆</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫作拖延必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>打開空白筆記<br><span style="color:var(--pur)">半天寫不出一句</span> 😶</h2>
+  <div class="pain">
+    <div class="card">🤯 一直想寫到完美，結果都沒寫</div>
+    <div class="card">📱 寫兩句就去滑手機</div>
+    <div class="card">✂️ 邊寫邊刪，進度原地踏步</div>
+  </div>
+  <div class="tip">💡 Word Sprint 用<b>限時衝刺</b>逼你先寫再說！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>設定時間<br><span style="color:var(--pur)">一口氣寫到底</span></h2>
+  <div class="sbar"><span>本篇 486 字</span><span class="sp">⏱️ 衝刺中 12:34</span></div>
+  <div class="ed" style="margin-top:18px">今天想分享我用 Obsidian 整理讀書筆記的方法。第一步是先把重點抄下來，不用管順序，也不用想得很完美<span class="cur"></span></div>
+  <div class="tip">✨ 狀態列倒數計時，時間內<b>只管寫、不要改</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Stats -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>即時看到<br><span style="color:var(--pur)">寫了多少</span></h2>
+  <div class="big">
+    <div class="card"><div class="v">12:34</div><small>剩餘時間</small></div>
+    <div class="card"><div class="v">486</div><small>這次寫了幾字</small></div>
+  </div>
+  <div class="tip">💡 數字一直往上跳，<b>越寫越有動力</b>；<br>停太久沒打字還會提醒你</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Result -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>時間到<br><span style="color:var(--pur)">看衝刺成果</span></h2>
+  <div class="res">
+    <h4>🎉 衝刺完成！</h4>
+    <div class="row">⏱️ 衝刺時間<b>25 分鐘</b></div>
+    <div class="row">✍️ 寫了<b>1,240 字</b></div>
+    <div class="row">⚡ 平均速度<b>50 字/分</b></div>
+  </div>
+  <div class="tip">✨ 每次衝刺都有紀錄，<b>看見自己越寫越快</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>先寫爛草稿<br><span style="color:var(--pur)">再慢慢修</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📱</div><b>IG 文案</b><small>15 分鐘寫完</small></div>
+    <div class="card"><div class="e">📖</div><b>讀書心得</b><small>趁記憶還新</small></div>
+    <div class="card"><div class="e">✍️</div><b>小說長文</b><small>每天衝一段</small></div>
+    <div class="card"><div class="e">📔</div><b>晨間日記</b><small>10 分鐘自由寫</small></div>
+  </div>
+  <div class="tip">💡 搭配 <b>#73 番茄鐘</b> 或 <b>#41 打字機模式</b>，<br>專注寫作效果加倍</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始第一次衝刺</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Word Sprint</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定衝刺時間<small>新手建議 15 分鐘</small></p></div>
+    <div class="card"><div class="num">3</div><p>指令面板執行「開始衝刺」🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 字數是用英文的算法，<b>中文字數僅供參考</b>，<br>重點是養成每天寫的習慣</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">先寫完<br>再寫好 ⏱️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Simple Embeds<br>YouTube 網址自動嵌入 🎬</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫作時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你一次能寫多久</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
