@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px;font-size:27px;line-height:1.8;color:var(--ink)}
+.ed h4{font-size:32px;margin-bottom:8px}
+.sel{background:#c8b6ff;border-radius:4px;padding:0 4px}
+.wk{border-left:6px solid #a88bff;background:#f8f6fd;border-radius:10px;padding:14px 18px;margin-top:10px;font-size:24px;line-height:1.75;color:#3d3556}
+.wk a{color:var(--pur);text-decoration:underline;font-size:21px}
+.qs{background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(60,40,120,.2);padding:14px}
+.qs .in{background:#f6f2ff;border:2px solid #ddd0ff;border-radius:12px;padding:10px 16px;font-size:24px;color:var(--ink);font-family:'JetBrains Mono',monospace}
+.qs .r{font-size:24px;color:var(--ink);padding:10px 14px;border-radius:10px;margin-top:6px}
+.qs .r.on{background:#f3efff;color:var(--pur);font-weight:700}
+.langs{display:flex;gap:12px;flex-wrap:wrap}
+.langs span{font-size:28px;padding:12px 22px;border-radius:999px;background:#fff;color:var(--sub);font-weight:700;box-shadow:0 6px 18px rgba(124,77,255,.12)}
+.langs span.on{background:var(--pur);color:#fff}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #105</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Wikipedia</span><br>一鍵抓<br><span class="hl">維基百科</span> 📚</h1>
+  <p style="margin-top:40px;font-size:44px">選一個詞<br>簡介自動貼進筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">學習筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>看到不懂的名詞<br><span style="color:var(--pur)">查完又要整理</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🔀 開瀏覽器搜尋、找維基百科</div>
+    <div class="card">📋 複製一段，貼回來格式亂掉</div>
+    <div class="card">🔗 忘記附上出處連結</div>
+  </div>
+  <div class="tip">💡 Wikipedia 外掛讓你<b>不離開 Obsidian 就查好</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>選取名詞<br><span style="color:var(--pur)">簡介自動貼上</span></h2>
+  <div class="ed">
+    今天讀到 <span class="sel">番茄工作法</span>，想多了解一下。
+    <div class="wk"><b>番茄工作法</b>是一種時間管理方法，使用計時器把工作切成 25 分鐘的時段，中間短暫休息……<br><a>— 維基百科</a></div>
+  </div>
+  <div class="tip">✨ 選取文字、執行指令，<br>維基百科的<b>第一段簡介</b>直接插入筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Command -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>一個指令<br><span style="color:var(--pur)">馬上查好</span></h2>
+  <div class="qs">
+    <div class="in">Wikipedia</div>
+    <div class="r on">📚 Get Wikipedia extract（選取文字）</div>
+    <div class="r">📄 Get Wikipedia extract（筆記標題）</div>
+  </div>
+  <div class="tip">💡 有選文字就查<b>選取的詞</b>，沒選就查<b>筆記標題</b>；<br>建一篇「卡片盒」筆記，標題就是名詞，一鍵補上定義</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Language -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>中文、英文<br><span style="color:var(--pur)">語言自己選</span></h2>
+  <div class="langs"><span class="on">中文</span><span>English</span><span>日本語</span><span>한국어</span></div>
+  <div class="ed" style="margin-top:22px;font-size:24px">
+    <b>Pomodoro Technique</b> is a time management method developed by Francesco Cirillo in the late 1980s……
+  </div>
+  <div class="tip">✨ 設定裡選<b>維基百科的語言版本</b>，<br>想練英文就切換成英文版</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>學習筆記<br><span style="color:var(--pur)">快速補背景知識</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📖</div><b>讀書筆記</b><small>書裡提到的人物</small></div>
+    <div class="card"><div class="e">🎓</div><b>上課筆記</b><small>專有名詞定義</small></div>
+    <div class="card"><div class="e">🗂️</div><b>卡片盒</b><small>每張卡補上定義</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行計畫</b><small>城市、景點簡介</small></div>
+  </div>
+  <div class="tip">💡 自動附上<b>出處連結</b>，想深入讀點一下就到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">筆記裡查百科</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Wikipedia</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選語言<small>中文填 zh</small></p></div>
+    <div class="card"><div class="num">3</div><p>選取一個名詞</p></div>
+    <div class="card"><div class="num">4</div><p>Ctrl + P 搜尋 Wikipedia 執行 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 中文維基可能是<b>簡體或繁體混用</b>，<br>貼上後記得檢查一下用字</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">不懂的名詞<br>一鍵補上 📚</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Media DB<br>電影、影集、遊戲資料庫 🎬</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>學習時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最近查了什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
