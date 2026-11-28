@@ -75,7 +75,8 @@
 | #71 | Emoji Toolbar | 表情符號一鍵插入 | ✅ 完成 |
 | #72 | Longform | 長篇寫作好管理 | ✅ 完成 |
 | #73 | Pomodoro Timer | 番茄鐘專注計時 | ✅ 完成 |
-| #74 | Full Calendar | 行事曆排程看得到 | 待製作 |
+| #74 | Full Calendar | 行事曆排程看得到 | ✅ 完成 |
+| #75 | Map View | 把筆記放上地圖 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

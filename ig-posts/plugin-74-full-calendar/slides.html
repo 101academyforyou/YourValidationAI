@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.cal{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 18px}
+.cal .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.cal .top b{font-size:28px;color:var(--ink)}
+.cal .vw{display:flex;gap:6px}
+.cal .vw span{font-size:20px;padding:5px 12px;border-radius:999px;background:#f3efff;color:var(--sub);font-weight:700}
+.cal .vw span.on{background:var(--pur);color:#fff}
+.mg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.mg .h{font-size:20px;color:var(--sub);text-align:center;font-weight:700;padding:4px 0}
+.mg .d{height:96px;border-radius:10px;background:#faf8ff;padding:5px 6px;font-size:18px;color:var(--sub);overflow:hidden}
+.mg .d.today{outline:3px solid var(--pur);background:#f3efff}
+.ev{display:block;font-size:16px;color:#fff;border-radius:6px;padding:2px 5px;margin-top:3px;white-space:nowrap;overflow:hidden}
+.e1{background:#7c4dff}.e2{background:#20c997}.e3{background:#ff8787}.e4{background:#4dabf7}.e5{background:#fcc419;color:#5c4400}
+.wk{display:grid;grid-template-columns:60px repeat(5,1fr);gap:4px;position:relative}
+.wk .h{font-size:22px;color:var(--sub);text-align:center;font-weight:700}
+.wk .t{font-size:18px;color:var(--sub);text-align:right;padding-right:6px;height:62px}
+.wk .c{height:62px;border-top:1px solid #f0ecf8}
+.blk{position:absolute;border-radius:10px;color:#fff;font-size:20px;font-weight:700;padding:6px 8px;line-height:1.3}
+.blk.drag{outline:3px dashed #fff;box-shadow:0 10px 26px rgba(124,77,255,.4);transform:rotate(-2deg)}
+.code{font-size:27px;line-height:1.7;padding:22px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}
+.arrow{font-size:44px;text-align:center;color:var(--pur);margin:6px 0}
+.src{display:flex;flex-direction:column;gap:16px}
+.src .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.src .e{font-size:42px;flex:none}
+.src b{display:block;font-size:29px;color:var(--ink)}
+.src small{display:block;font-size:24px;color:var(--sub)}
+.src .tg{margin-left:auto;font-size:21px;font-weight:700;padding:4px 14px;border-radius:999px;background:#efe8ff;color:var(--pur);flex:none}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #74</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Full Calendar</span><br>行事曆排程<br><span class="hl">看得到</span> 🗓️</h1>
+  <p style="margin-top:40px;font-size:44px">月、週、日檢視<br>行程就是一篇筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">行程控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記和行程<br><span style="color:var(--pur)">分在兩個地方</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🔀 行事曆在手機，筆記在 Obsidian</div>
+    <div class="card">🔍 會議筆記找不到是哪天開的</div>
+    <div class="card">👀 看不到這週到底排了多少事</div>
+  </div>
+  <div class="tip">💡 Full Calendar 把<b>完整行事曆</b>放進 Obsidian！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Month -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>整個月的行程<br><span style="color:var(--pur)">一眼看完</span></h2>
+  <div class="cal">
+    <div class="top"><b>2026 年 12 月</b><div class="vw"><span class="on">月</span><span>週</span><span>日</span></div></div>
+    <div class="mg">
+      <div class="h">一</div><div class="h">二</div><div class="h">三</div><div class="h">四</div><div class="h">五</div><div class="h">六</div><div class="h">日</div>
+      <div class="d">30</div><div class="d">1<span class="ev e1">上課</span></div><div class="d">2</div><div class="d">3<span class="ev e2">會議</span></div><div class="d">4<span class="ev e3">發文</span></div><div class="d">5</div><div class="d">6</div>
+      <div class="d">7</div><div class="d today">8<span class="ev e1">上課</span><span class="ev e4">讀書會</span></div><div class="d">9</div><div class="d">10<span class="ev e2">會議</span></div><div class="d">11<span class="ev e3">發文</span></div><div class="d">12<span class="ev e5">旅行</span></div><div class="d">13<span class="ev e5">旅行</span></div>
+      <div class="d">14</div><div class="d">15<span class="ev e1">上課</span></div><div class="d">16</div><div class="d">17<span class="ev e2">會議</span></div><div class="d">18<span class="ev e3">發文</span></div><div class="d">19</div><div class="d">20</div>
+    </div>
+  </div>
+  <div class="tip">✨ 月、週、日、清單檢視<b>隨時切換</b>，<br>不同行事曆用不同顏色</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Event = note -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最特別</span>
+  <h2>每個行程<br><span style="color:var(--pur)">都是一篇筆記</span></h2>
+  <div class="code"><span class="c">--- 讀書會.md ---</span>
+<span class="k">title:</span> <span class="g">讀書會：原子習慣</span>
+<span class="k">date:</span> <span class="g">2026-12-08</span>
+<span class="k">startTime:</span> <span class="g">19:30</span>
+<span class="k">endTime:</span> <span class="g">21:00</span>
+<span class="c">---</span>
+今天討論第 3 章，重點是……</div>
+  <div class="tip">💡 點行事曆上的行程，<b>直接打開那篇筆記</b>，<br>會議紀錄、讀書心得就寫在裡面</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Week drag -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>點一下新增<br><span style="color:var(--pur)">拖一下改時間</span></h2>
+  <div class="cal" style="padding:20px 18px">
+    <div class="top"><b>12/8 – 12/12</b><div class="vw"><span>月</span><span class="on">週</span><span>日</span></div></div>
+    <div class="wk">
+      <div></div><div class="h">一</div><div class="h">二</div><div class="h">三</div><div class="h">四</div><div class="h">五</div>
+      <div class="t">09:00</div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div>
+      <div class="t">10:00</div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div>
+      <div class="t">11:00</div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div>
+      <div class="t">14:00</div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div>
+      <div class="t">15:00</div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div><div class="c"></div>
+      <div class="blk e1" style="left:68px;top:36px;width:150px;height:120px">🎓 上課</div>
+      <div class="blk e2" style="left:548px;top:100px;width:150px;height:110px">💼 會議</div>
+      <div class="blk e3 drag" style="left:388px;top:230px;width:150px;height:110px">📱 拍 IG</div>
+      <div class="blk e4" style="left:708px;top:36px;width:150px;height:80px">📚 讀書</div>
+    </div>
+  </div>
+  <div class="tip">✨ 在空白處點一下就能新增行程，<br>拖曳行程<b>改日期、拉長縮短時間</b>，筆記自動更新</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Sources -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>其他行事曆<br><span style="color:var(--pur)">也能一起看</span></h2>
+  <div class="src">
+    <div class="card"><span class="e">📁</span><div><b>筆記資料夾</b><small>行程存成筆記，可新增、可編輯</small></div><span class="tg">可編輯</span></div>
+    <div class="card"><span class="e">📔</span><div><b>日記裡的任務</b><small>日記中有時間的事項也能顯示</small></div><span class="tg">可編輯</span></div>
+    <div class="card"><span class="e">🌐</span><div><b>Google 行事曆</b><small>貼上 ICS 網址，訂閱顯示</small></div><span class="tg" style="background:#f1f0f4;color:var(--sub)">唯讀</span></div>
+  </div>
+  <div class="tip">💡 Google 行事曆的行程<b>只能看、不能改</b>，<br>在 Obsidian 裡規劃、在手機收通知</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">建立你的行事曆</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Full Calendar</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定 → 新增行事曆<small>選「Full note」，指定一個資料夾</small></p></div>
+    <div class="card"><div class="num">3</div><p>點左側行事曆圖示打開</p></div>
+    <div class="card"><div class="num">4</div><p>點空白處，新增第一個行程 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 想要小小的日記月曆，用 <b>#01 Calendar</b>；<br>要排時間、看行程，用 Full Calendar</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">行程和筆記<br>終於在一起 🗓️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Map View<br>把筆記放上地圖 🗺️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>排行程時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用什麼行事曆</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
