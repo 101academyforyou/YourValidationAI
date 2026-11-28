@@ -99,7 +99,8 @@
 | #95 | Habit Tracker 21 | 習慣打卡一格一格 | ✅ 完成 |
 | #96 | Zoom | 聚焦單一段落 | ✅ 完成 |
 | #97 | Footnote Shortcut | 註腳一鍵插入 | ✅ 完成 |
-| #98 | Notebook Navigator | 全新的檔案總管 | 待製作 |
+| #98 | Notebook Navigator | 全新的檔案總管 | ✅ 完成 |
+| #99 | Vertical Tabs | 分頁變直排好管理 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
