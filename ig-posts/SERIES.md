@@ -121,7 +121,8 @@
 | #117 | Automatic Table of Contents | 筆記自動產生目錄 | ✅ 完成 |
 | #118 | Leaflet | 做出互動地圖 | ✅ 完成 |
 | #119 | Fantasy Statblocks | 角色卡、怪物卡 | ✅ 完成 |
-| #120 | Copy Block Link | 一鍵複製段落連結 | 待製作 |
+| #120 | Copy Block Link | 一鍵複製段落連結 | ✅ 完成 |
+| #121 | Remember Cursor Position | 打開筆記回到上次位置 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

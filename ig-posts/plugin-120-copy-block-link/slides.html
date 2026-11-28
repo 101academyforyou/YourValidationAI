@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.code{font-size:27px;line-height:1.7;padding:20px 28px;white-space:pre-wrap;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:6px 0}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px;font-size:29px;line-height:1.8;color:var(--ink)}
+.hlb{background:#f3efff;border-left:6px solid var(--pur);border-radius:8px;padding:6px 14px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.25);padding:10px;width:500px;margin:-6px auto 0}
+.menu div{font-size:30px;padding:12px 16px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.emb{background:#faf8ff;border:3px solid #ddd0ff;border-radius:16px;padding:16px 20px;margin-top:12px}
+.emb small{display:block;font-size:20px;color:var(--sub);margin-bottom:4px}
+.lnk{color:var(--pur);text-decoration:underline;text-underline-offset:6px;font-weight:700}
+.vs{display:flex;flex-direction:column;gap:14px}
+.vs .card{display:flex;align-items:center;gap:18px;padding:20px 26px}
+.vs .k{flex:0 0 250px;font-size:30px;font-weight:900;color:var(--ink)}
+.vs .d{font-size:24px;color:var(--sub)}
+.vs code{font-family:'JetBrains Mono',monospace;font-size:27px;color:var(--pur);background:#efe8ff;border-radius:8px;padding:2px 8px;font-variant-ligatures:none}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #120</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Copy Block Link</span><br>一鍵複製<br><span class="hl">段落連結</span> 🔗</h1>
+  <p style="margin-top:36px;font-size:44px">不只連到筆記<br>還能連到某一段</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">雙向連結進階</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想引用某一段話<br><span style="color:var(--pur)">只能連整篇筆記</span> 😕</h2>
+  <div class="pain">
+    <div class="card">🔗 點連結，還要再找是哪一段</div>
+    <div class="card">⌨️ 段落連結語法 ^abc123 記不住</div>
+    <div class="card">📋 只好複製貼上，原文改了就不同步</div>
+  </div>
+  <div class="tip">💡 Copy Block Link 讓你<b>右鍵就複製段落連結</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>在段落上按右鍵<br><span style="color:var(--pur)">連結就複製好</span></h2>
+  <div class="ed"><div class="hlb">習慣是複利，每天進步 1%，一年後會強大 37 倍。</div></div>
+  <div class="menu"><div>📋 複製</div><div class="on">🔗 Copy block link</div><div>🧩 Copy block embed</div></div>
+  <div class="tip">✨ 外掛自動幫這段加上<b>專屬 ID</b>，<br>連結直接進剪貼簿，貼到哪都能用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Link -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>點連結<br><span style="color:var(--pur)">直接跳到那一段</span></h2>
+  <div class="lbl" style="color:var(--sub)">📋 貼上的連結</div>
+  <div class="code"><span class="kk">[[</span>原子習慣<span class="y">#^a1b2c3</span><span class="kk">]]</span></div>
+  <div class="lbl" style="color:var(--pur);margin-top:22px">📝 在其他筆記裡看起來像這樣</div>
+  <div class="ed">今天的反思，呼應 <span class="lnk">原子習慣 › 習慣是複利</span>，我想從小事開始。</div>
+  <div class="tip">💡 點一下就<b>跳到原文那一段</b>，不用再從頭找</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Embed -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>嵌入段落<br><span style="color:var(--pur)">原文改了也同步</span></h2>
+  <div class="code"><span class="kk">![[</span>原子習慣<span class="y">#^a1b2c3</span><span class="kk">]]</span></div>
+  <div class="arrow">↓</div>
+  <div class="ed">📔 本週回顧
+    <div class="emb"><small>📖 來自：原子習慣</small>習慣是複利，每天進步 1%，一年後會強大 37 倍。</div>
+  </div>
+  <div class="tip">✨ 前面多一個 <b>!</b> 就變成嵌入，<br>原文修改，這裡<b>自動跟著更新</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Heading + uses -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>標題也能複製<br><span style="color:var(--pur)">怎麼用都方便</span></h2>
+  <div class="vs">
+    <div class="card"><span class="k">🔗 段落連結</span><code>[[筆記#^id]]</code></div>
+    <div class="card"><span class="k">🧩 段落嵌入</span><code>![[筆記#^id]]</code></div>
+    <div class="card"><span class="k">📑 標題連結</span><code>[[筆記#標題]]</code></div>
+  </div>
+  <div class="uses" style="margin-top:20px">
+    <div class="card"><div class="e">📚</div><b>讀書筆記</b><small>引用金句</small></div>
+    <div class="card"><div class="e">📝</div><b>週回顧</b><small>嵌入每天重點</small></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">複製段落連結</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Copy Block Link</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>在想引用的段落上<b>按右鍵</b></p></div>
+    <div class="card"><div class="num">3</div><p>選 Copy block link，貼到別的筆記 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 段落後面會多一串 <b>^a1b2c3</b>，<br>那是段落的身分證，<b>不要刪掉</b>連結才不會壞</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">連結精準到段落<br>知識串得更緊 🔗</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Remember Cursor Position<br>打開筆記回到上次位置 📍</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常引用什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
