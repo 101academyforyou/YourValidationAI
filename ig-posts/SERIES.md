@@ -131,7 +131,8 @@
 | #127 | Annotator | PDF、網頁直接畫重點 | ✅ 完成 |
 | #128 | Excel to Markdown Table | 貼上 Excel 自動變表格 | ✅ 完成 |
 | #129 | File Color | 資料夾、檔案上色 | ✅ 完成 |
-| #130 | Better Command Palette | 指令面板升級版 | 待製作 |
+| #130 | Better Command Palette | 指令面板升級版 | ✅ 完成 |
+| #131 | Tasks Calendar | 待辦排進行事曆 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
