@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.ls{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.14);padding:22px 28px;font-size:38px;line-height:1.95;color:var(--ink)}
+.ls.ok{border:3px solid var(--pur2)}
+.ls a{color:#5b2fd6;text-decoration:underline;text-underline-offset:6px}
+.fi{display:inline-flex;width:42px;height:42px;border-radius:9px;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:900;font-family:'JetBrains Mono',monospace;vertical-align:-6px;margin-right:12px}
+.c1{background:#fa5252}.c2{background:#495057}.c3{background:#2b2540}.c4{background:#4dabf7}.c5{background:#40c057}.c6{background:#fd7e14}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:8px 0;font-weight:700}
+.opt{display:flex;flex-direction:column;gap:16px}
+.opt .card{padding:30px 34px}
+.opt h4{font-size:40px;color:var(--ink);margin-bottom:10px}
+.opt p{font-size:37px;color:var(--ink)}
+.opt small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #148</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Link Favicons</span><br>連結自動加<br><span class="hl">網站圖示</span> 🌐</h1>
+  <p style="margin-top:40px;font-size:44px">一眼看出<br>連結來自哪個網站</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛存網址必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記裡的連結<br><span style="color:var(--pur)">長得都一樣</span> 😑</h2>
+  <div class="pain">
+    <div class="card">🔗 分不出是影片、文章還是文件</div>
+    <div class="card">🔍 資源清單一長，找連結很慢</div>
+    <div class="card">😶 一整排藍色字，看起來好單調</div>
+  </div>
+  <div class="tip">💡 Link Favicons 幫連結<b>自動加上網站圖示</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>裝好就生效<br><span style="color:var(--pur)">不用改任何連結</span></h2>
+  <div class="lbl" style="color:var(--sub)">😑 原本</div>
+  <div class="ls"><a>番茄工作法教學影片</a><br><a>維基百科：番茄工作法</a><br><a>課程講義（線上文件）</a></div>
+  <div class="arrow">↓</div>
+  <div class="lbl" style="color:var(--pur)">😍 裝了之後</div>
+  <div class="ls ok"><span class="fi c1">▶</span><a>番茄工作法教學影片</a><br><span class="fi c2">W</span><a>維基百科：番茄工作法</a><br><span class="fi c4">D</span><a>課程講義（線上文件）</a></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 List -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>資源清單<br><span style="color:var(--pur)">一眼就分辨</span></h2>
+  <div class="ls ok" style="line-height:2.1">
+    <b style="font-size:36px">📚 Obsidian 學習資源</b><br>
+    <span class="fi c3">G</span><a>外掛原始碼</a><br>
+    <span class="fi c1">▶</span><a>新手入門影片</a><br>
+    <span class="fi c6">B</span><a>部落格教學文章</a><br>
+    <span class="fi c5">F</span><a>官方論壇討論串</a>
+  </div>
+  <div class="tip">💡 看到圖示就知道<b>點下去會開到哪</b>，<br>找連結快很多</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Options -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>圖示位置和來源<br><span style="color:var(--pur)">可以調整</span></h2>
+  <div class="opt">
+    <div class="card"><h4>📍 放前面或後面</h4><p><span class="fi c1">▶</span><a style="color:#5b2fd6;text-decoration:underline">教學影片</a>　或　<a style="color:#5b2fd6;text-decoration:underline">教學影片</a> <span class="fi c1" style="margin:0 0 0 10px">▶</span></p></div>
+    <div class="card"><h4>🔄 換圖示來源</h4><p>抓不到圖示時，換一個來源試試</p><small>外掛設定裡有好幾個來源可選</small></div>
+  </div>
+  <div class="tip">✨ 照自己喜歡的樣子調，<b>筆記更好讀</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>連結多的筆記<br><span style="color:var(--pur)">最有用</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>學習資源</b><small>影片、文章分清楚</small></div>
+    <div class="card"><div class="e">🔖</div><b>書籤收藏</b><small>好網站存起來</small></div>
+    <div class="card"><div class="e">🎓</div><b>課程連結</b><small>講義、表單、影片</small></div>
+    <div class="card"><div class="e">📝</div><b>參考資料</b><small>寫報告的來源</small></div>
+  </div>
+  <div class="tip">💡 貼網址自動抓標題用 <b>#22 Auto Link Title</b>；<br>想變成預覽卡片用 <b>#104 Link Embed</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>2 步驟<br><span style="color:var(--pur)">連結變好認</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Link Favicons</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開有網址的筆記，圖示自動出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 圖示要<b>連網</b>才抓得到，網站網域會送到<br>圖示服務查詢；只對外部網址有效</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">連結長得不一樣<br>找起來更快 🌐</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Image Inserter<br>免費圖庫一鍵插圖 🖼️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常存哪個網站</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
