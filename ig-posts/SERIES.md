@@ -72,7 +72,8 @@
 | #68 | Custom File Explorer Sorting | 資料夾自訂排序 | ✅ 完成 |
 | #69 | Better Export PDF | 筆記匯出漂亮 PDF | ✅ 完成 |
 | #70 | Highlightr | 彩色螢光筆畫重點 | ✅ 完成 |
-| #71 | Emoji Toolbar | 表情符號一鍵插入 | 待製作 |
+| #71 | Emoji Toolbar | 表情符號一鍵插入 | ✅ 完成 |
+| #72 | Longform | 長篇寫作好管理 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
