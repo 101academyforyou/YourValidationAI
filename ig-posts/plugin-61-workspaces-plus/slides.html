@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.ws{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.wcard{background:#fff;border-radius:20px;box-shadow:0 10px 26px rgba(124,77,255,.14);overflow:hidden}
+.wcard .lay{height:150px;display:flex;gap:6px;padding:10px;background:#f6f2ff}
+.wcard .lay i{display:block;border-radius:8px;background:#fff;border:2px solid #e3d8ff}
+.wcard p{font-size:26px;font-weight:700;color:var(--ink);padding:12px 16px 4px}
+.wcard small{display:block;font-size:21px;color:var(--sub);padding:0 16px 14px}
+.wcard.on{outline:4px solid var(--pur)}
+.sb{display:flex;justify-content:flex-end;align-items:center;gap:16px;background:#3b3550;color:#e8e2ff;border-radius:16px;padding:14px 22px;font-size:26px}
+.sb b{background:var(--pur);color:#fff;border-radius:10px;padding:4px 14px}
+.menu{background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(42,33,64,.22);border:2px solid #e3d8ff;padding:8px;width:520px;margin:0 0 14px auto}
+.menu div{font-size:27px;padding:14px 20px;border-radius:12px;color:var(--ink)}
+.menu div.on{background:var(--pur);color:#fff;font-weight:700}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.vs{display:flex;flex-direction:column;gap:20px}
+.vs .card{padding:28px 34px}
+.vs .h{font-size:28px;font-weight:900;margin-bottom:10px}
+.vs .r{font-size:30px;color:var(--ink);line-height:1.6}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #61</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Workspaces Plus</span><br>一鍵切換<br><span class="hl">工作版面</span> 🪟</h1>
+  <p style="margin-top:40px;font-size:44px">寫作、讀書、規劃<br>各有一套畫面配置</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">多工切換神器</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>每次換工作<br><span style="color:var(--pur)">都要重新排畫面</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🪟 寫作要大畫面，讀書要左右分割</div>
+    <div class="card">🔁 每次切換都要重新開分頁、拉側邊欄</div>
+    <div class="card">⏳ 光排版面就花掉好幾分鐘</div>
+  </div>
+  <div class="tip">💡 Workspaces Plus 把版面<b>存起來，一鍵切換</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>不同任務<br><span style="color:var(--pur)">不同版面</span></h2>
+  <div class="ws">
+    <div class="wcard on"><div class="lay"><i style="flex:1"></i></div><p>✍️ 寫作模式</p><small>單一大畫面，專心寫</small></div>
+    <div class="wcard"><div class="lay"><i style="flex:1"></i><i style="flex:1"></i></div><p>📚 讀書模式</p><small>左邊 PDF、右邊筆記</small></div>
+    <div class="wcard"><div class="lay"><i style="width:28%"></i><i style="flex:1"></i><i style="width:28%"></i></div><p>🗂️ 規劃模式</p><small>行事曆＋待辦＋看板</small></div>
+    <div class="wcard"><div class="lay"><i style="flex:1"></i><div style="flex:1;display:flex;flex-direction:column;gap:6px"><i style="flex:1"></i><i style="flex:1"></i></div></div><p>🎬 影片筆記</p><small>影片＋筆記＋大綱</small></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Status bar -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>狀態列點一下<br><span style="color:var(--pur)">馬上換版面</span></h2>
+  <div class="menu">
+    <div>✍️ 寫作模式</div>
+    <div class="on">📚 讀書模式</div>
+    <div>🗂️ 規劃模式</div>
+    <div>➕ 儲存目前版面</div>
+  </div>
+  <div class="sb">🪟 目前版面：<b>讀書模式 ▴</b></div>
+  <div class="tip">✨ 右下角永遠看得到<b>目前用哪個版面</b>，<br>點一下就能切換，不用再找選單</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Save -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>排好一次<br><span style="color:var(--pur)">之後一鍵還原</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--pur)">① 排好你喜歡的畫面</div><div class="r">開好分頁、調好側邊欄、左右分割</div></div>
+    <div class="arrow">↓</div>
+    <div class="card"><div class="h" style="color:var(--pur)">② 存成一個版面</div><div class="r">取個名字，例如「讀書模式」</div></div>
+    <div class="arrow">↓</div>
+    <div class="card"><div class="h" style="color:var(--pur)">③ 下次一鍵叫出來</div><div class="r">所有分頁和位置都回來了</div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">常見問題</span>
+  <h2>內建「工作區」<br><span style="color:var(--pur)">跟外掛差在哪？</span></h2>
+  <div class="vs">
+    <div class="card"><div class="h" style="color:var(--sub)">🧩 內建工作區（Workspaces）</div><div class="r">核心外掛，能存版面，但切換要從選單找</div></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><div class="h" style="color:var(--pur)">🪟 Workspaces Plus</div><div class="r">加上<b>狀態列快速切換</b>，換版面更順手</div></div>
+  </div>
+  <div class="tip">💡 先開內建「工作區」，覺得切換麻煩<b>再裝 Plus</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">存好你的版面</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>設定 → 核心外掛 → 開啟 <b>工作區</b></p></div>
+    <div class="card"><div class="num">2</div><p>社群外掛搜尋 <b>Workspaces Plus</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">3</div><p>排好畫面，點狀態列<b>儲存版面</b></p></div>
+    <div class="card"><div class="num">4</div><p>之後點狀態列，一鍵切換 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#18 PDF++</b> 做讀書模式、<br><b>#51 Media Extended</b> 做影片筆記模式</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">換個任務<br>換個版面 🪟</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Make.md<br>讓 Obsidian 像 Notion 一樣好用 ✨</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你需要幾種版面</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

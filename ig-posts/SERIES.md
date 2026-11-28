@@ -62,7 +62,8 @@
 | #58 | Hider | 隱藏介面，畫面更清爽 | ✅ 完成 |
 | #59 | Minimal Theme Settings | Minimal 主題微調 | ✅ 完成 |
 | #60 | Tab Switcher | 分頁切換更順手 | ✅ 完成 |
-| #61 | Workspaces Plus | 一鍵切換工作版面 | 待製作 |
+| #61 | Workspaces Plus | 一鍵切換工作版面 | ✅ 完成 |
+| #62 | Make.md | 讓 Obsidian 像 Notion | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
