@@ -57,7 +57,8 @@
 | #53 | Supercharged Links | 連結自動上色 | ✅ 完成 |
 | #54 | Metadata Menu | 屬性管理更輕鬆 | ✅ 完成 |
 | #55 | Bases（官方核心功能） | 內建筆記資料庫 | ✅ 完成 |
-| #56 | QuickAdd | 一鍵快速新增筆記 | 待製作 |
+| #56 | QuickAdd | 一鍵快速新增筆記 | ✅ 完成 |
+| #57 | Thino | 像發動態一樣記筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

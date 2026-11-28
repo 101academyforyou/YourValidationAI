@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.pal{background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(42,33,64,.2);border:2px solid #e3d8ff;overflow:hidden}
+.pal .q{padding:18px 24px;border-bottom:2px solid #f3efff;font-size:30px;color:var(--ink)}
+.pal .q::after{content:"|";color:var(--pur)}
+.pal .it{display:flex;align-items:center;gap:16px;padding:16px 24px;font-size:28px;color:var(--ink)}
+.pal .it.on{background:var(--pur);color:#fff}
+.pal .it small{margin-left:auto;font-size:22px;opacity:.7}
+.types{display:flex;flex-direction:column;gap:16px}
+.types .card{display:flex;align-items:center;gap:20px;padding:24px 30px}
+.types .e{font-size:46px;flex:none}
+.types b{display:block;font-size:31px;color:var(--ink)}
+.types small{display:block;font-size:25px;color:var(--sub)}
+.modal{background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(42,33,64,.2);border:3px solid #e3d8ff;padding:26px 30px}
+.modal .t{font-size:28px;font-weight:700;color:var(--ink);margin-bottom:14px}
+.modal .in{border:3px solid var(--pur2);border-radius:14px;padding:14px 20px;font-size:30px}
+.modal .in::after{content:"|";color:var(--pur)}
+.code{font-size:28px;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .h{color:#ffd479}.code .c{color:#7f7699}
+.arrow{font-size:48px;text-align:center;color:var(--pur);margin:8px 0}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.macro{display:flex;flex-direction:column;gap:0}
+.macro .card{display:flex;align-items:center;gap:20px;padding:22px 30px;font-size:30px;color:var(--ink)}
+.macro .n{width:50px;height:50px;border-radius:50%;background:#efe8ff;color:var(--pur);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.macro .ar{text-align:center;font-size:36px;color:var(--pur);line-height:1.1}
+.trigger{background:var(--pur);color:#fff;border-radius:22px;padding:22px 30px;font-size:34px;font-weight:900;text-align:center;margin-bottom:12px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #56</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">QuickAdd</span><br>一鍵<br><span class="hl">快速新增筆記</span> ⚡</h1>
+  <p style="margin-top:40px;font-size:44px">靈感一來<br>3 秒就記下來</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">效率玩家最愛</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想記一個靈感<br><span style="color:var(--pur)">步驟多到忘光</span> 💨</h2>
+  <div class="pain">
+    <div class="card">📁 找資料夾 → 新增筆記 → 取名 → 套範本</div>
+    <div class="card">✍️ 弄完了，剛剛想到什麼也忘了</div>
+    <div class="card">📥 想把一句話加到某篇筆記，要先打開它</div>
+  </div>
+  <div class="tip">💡 QuickAdd 把這些步驟<b>壓成一個按鍵</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 What -->
+<section class="s mid">
+  <span class="step">它長這樣</span>
+  <h2>按一下<br><span style="color:var(--pur)">選一個動作</span></h2>
+  <div class="pal">
+    <div class="q">⚡ QuickAdd</div>
+    <div class="it on">💡 新增靈感<small>Capture</small></div>
+    <div class="it">📚 新增讀書筆記<small>Template</small></div>
+    <div class="it">🗣️ 新增會議紀錄<small>Template</small></div>
+    <div class="it">✍️ 寫今日日記<small>Macro</small></div>
+  </div>
+  <div class="tip">✨ 把常做的事設成選項，<b>一個指令全部叫出來</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Capture -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最常用 · Capture</span>
+  <h2>不打開筆記<br><span style="color:var(--pur)">直接把想法塞進去</span></h2>
+  <div class="modal"><div class="t">💡 今天的靈感是？</div><div class="in">做一篇「外掛總整理」貼文</div></div>
+  <div class="arrow">↓ 自動加到「靈感收集」最下面</div>
+  <div class="code"><span class="h"># 靈感收集</span>
+- 11/27 寫 AI 工作流系列
+- <span class="g">11/28 做一篇「外掛總整理」貼文</span></div>
+  <div class="tip">✨ 連日期都<b>自動幫你加上</b>，不用離開目前的筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Template -->
+<section class="s mid">
+  <span class="step">功能 02 · Template</span>
+  <h2>一鍵建立<br><span style="color:var(--pur)">套好範本的新筆記</span></h2>
+  <div class="modal"><div class="t">📚 書名是？</div><div class="in">原子習慣</div></div>
+  <div class="arrow">↓</div>
+  <div class="code"><span class="c">📁 讀書筆記 / 原子習慣.md</span>
+<span class="h">## 📌 為什麼想讀</span>
+<span class="h">## ✨ 最有感的 3 句話</span>
+<span class="h">## 🎯 我要怎麼應用</span></div>
+  <div class="tip">💡 自動放進<b>指定資料夾</b>、套用<b>指定範本</b>，<br>可以搭配 <b>#04 Templater</b> 的範本</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Macro -->
+<section class="s mid">
+  <span class="step">功能 03 · Macro 進階</span>
+  <h2>巨集：一個按鍵<br><span style="color:var(--pur)">連做好幾件事</span></h2>
+  <div class="trigger">⚡ 按一下「開始工作」</div>
+  <div class="macro">
+    <div class="card"><div class="n">1</div>打開今天的日記</div>
+    <div class="ar">↓</div>
+    <div class="card"><div class="n">2</div>記下開始工作的時間</div>
+    <div class="ar">↓</div>
+    <div class="card"><div class="n">3</div>打開今天的待辦清單</div>
+  </div>
+  <div class="tip">💡 每天重複的流程串起來，<b>一鍵開工</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">做出第一個快捷動作</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>QuickAdd</b><small>作者 Christian B. B. Houmann → 安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定裡新增動作，選 <b>Capture</b><small>取名「新增靈感」</small></p></div>
+    <div class="card"><div class="num">3</div><p>指定要加到哪篇筆記，按 <b>⚡</b> 加到指令清單</p></div>
+    <div class="card"><div class="num">4</div><p>幫它設一組快捷鍵，隨時一鍵記錄 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 先從一個 <b>Capture</b> 開始，用順了再慢慢加</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">靈感來得快<br>也要記得快 ⚡</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Thino<br>像發動態一樣記筆記 💬</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常記什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
