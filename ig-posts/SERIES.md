@@ -51,7 +51,8 @@
 | #47 | Obsidian Git | 筆記自動備份 | ✅ 完成 |
 | #48 | Advanced Canvas | 白板功能再升級 | ✅ 完成 |
 | #49 | Charts | 筆記裡畫圖表 | ✅ 完成 |
-| #50 | Admonition | 彩色提示框 | 待製作 |
+| #50 | Admonition | 彩色提示框 | ✅ 完成 |
+| #51 | Media Extended | 影片筆記一邊看一邊記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
