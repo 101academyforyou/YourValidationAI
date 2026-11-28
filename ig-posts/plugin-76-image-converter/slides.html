@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.vs{display:flex;gap:18px;align-items:stretch}
+.vs .card{flex:1;padding:28px 26px;text-align:center}
+.vs .img{height:170px;border-radius:16px;background:linear-gradient(135deg,#ffd8a8,#ff8787 60%,#7c4dff);margin-bottom:16px;position:relative}
+.vs .img::after{content:"🏔️";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:70px}
+.vs .fn{font-family:'JetBrains Mono',monospace;font-size:22px;color:var(--ink);word-break:break-all}
+.vs .sz{font-size:56px;font-weight:900;margin-top:10px}
+.vs .ty{font-size:24px;color:var(--sub)}
+.save{display:flex;align-items:center;justify-content:center;gap:14px;background:#d3f9d8;border-radius:18px;padding:18px;margin-top:20px;font-size:32px;font-weight:900;color:#2b8a3e}
+.flow{display:flex;align-items:center;gap:14px}
+.flow .box{flex:1;background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:22px;text-align:center}
+.flow .box .e{font-size:54px}
+.flow .box b{display:block;font-size:27px;color:var(--ink);margin-top:6px}
+.flow .box small{display:block;font-size:22px;color:var(--sub);margin-top:4px}
+.flow .ar{font-size:42px;color:var(--pur);flex:none}
+.set{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px 30px;margin-top:22px}
+.set .row{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:2px solid #f6f2ff;font-size:28px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set .v{font-family:'JetBrains Mono',monospace;font-size:23px;color:var(--pur);background:#efe8ff;border-radius:10px;padding:4px 14px}
+.ren{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px}
+.ren .r{font-family:'JetBrains Mono',monospace;font-size:24px;padding:10px 0;color:var(--ink);font-variant-ligatures:none}
+.ren .old{color:#c92a2a;text-decoration:line-through}
+.ren .new{color:#2b8a3e;font-weight:700}
+.ren .ar{color:var(--pur);text-align:center;font-size:32px}
+.code{font-size:27px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0;margin-top:20px}
+.code .k{color:#c3a6ff}.code .g{color:#8ce99a}.code .c{color:#7f7699}
+.ways{display:flex;flex-direction:column;gap:16px}
+.ways .card{display:flex;align-items:center;gap:20px;padding:22px 30px}
+.ways .e{font-size:42px;flex:none}
+.ways b{display:block;font-size:29px;color:var(--ink)}
+.ways small{display:block;font-size:24px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #76</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Image Converter</span><br>圖片自動<br><span class="hl">壓縮轉檔</span> 🖼️</h1>
+  <p style="margin-top:36px;font-size:44px">貼上圖片就變小<br>筆記庫不再越來越肥</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">截圖狂必裝</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>圖片越貼越多<br><span style="color:var(--pur)">筆記庫越來越大</span> 😱</h2>
+  <div class="pain">
+    <div class="card">📸 一張截圖就好幾 MB</div>
+    <div class="card">☁️ 同步變好慢，雲端空間不夠</div>
+    <div class="card">🏷️ 檔名全是 Pasted image 2026…</div>
+  </div>
+  <div class="tip">💡 Image Converter 在貼上的瞬間<b>自動壓縮</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>一樣清楚<br><span style="color:var(--pur)">檔案小很多</span></h2>
+  <div class="vs">
+    <div class="card"><div class="lbl" style="color:var(--sub);margin:0 0 12px">😱 原本</div><div class="img"></div><div class="fn">Pasted image 20261208.png</div><div class="sz" style="color:#e03131">4.2 MB</div><div class="ty">PNG 原檔</div></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><div class="lbl" style="color:var(--pur);margin:0 0 12px">😍 轉檔後</div><div class="img"></div><div class="fn">讀書筆記-01.webp</div><div class="sz" style="color:#2b8a3e">380 KB</div><div class="ty">WEBP 壓縮</div></div>
+  </div>
+  <div class="save">📉 省下約 90% 空間</div>
+  <div class="tip" style="margin-top:20px">💡 WEBP 是網頁常用的格式，<b>畫質幾乎看不出差別</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Auto convert -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最省事</span>
+  <h2>貼上、拖進來<br><span style="color:var(--pur)">自動壓縮轉檔</span></h2>
+  <div class="flow">
+    <div class="box"><div class="e">📋</div><b>貼上截圖</b><small>Ctrl + V</small></div>
+    <div class="ar">→</div>
+    <div class="box"><div class="e">⚙️</div><b>自動處理</b><small>轉檔 + 壓縮</small></div>
+    <div class="ar">→</div>
+    <div class="box"><div class="e">✅</div><b>放進筆記</b><small>小檔案</small></div>
+  </div>
+  <div class="set">
+    <div class="row">輸出格式<span class="v">WEBP</span></div>
+    <div class="row">壓縮品質<span class="v">80%</span></div>
+    <div class="row">最大寬度<span class="v">1600 px</span></div>
+  </div>
+  <div class="tip">💡 什麼都不用按，<b>設定一次就自動套用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Rename -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自動改檔名<br><span style="color:var(--pur)">自動放對資料夾</span></h2>
+  <div class="ren">
+    <div class="r old">Pasted image 20261208153012.png</div>
+    <div class="ar">↓</div>
+    <div class="r new">附件/讀書筆記/原子習慣-01.webp</div>
+  </div>
+  <div class="code"><span class="c">檔名規則</span>
+<span class="k">{筆記名稱}</span>-<span class="g">{編號}</span></div>
+  <div class="tip">✨ 照筆記名稱、日期自動命名，<br>還能<b>依筆記放到不同資料夾</b>，附件整整齊齊</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 More -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>還能直接<br><span style="color:var(--pur)">編輯圖片</span></h2>
+  <div class="ways">
+    <div class="card"><span class="e">↔️</span><div><b>拖曳調整大小</b><small>在筆記裡直接拉圖片邊緣</small></div></div>
+    <div class="card"><span class="e">✂️</span><div><b>裁切、旋轉</b><small>右鍵選單就能處理</small></div></div>
+    <div class="card"><span class="e">🖍️</span><div><b>畫重點標註</b><small>截圖上畫圈、加箭頭</small></div></div>
+    <div class="card"><span class="e">📦</span><div><b>批次處理舊圖</b><small>整個資料夾一次壓縮</small></div></div>
+  </div>
+  <div class="tip">✨ 不用再開修圖軟體，<b>在 Obsidian 裡就搞定</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">圖片自動變小</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Image Converter</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選格式和品質<small>推薦 WEBP、品質 80%</small></p></div>
+    <div class="card"><div class="num">3</div><p>設定檔名規則和存放資料夾</p></div>
+    <div class="card"><div class="num">4</div><p>貼上一張截圖，看看檔案大小 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 有裝 <b>#33 Paste Image Rename</b> 的話，<br>改名功能二選一，避免互相打架</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">圖片照貼<br>空間不再爆 🖼️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Tracker<br>習慣追蹤變圖表 📈</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的筆記庫多大</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

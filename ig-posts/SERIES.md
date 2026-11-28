@@ -77,7 +77,8 @@
 | #73 | Pomodoro Timer | 番茄鐘專注計時 | ✅ 完成 |
 | #74 | Full Calendar | 行事曆排程看得到 | ✅ 完成 |
 | #75 | Map View | 把筆記放上地圖 | ✅ 完成 |
-| #76 | Image Converter | 圖片自動壓縮轉檔 | 待製作 |
+| #76 | Image Converter | 圖片自動壓縮轉檔 | ✅ 完成 |
+| #77 | Tracker | 習慣追蹤變圖表 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
