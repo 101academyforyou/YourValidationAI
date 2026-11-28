@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.exp{background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:14px 18px}
+.exp .r{display:flex;align-items:center;gap:12px;font-size:28px;color:var(--ink);padding:11px 12px;border-radius:12px}
+.exp .r.l2{padding-left:46px;font-size:26px;color:#4b4462}
+.exp .r .c{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--pur);background:#efe8ff;border-radius:999px;padding:2px 12px;min-width:44px;text-align:center}
+.exp .r .c.big{background:var(--pur);color:#fff}
+.exp .r .c.zero{background:#f1f0f4;color:#a9a3bd}
+.exp.dull .r .c{display:none}
+.set{background:#fff;border-radius:26px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:12px 30px}
+.set .row{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid #f6f2ff;font-size:28px;color:var(--ink)}
+.set .row:last-child{border-bottom:0}
+.set small{display:block;font-size:22px;color:var(--sub)}
+.sw{width:80px;height:44px;border-radius:999px;background:var(--pur);position:relative;flex:none}
+.sw::after{content:"";position:absolute;right:5px;top:5px;width:34px;height:34px;border-radius:50%;background:#fff}
+.sw.off{background:#ddd8ea}.sw.off::after{right:auto;left:5px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #67</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">File Explorer Note Count</span><br>資料夾筆記數<br><span class="hl">一眼看</span> 🔢</h1>
+  <p style="margin-top:36px;font-size:44px">每個資料夾有幾篇<br>不用點開就知道</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">小外掛大方便</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>資料夾裡有幾篇？<br><span style="color:var(--pur)">要點開才知道</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">📂 每個資料夾都要點開數</div>
+    <div class="card">🗑️ 不知道哪些資料夾是空的、可以刪</div>
+    <div class="card">📈 看不出哪個主題寫最多</div>
+  </div>
+  <div class="tip">💡 這個外掛在資料夾旁邊<b>直接顯示筆記數</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>資料夾旁邊<br><span style="color:var(--pur)">多了一個數字</span></h2>
+  <div style="display:flex;gap:18px">
+    <div style="flex:1"><div class="lbl" style="color:var(--sub)">😐 原本</div>
+      <div class="exp dull"><div class="r">📁 日記</div><div class="r">📁 讀書筆記</div><div class="r">📁 工作專案</div><div class="r">📁 靈感收集</div><div class="r">📁 舊資料</div></div></div>
+    <div style="flex:1"><div class="lbl" style="color:var(--pur)">😍 裝了外掛</div>
+      <div class="exp"><div class="r">📁 日記<span class="c big">186</span></div><div class="r">📁 讀書筆記<span class="c">42</span></div><div class="r">📁 工作專案<span class="c">27</span></div><div class="r">📁 靈感收集<span class="c">15</span></div><div class="r">📁 舊資料<span class="c zero">0</span></div></div></div>
+  </div>
+  <div class="tip">✨ 哪個資料夾最多、哪個是空的，<b>一眼就知道</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Nested -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>子資料夾<br><span style="color:var(--pur)">也算得清清楚楚</span></h2>
+  <div class="exp">
+    <div class="r">📁 讀書筆記<span class="c big">42</span></div>
+    <div class="r l2">📂 自我成長<span class="c">18</span></div>
+    <div class="r l2">📂 商業<span class="c">14</span></div>
+    <div class="r l2">📂 小說<span class="c">10</span></div>
+  </div>
+  <div class="tip">💡 上層資料夾會<b>加總底下所有筆記</b>，<br>每個子資料夾也各自顯示數量</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Settings -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>算什麼<br><span style="color:var(--pur)">自己決定</span></h2>
+  <div class="set">
+    <div class="row"><div>只算 Markdown 筆記<small>圖片、PDF 不算進去</small></div><div class="sw"></div></div>
+    <div class="row"><div>包含子資料夾<small>上層加總所有筆記</small></div><div class="sw"></div></div>
+    <div class="row"><div>算所有檔案<small>連附件一起數</small></div><div class="sw off"></div></div>
+  </div>
+  <div class="tip">⚙️ 也能<b>排除特定資料夾</b>，<br>例如附件、範本資料夾不想被算進去</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>數字<br><span style="color:var(--pur)">會告訴你很多事</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📈</div><b>看寫作累積</b><small>日記寫了幾篇</small></div>
+    <div class="card"><div class="e">🗑️</div><b>找空資料夾</b><small>整理時順手刪</small></div>
+    <div class="card"><div class="e">⚖️</div><b>看主題分佈</b><small>哪類寫最多</small></div>
+    <div class="card"><div class="e">🎯</div><b>設定小目標</b><small>今年讀書 50 篇</small></div>
+  </div>
+  <div class="tip">💡 看著數字一天天變多，<b>寫筆記更有動力</b> 💪</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>2 步驟<br><span style="color:var(--pur)">馬上就有數字</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>File Explorer Note Count</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>看看側邊欄，每個資料夾旁邊都有數字了 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:24px;font-size:30px">💡 不用任何設定，裝好就能用；<br>搭配 <b>#07 Iconize</b>，側邊欄又漂亮又好讀</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">看見累積<br>就有動力繼續寫 🔢</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Custom File Explorer Sorting<br>資料夾想怎麼排就怎麼排 ↕️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你寫了幾篇筆記</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
