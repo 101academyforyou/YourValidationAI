@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.doc{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:20px 26px}
+.doc .h1{font-size:36px;font-weight:900;color:var(--ink);margin:8px 0}
+.doc .h2{font-size:32px;font-weight:700;color:var(--ink);margin:6px 0 6px 30px}
+.doc .h3{font-size:25px;font-weight:700;color:#4b4462;margin:4px 0 4px 60px}
+.doc .n{color:var(--pur);font-family:'JetBrains Mono',monospace;margin-right:8px}
+.doc .new{background:#d3f9d8;border-radius:8px;padding:2px 8px}
+.doc .bad{color:#c92a2a}
+.vs{display:flex;gap:16px}
+.vs>div{flex:1}
+.code{font-size:28px;line-height:1.7;padding:20px 28px;white-space:pre;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.styles{display:flex;flex-direction:column;gap:14px}
+.styles .card{display:flex;align-items:center;gap:20px;padding:20px 28px}
+.styles .k{flex:0 0 220px;font-family:'JetBrains Mono',monospace;font-size:30px;color:var(--pur);font-weight:700}
+.styles .d{font-size:27px;color:var(--sub)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:26px;text-align:center}
+.uses .e{font-size:50px}
+.uses b{display:block;font-size:29px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:24px;color:var(--sub);margin-top:4px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #133</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Number Headings</span><br>標題<br><span class="hl">自動編號</span> 🔢</h1>
+  <p style="margin-top:36px;font-size:44px">1、1.1、1.1.1<br>新增刪除自動重排</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫報告必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>標題手動編號<br><span style="color:var(--pur)">改一個全部亂</span> 😵</h2>
+  <div class="pain">
+    <div class="card">✍️ 中間插一段，後面編號全要改</div>
+    <div class="card">🔢 刪掉一節，數字跳號沒發現</div>
+    <div class="card">📑 報告、講義，章節一多超難管</div>
+  </div>
+  <div class="tip">💡 Number Headings 幫標題<b>自動編號、自動重排</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>多層標題<br><span style="color:var(--pur)">編號整整齊齊</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😵 手動編號</div>
+      <div class="doc"><div class="h1">1 前言</div><div class="h1">2 方法</div><div class="h2">2.1 收集</div><div class="h2 bad">2.3 整理 ⚠️</div><div class="h1 bad">3 結論</div><div class="h1 bad">3 附錄 ⚠️</div></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 自動編號</div>
+      <div class="doc"><div class="h1"><span class="n">1</span>前言</div><div class="h1"><span class="n">2</span>方法</div><div class="h2"><span class="n">2.1</span>收集</div><div class="h2"><span class="n">2.2</span>整理</div><div class="h1"><span class="n">3</span>結論</div><div class="h1"><span class="n">4</span>附錄</div></div></div>
+  </div>
+  <div class="tip">✨ 跳號、重複<b>通通不會發生</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Auto -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>中間插一段<br><span style="color:var(--pur)">後面自動重排</span></h2>
+  <div class="doc">
+    <div class="h1"><span class="n">1</span>認識 Obsidian</div>
+    <div class="h2"><span class="n">1.1</span>安裝</div>
+    <div class="h2 new"><span class="n">1.2</span>建立 Vault ✨ 剛新增</div>
+    <div class="h2"><span class="n">1.3</span>介面介紹 <span style="font-size:20px;color:var(--sub)">← 原本 1.2</span></div>
+    <div class="h1"><span class="n">2</span>雙向連結</div>
+    <div class="h2"><span class="n">2.1</span>建立連結</div>
+  </div>
+  <div class="tip">💡 新增、刪除、搬移標題，<b>編號自動更新</b>，<br>不用再一個個改數字</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Styles -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>編號樣式<br><span style="color:var(--pur)">自己選</span></h2>
+  <div class="styles">
+    <div class="card"><span class="k">1.1.1</span><span class="d">阿拉伯數字（預設）</span></div>
+    <div class="card"><span class="k">A.1</span><span class="d">第一層用英文字母</span></div>
+    <div class="card"><span class="k">I.1</span><span class="d">第一層用羅馬數字</span></div>
+  </div>
+  <div class="tip">✨ 也能設定<b>從第幾層開始編號</b>，<br>例如 H1 當標題不編、H2 才開始</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Per note -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>每篇筆記<br><span style="color:var(--pur)">可以各自設定</span></h2>
+  <div class="code"><span class="cc">---</span>
+<span class="kk">number headings:</span> <span class="g">auto, first-level 2</span>
+<span class="cc">---</span></div>
+  <div class="uses" style="margin-top:20px">
+    <div class="card"><div class="e">🎓</div><b>報告論文</b><small>章節編號</small></div>
+    <div class="card"><div class="e">📋</div><b>SOP 手冊</b><small>步驟一清二楚</small></div>
+  </div>
+  <div class="tip">💡 寫在屬性裡，<b>只有這篇</b>開啟自動編號，<br>其他筆記不受影響</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">標題自動編號</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Number Headings</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開長筆記，指令面板搜尋<small>Number Headings: Number all headings</small></p></div>
+    <div class="card"><div class="num">3</div><p>標題全部編好號 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 搭配 <b>#117 Automatic Table of Contents</b>，<br>目錄也會帶著編號，超像正式文件</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">編號交給外掛<br>你只管寫內容 🔢</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Word Sprint<br>限時衝刺寫作 ⏱️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫報告用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會幫標題編號嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

@@ -134,7 +134,8 @@
 | #130 | Better Command Palette | 指令面板升級版 | ✅ 完成 |
 | #131 | Tasks Calendar | 待辦排進行事曆 | ✅ 完成 |
 | #132 | Contribution Graph | 寫作打卡熱力圖 | ✅ 完成 |
-| #133 | Number Headings | 標題自動編號 | 待製作 |
+| #133 | Number Headings | 標題自動編號 | ✅ 完成 |
+| #134 | Word Sprint | 限時衝刺寫作 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
