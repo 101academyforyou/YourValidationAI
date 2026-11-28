@@ -82,7 +82,8 @@
 | #78 | Note Toolbar | 筆記上方自訂工具列 | ✅ 完成 |
 | #79 | Zotero Integration | 論文文獻一鍵匯入 | ✅ 完成 |
 | #80 | Latex Suite | 數學公式打超快 | ✅ 完成 |
-| #81 | Code Styler | 程式碼區塊變漂亮 | 待製作 |
+| #81 | Code Styler | 程式碼區塊變漂亮 | ✅ 完成 |
+| #82 | Callout Manager | 提示框自訂顏色圖示 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

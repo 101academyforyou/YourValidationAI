@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.mono{font-family:'JetBrains Mono',monospace;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.plain{background:#f4f2f8;border-radius:10px;padding:18px 22px;font-size:23px;line-height:1.6;color:#4b4462;white-space:pre}
+.cb{border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(40,20,90,.28);background:#1e1b2e}
+.cb .hd{display:flex;align-items:center;gap:12px;background:#2a2640;padding:12px 18px;font-size:22px;color:#cfc6e6}
+.cb .hd .lg{background:#ffd43b;color:#2a2140;font-weight:700;border-radius:6px;padding:2px 10px;font-size:19px}
+.cb .hd .tt{font-weight:700;color:#fff}
+.cb .hd .cp{margin-left:auto;font-size:20px;background:#3a3456;border-radius:8px;padding:4px 12px}
+.cb .bd{padding:14px 0;font-size:23px;line-height:1.75}
+.cb .ln{display:flex;white-space:pre;color:#e6e1f5}
+.cb .ln .n{flex:0 0 58px;text-align:right;padding-right:18px;color:#6f6890}
+.cb .ln.hl{background:rgba(124,77,255,.28);box-shadow:inset 5px 0 0 #a88bff}
+.k{color:#c792ea}.f{color:#82aaff}.st{color:#c3e88d}.c{color:#7f7699}.nm{color:#f78c6c}
+.code{font-size:26px;line-height:1.7;padding:20px 28px;white-space:pre}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.fold{display:flex;align-items:center;gap:12px;background:#2a2640;border-radius:14px;padding:14px 20px;font-size:23px;color:#cfc6e6;margin-top:14px}
+.fold .t{color:#fff;font-weight:700}
+.fold .m{margin-left:auto;color:#a88bff}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.themes .th{border-radius:16px;padding:16px 18px;font-size:21px;line-height:1.6;white-space:pre}
+.themes .nm2{font-family:'Noto Sans TC';font-size:22px;font-weight:700;margin-bottom:6px;display:block;white-space:normal}
+.para{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px;font-size:30px;line-height:1.8;color:var(--ink)}
+.ic{background:#1e1b2e;border-radius:8px;padding:3px 10px;font-size:25px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #81</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Code Styler</span><br>程式碼區塊<br><span class="hl">變漂亮</span> 💻</h1>
+  <p style="margin-top:40px;font-size:44px">行號、標題、重點行<br>像專業編輯器一樣</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">學程式必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>程式碼筆記<br><span style="color:var(--pur)">看起來好陽春</span> 😐</h2>
+  <div class="pain">
+    <div class="card">🔢 沒有行號，講解時說不清第幾行</div>
+    <div class="card">📄 一堆程式碼，看不出是哪個檔案</div>
+    <div class="card">🎯 重要的那幾行，沒辦法標出來</div>
+  </div>
+  <div class="tip">💡 Code Styler 讓程式碼區塊<b>升級成編輯器</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>一樣的程式碼<br><span style="color:var(--pur)">質感差很多</span></h2>
+  <div class="lbl" style="color:var(--sub)">😐 原本</div>
+  <div class="plain mono">def greet(name):
+    msg = f"Hi, {name}!"
+    return msg</div>
+  <div class="lbl" style="color:var(--pur);margin-top:24px">😍 Code Styler</div>
+  <div class="cb mono">
+    <div class="hd"><span class="lg">PY</span><span class="tt">greet.py</span><span class="cp">📋 複製</span></div>
+    <div class="bd">
+      <div class="ln"><span class="n">1</span><span><span class="k">def</span> <span class="f">greet</span>(name):</span></div>
+      <div class="ln hl"><span class="n">2</span><span>    msg = <span class="st">f"Hi, {name}!"</span></span></div>
+      <div class="ln"><span class="n">3</span><span>    <span class="k">return</span> msg</span></div>
+    </div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Title + hl -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>加上標題<br><span style="color:var(--pur)">標出重點行</span></h2>
+  <div class="code mono"><span class="cc">```</span><span class="kk">python</span> <span class="y">title:"greet.py"</span> <span class="g">hl:2</span>
+def greet(name):
+    ...
+<span class="cc">```</span></div>
+  <div style="text-align:center;font-size:40px;color:var(--pur);margin:4px 0">↓</div>
+  <div class="cb mono">
+    <div class="hd"><span class="lg">PY</span><span class="tt">greet.py</span><span class="cp">📋 複製</span></div>
+    <div class="bd">
+      <div class="ln"><span class="n">1</span><span><span class="k">def</span> <span class="f">greet</span>(name):</span></div>
+      <div class="ln hl"><span class="n">2</span><span>    msg = <span class="st">f"Hi, {name}!"</span></span></div>
+    </div>
+  </div>
+  <div class="tip">💡 語言後面加 <b>title</b> 寫檔名、<b>hl</b> 標亮第幾行，<br>講解程式碼時超清楚</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Fold -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>長程式碼<br><span style="color:var(--pur)">可以收起來</span></h2>
+  <div class="fold mono"><span>▶</span><span class="lg" style="background:#ffd43b;color:#2a2140;border-radius:6px;padding:2px 10px;font-size:19px;font-weight:700">PY</span><span class="t">data_cleaning.py</span><span class="m">共 86 行</span></div>
+  <div class="fold mono"><span>▶</span><span style="background:#f7df1e;color:#2a2140;border-radius:6px;padding:2px 10px;font-size:19px;font-weight:700">JS</span><span class="t">app.js</span><span class="m">共 42 行</span></div>
+  <div class="fold mono" style="background:#1e1b2e;outline:3px solid #a88bff"><span>▼</span><span style="background:#e34c26;color:#fff;border-radius:6px;padding:2px 10px;font-size:19px;font-weight:700">HTML</span><span class="t">index.html</span><span class="m">展開中</span></div>
+  <div class="tip">✨ 加上 <b>fold</b>，程式碼預設收合，<br>筆記不會被一大段程式碼佔滿</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Themes + inline -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>換主題配色<br><span style="color:var(--pur)">行內程式碼也上色</span></h2>
+  <div class="themes mono">
+    <div class="th" style="background:#1e1b2e;color:#e6e1f5"><span class="nm2" style="color:#a88bff">🌙 深色</span><span class="k">def</span> <span class="f">hi</span>():</div>
+    <div class="th" style="background:#fafafa;color:#383a42;border:2px solid #eee"><span class="nm2" style="color:#7c4dff">☀️ 淺色</span><span style="color:#a626a4">def</span> <span style="color:#4078f2">hi</span>():</div>
+  </div>
+  <div class="para" style="margin-top:20px">在 Python 裡用 <span class="ic mono"><span class="f">print</span>(<span class="st">"hi"</span>)</span> 就能印出文字</div>
+  <div class="tip">💡 多種配色可選，<b>行內程式碼</b>也能有語法顏色</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">程式碼變漂亮</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Code Styler</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選配色主題<small>開啟行號、複製按鈕</small></p></div>
+    <div class="card"><div class="num">3</div><p>程式碼區塊加上 <b>title</b>、<b>hl</b></p></div>
+    <div class="card"><div class="num">4</div><p>切到閱讀模式欣賞 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 適合<b>程式課筆記、技術文件、AI 提示詞</b>，<br>貼上就有專業質感</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">程式碼筆記<br>也能很好看 💻</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Callout Manager<br>提示框自訂顏色圖示 🎨</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫程式時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在學什麼語言</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
