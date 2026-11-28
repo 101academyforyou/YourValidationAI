@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.pl{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:26px;display:flex;flex-direction:column;align-items:center}
+.pl .cv{width:260px;height:260px;border-radius:20px;background:linear-gradient(135deg,#ffa94d,#f06595 55%,#7c4dff);display:flex;align-items:center;justify-content:center;font-size:110px}
+.pl .t{font-size:36px;font-weight:900;color:var(--ink);margin-top:18px}
+.pl .sh{font-size:28px;color:var(--sub);margin-top:4px}
+.pl .bar{width:100%;height:10px;background:#eee;border-radius:5px;margin-top:22px}
+.pl .bar i{display:block;width:41%;height:100%;background:var(--pur);border-radius:5px}
+.pl .tm{width:100%;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:26px;color:var(--sub);margin-top:8px}
+.pl .ctl{display:flex;gap:40px;align-items:center;font-size:52px;margin-top:10px}
+.pl .ctl .p{width:100px;height:100px;border-radius:50%;background:var(--pur);color:#fff;display:flex;align-items:center;justify-content:center;font-size:44px}
+.pl .sp{font-family:'JetBrains Mono',monospace;font-size:30px;background:#f3efff;color:var(--pur);border-radius:999px;padding:4px 16px;font-weight:700}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 34px;font-size:39px;line-height:1.9;color:var(--ink)}
+.note h4{font-size:40px;margin-bottom:6px}
+.ts{font-family:'JetBrains Mono',monospace;color:var(--pur);font-weight:700;text-decoration:underline;margin-right:10px}
+.new{background:#f3efff;border-radius:10px;padding:0 8px}
+.srch{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:20px}
+.srch .in{border:2px solid var(--pur);border-radius:12px;padding:14px 20px;font-size:38px;color:var(--ink)}
+.srch .r{display:flex;align-items:center;gap:18px;padding:16px 8px;border-bottom:2px solid #f6f2ff}
+.srch .r:last-child{border-bottom:0}
+.srch .r i{flex:0 0 90px;height:90px;border-radius:14px;display:block}
+.srch .r b{display:block;font-size:37px;color:var(--ink)}
+.srch .r small{display:block;font-size:28px;color:var(--sub)}
+.srch .r .add{margin-left:auto;font-size:31px;color:#fff;background:var(--pur);border-radius:10px;padding:8px 18px;font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #145</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">PodNotes</span><br>邊聽 Podcast<br><span class="hl">邊做筆記</span> 🎧</h1>
+  <p style="margin-top:40px;font-size:44px">聽到重點<br>一鍵記下時間點</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">Podcast 迷必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>Podcast 聽很多<br><span style="color:var(--pur)">聽完就忘光</span> 😶</h2>
+  <div class="pain">
+    <div class="card">🔍 想找那句金句，不知道在第幾分</div>
+    <div class="card">📱 手機聽、電腦記，來回切換</div>
+    <div class="card">💭 好觀點沒記下，過幾天就忘</div>
+  </div>
+  <div class="tip">💡 PodNotes 讓你<b>在 Obsidian 裡邊聽邊記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Player -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>Obsidian 裡<br><span style="color:var(--pur)">內建播放器</span></h2>
+  <div class="pl">
+    <div class="cv">🎙️</div>
+    <div class="t">EP42｜如何養成閱讀習慣</div>
+    <div class="sh">閱讀習慣研究室（示意）</div>
+    <div class="bar"><i></i></div>
+    <div class="tm"><span>18:32</span><span>45:10</span></div>
+    <div class="ctl"><span>⏪</span><span class="p">▶</span><span>⏩</span><span class="sp">1.25x</span></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Timestamp -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>一鍵插入<br><span style="color:var(--pur)">時間戳記</span></h2>
+  <div class="note">
+    <h4>🎧 EP42 筆記</h4>
+    <span class="ts">05:10</span>每天讀 10 分鐘就好<br>
+    <span class="ts">12:45</span>書放在看得到的地方<br>
+    <span class="new"><span class="ts">18:32</span>讀完寫一句心得 ✨</span>
+  </div>
+  <div class="tip">💡 聽到重點按快捷鍵，<b>時間點自動插入</b>；<br>之後點時間戳，就跳回那一段重聽</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Search -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>搜尋節目<br><span style="color:var(--pur)">直接訂閱</span></h2>
+  <div class="srch">
+    <div class="in">🔍 閱讀</div>
+    <div class="r"><i style="background:linear-gradient(135deg,#ffa94d,#f06595)"></i><div><b>閱讀習慣研究室</b><small>示意節目・每週二更新</small></div><span class="add">＋訂閱</span></div>
+    <div class="r"><i style="background:linear-gradient(135deg,#63e6be,#4dabf7)"></i><div><b>書頁之間</b><small>示意節目・每週五更新</small></div><span class="add">＋訂閱</span></div>
+  </div>
+  <div class="tip">✨ 也能貼上 <b>RSS 網址</b>訂閱；<br>單集筆記可以自動帶入節目名稱</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>聽過的內容<br><span style="color:var(--pur)">變成你的知識</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>學習型節目</b><small>重點整理</small></div>
+    <div class="card"><div class="e">🗣️</div><b>英文聽力</b><small>記下好句子</small></div>
+    <div class="card"><div class="e">💼</div><b>商業訪談</b><small>收集觀點</small></div>
+    <div class="card"><div class="e">💡</div><b>靈感收集</b><small>金句存起來</small></div>
+  </div>
+  <div class="tip">💡 影片筆記也想這樣記，看 <b>#51 Media Extended</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">邊聽邊記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>PodNotes</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開 PodNotes 面板，搜尋節目訂閱</p></div>
+    <div class="card"><div class="num">3</div><p>播放時用指令插入時間戳 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 幫「插入時間戳」設<b>快捷鍵</b>最順手；<br>收聽需要連網</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">聽到的重點<br>不再溜走 🎧</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Whisper<br>錄音自動轉文字 🎙️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>聽節目用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>推薦一個節目</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
