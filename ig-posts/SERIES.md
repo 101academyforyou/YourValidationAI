@@ -88,7 +88,8 @@
 | #84 | Janitor | 筆記庫大掃除 | ✅ 完成 |
 | #85 | Paste URL into selection | 選字貼網址變連結 | ✅ 完成 |
 | #86 | Quick Switcher++ | 快速切換更強大 | ✅ 完成 |
-| #87 | Text Generator | AI 幫你續寫筆記 | 待製作 |
+| #87 | Text Generator | AI 幫你續寫筆記 | ✅ 完成 |
+| #88 | Smart Random Note | 隨機複習舊筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

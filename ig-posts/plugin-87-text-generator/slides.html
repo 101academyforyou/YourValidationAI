@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:28px;font-weight:900;margin:0 0 10px 6px}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 28px;font-size:28px;line-height:1.75;color:var(--ink)}
+.ed h4{font-size:32px;margin-bottom:8px}
+.gen{background:linear-gradient(90deg,#efe8ff,#f8f5ff);border-radius:8px;padding:2px 6px;color:#5b2fd6}
+.cur{display:inline-block;width:3px;height:32px;background:var(--pur);vertical-align:middle}
+.tpl{display:flex;flex-direction:column;gap:14px}
+.tpl .card{display:flex;align-items:center;gap:20px;padding:20px 28px}
+.tpl .e{font-size:42px;flex:none}
+.tpl b{display:block;font-size:29px;color:var(--ink)}
+.tpl small{display:block;font-size:23px;color:var(--sub)}
+.code{font-size:25px;line-height:1.7;padding:20px 28px;white-space:pre-wrap;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .kk{color:#c3a6ff}.code .cc{color:#7f7699}
+.prov{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.prov .card{padding:22px 24px;text-align:center}
+.prov .e{font-size:44px}
+.prov b{display:block;font-size:27px;color:var(--ink);margin-top:6px}
+.prov small{display:block;font-size:22px;color:var(--sub);margin-top:4px}
+.vs{display:flex;flex-direction:column;gap:14px}
+.vs .card{padding:16px 28px;display:flex;align-items:center;gap:18px}
+.vs .n{flex:0 0 230px;font-size:27px;font-weight:900;color:var(--ink)}
+.vs .d{font-size:25px;color:var(--sub)}
+.steps{display:flex;flex-direction:column;gap:14px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:16px 32px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #87</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Text Generator</span><br>AI 幫你<br><span class="hl">續寫筆記</span> 🤖</h1>
+  <p style="margin-top:36px;font-size:44px">按一下快捷鍵<br>AI 直接寫進筆記裡</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">AI 寫作必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>用 AI 寫東西<br><span style="color:var(--pur)">一直複製貼上</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🔀 在 ChatGPT 和 Obsidian 之間切來切去</div>
+    <div class="card">📋 每次都要重打一樣的提示詞</div>
+    <div class="card">✍️ 寫到一半卡住，不知道怎麼接</div>
+  </div>
+  <div class="tip">💡 Text Generator 讓 AI <b>直接在筆記裡寫</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Continue -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫到一半<br><span style="color:var(--pur)">AI 幫你接下去</span></h2>
+  <div class="ed">
+    <h4>📝 番茄鐘工作法</h4>
+    番茄鐘是把工作切成 25 分鐘的專注時段，<span class="cur"></span><br>
+    <span class="gen">✨ 每段結束後休息 5 分鐘。這樣的節奏能降低疲勞感，也讓大腦更容易進入專注狀態。完成四輪後，再安排一次較長的休息……</span>
+  </div>
+  <div class="tip">✨ 游標停在哪，按下快捷鍵，<br>AI 就<b>根據前面的內容</b>接著寫</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Templates -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最好用</span>
+  <h2>常用提示詞<br><span style="color:var(--pur)">做成範本</span></h2>
+  <div class="tpl">
+    <div class="card"><span class="e">📝</span><div><b>重點摘要</b><small>把長文整理成 3 個重點</small></div></div>
+    <div class="card"><span class="e">🏷️</span><div><b>產生標籤</b><small>依內容建議適合的標籤</small></div></div>
+    <div class="card"><span class="e">💡</span><div><b>延伸想法</b><small>給我 5 個相關的點子</small></div></div>
+    <div class="card"><span class="e">🌐</span><div><b>翻譯</b><small>翻成英文或繁體中文</small></div></div>
+  </div>
+  <div class="tip">💡 選取文字 → 選範本 → 結果<b>直接寫進筆記</b>，<br>不用每次重打提示詞</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Template file -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>範本就是<br><span style="color:var(--pur)">一篇普通筆記</span></h2>
+  <div class="code"><span class="cc">--- 重點摘要.md ---</span>
+請用繁體中文，把以下內容整理成 3 個重點，
+每點不超過 30 字：
+
+<span class="y">{{selection}}</span></div>
+  <div class="tip">✨ <b>{{selection}}</b> 會換成你選取的文字；<br>範本存在筆記庫裡，<b>隨時修改、一直重複用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Providers -->
+<section class="s mid">
+  <span class="step">功能 03</span>
+  <h2>多種 AI<br><span style="color:var(--pur)">自己選</span></h2>
+  <div class="prov">
+    <div class="card"><div class="e">🤖</div><b>OpenAI</b><small>GPT 系列</small></div>
+    <div class="card"><div class="e">🧠</div><b>Anthropic</b><small>Claude 系列</small></div>
+    <div class="card"><div class="e">✨</div><b>Google</b><small>Gemini 系列</small></div>
+    <div class="card"><div class="e">💻</div><b>本機模型</b><small>Ollama，免費離線</small></div>
+  </div>
+  <div class="tip">💡 用自己的 <b>API Key</b>，依用量付費；<br>想免費可以試試在電腦上跑本機模型</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 設定</span>
+  <h2>4 步驟<br><span style="color:var(--pur)">AI 進駐筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Text Generator</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選 AI 服務<small>貼上你的 API Key</small></p></div>
+    <div class="card"><div class="num">3</div><p>在筆記裡寫幾句，按快捷鍵續寫</p></div>
+    <div class="card"><div class="num">4</div><p>建立範本，常用提示詞一鍵用 🎉</p></div>
+  </div>
+  <div class="vs" style="margin-top:20px">
+    <div class="card"><span class="n">#02 Copilot</span><span class="d">側邊欄聊天、問筆記庫</span></div>
+    <div class="card" style="outline:4px solid var(--pur2)"><span class="n">Text Generator</span><span class="d">直接寫進筆記、範本重複用</span></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">AI 當助手<br>想法由你決定 🤖</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Smart Random Note<br>隨機複習舊筆記 🎲</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來設</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常用 AI 做什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
