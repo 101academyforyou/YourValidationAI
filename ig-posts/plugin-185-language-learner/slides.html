@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.ed{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px;font-family:'Noto Serif',serif;font-size:48px !important;line-height:1.8;color:var(--ink)}
+.w{border-bottom:4px solid #ffa94d;background:#fff4e6;padding:0 4px;border-radius:4px}
+.w.k{border-bottom-color:#40c057;background:#ebfbee}
+.w.sel{background:#d0bfff;border-bottom-color:var(--pur)}
+.pop{background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(60,40,120,.25);padding:24px 28px;margin:16px 0 0 60px;width:760px}
+.pop h5{font-size:46px !important;font-family:'Noto Serif',serif;color:var(--ink)}
+.pop .ph{font-size:32px;color:var(--sub);margin-left:10px;font-family:'Noto Sans TC'}
+.pop p{font-size:40px !important;color:var(--ink) !important;margin-top:8px}
+.pop .st{display:flex;gap:10px;margin-top:14px}
+.pop .st span{font-size:32px;border-radius:999px;padding:6px 16px;font-weight:700;background:#f1f3f5;color:#666}
+.pop .st span.on{background:#ffa94d;color:#fff}
+.legend{display:flex;gap:14px;margin-top:20px;flex-wrap:wrap}
+.legend span{font-size:34px;background:#fff;border-radius:999px;padding:8px 18px;box-shadow:0 6px 18px rgba(124,77,255,.1);color:var(--ink)}
+.vocab{display:flex;flex-direction:column;gap:12px}
+.vocab .card{display:flex;align-items:center;gap:18px;padding:28px 30px}
+.vocab b{font-family:"Noto Serif",serif;font-size:44px !important;color:var(--ink);flex:0 0 300px}
+.vocab small{font-size:37px !important;color:var(--sub);flex:1}
+.vocab i{font-style:normal;font-size:30px;font-weight:700;border-radius:999px;padding:4px 14px;color:#fff}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #185</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Language Learner</span><br>查單字、自動<br><span class="hl">建單字本</span> 📖</h1>
+  <p style="margin-top:36px;font-size:42px">讀外文文章<br>生字自動幫你記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">學英文必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>查過的單字<br><span style="color:var(--pur)">下次又忘了</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🔍 同一個字查了好幾次</div>
+    <div class="card">📒 單字本要自己抄，抄到放棄</div>
+    <div class="card">🤷 不知道哪些字其實已經會了</div>
+  </div>
+  <div class="tip">💡 Language Learner <b>查單字順便建單字本</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>點一下生字<br><span style="color:var(--pur)">馬上看解釋</span></h2>
+  <div class="ed">Small habits can make a <span class="w sel">remarkable</span> difference.</div>
+  <div class="pop"><h5>remarkable<span class="ph">/rɪˈmɑːrkəbl/</span></h5><p>adj. 非凡的、值得注意的</p>
+    <div class="st"><span>陌生</span><span class="on">學習中</span><span>已熟悉</span></div></div>
+  <div class="tip">✨ 查完標記<b>熟悉程度</b>，自動加進單字本</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Color -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>文章裡的單字<br><span style="color:var(--pur)">用顏色標出來</span></h2>
+  <div class="ed">Small habits can make a <span class="w">remarkable</span> difference. <span class="w k">Consistency</span> matters more than <span class="w">intensity</span>.</div>
+  <div class="legend"><span>🟧 學習中</span><span>🟩 已熟悉</span><span>⬜ 沒標記</span></div>
+  <div class="tip">💡 再讀到同一個字，<b>一眼就知道學過了</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Vocab -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>單字本<br><span style="color:var(--pur)">自動整理好</span></h2>
+  <div class="vocab">
+    <div class="card"><b>remarkable</b><small>非凡的</small><i style="background:#ffa94d">學習中</i></div>
+    <div class="card"><b>consistency</b><small>一致性</small><i style="background:#40c057">已熟悉</i></div>
+    <div class="card"><b>intensity</b><small>強度</small><i style="background:#ffa94d">學習中</i></div>
+  </div>
+  <div class="tip">✨ 查過的單字全部收進來，<b>還能拿來複習</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>邊讀邊學<br><span style="color:var(--pur)">單字自然累積</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📰</div><b>英文新聞</b><small>每天讀一篇</small></div>
+    <div class="card"><div class="e">📚</div><b>原文書</b><small>生字一次整理</small></div>
+    <div class="card"><div class="e">🎓</div><b>考試準備</b><small>多益、雅思</small></div>
+    <div class="card"><div class="e">🎬</div><b>影集台詞</b><small>學道地說法</small></div>
+  </div>
+  <div class="tip">💡 只查單字用 <b>#91 Dictionary</b>；<br>整段翻譯看 <b>#151 Translate</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始建單字本</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Language Learner</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>依說明設定字典和單字本存放位置</p></div>
+    <div class="card"><div class="num">3</div><p>打開外文文章，點生字查詢 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 第一次設定步驟<b>比較多</b>，照外掛說明來；<br>查字典需要連網</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">查過的單字<br>不再白查 📖</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Tag Summary<br>同標籤段落自動彙整 🏷️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>學英文用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在背什麼單字</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

@@ -186,7 +186,8 @@
 | #182 | Local Images Plus | 網路圖片自動存到本機 | ✅ 完成 |
 | #183 | Diagrams | 專業流程圖、架構圖 | ✅ 完成 |
 | #184 | Daily Activity | 今天改了哪些筆記 | ✅ 完成 |
-| #185 | Language Learner | 外文單字查詢、自動建單字本 | 待製作 |
+| #185 | Language Learner | 外文單字查詢、自動建單字本 | ✅ 完成 |
+| #186 | Tag Summary | 同標籤段落自動彙整 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
