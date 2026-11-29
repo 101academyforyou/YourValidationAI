@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#7f7699}.code .g{color:#8ce99a}.code .y{color:#ffd43b}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.tb{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.tb .hd{display:flex;background:#f6f2ff;border-bottom:3px solid #e5dbff}
+.tb .hd span{padding:20px 30px;font-size:36px;color:var(--sub);font-weight:500}
+.tb .hd .on{background:#fff;color:var(--pur);font-weight:700;border-bottom:5px solid var(--pur);margin-bottom:-3px}
+.tb .bd{padding:28px 34px;font-size:38px;color:var(--ink);line-height:1.6}
+.tb .bd small{display:block;font-size:32px;color:var(--sub)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #215</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Tabs</span><br>一篇筆記<br><span class="hl">內容分頁切換</span> 🗂️</h1>
+  <p style="margin-top:40px;font-size:44px">長內容不用一直滑<br>點分頁就切換</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">筆記變清爽</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>一篇筆記太長<br><span style="color:var(--pur)">滑到手痠</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📜 內容一直往下堆，越來越長</div>
+    <div class="card">🔀 想比較兩個版本，要上下來回滑</div>
+    <div class="card">🙈 題目和解答寫一起，一眼就看到答案</div>
+  </div>
+  <div class="tip">💡 Tabs 讓<b>一篇筆記分成好幾頁</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>用 --- 分隔<br><span style="color:var(--pur)">自動變成分頁</span></h2>
+  <div class="code"><span class="cc">```</span><span class="g">tabs</span>
+<span class="y">--- 題目</span>
+地球繞太陽一圈要多久？
+<span class="y">--- 解答</span>
+約 365.25 天
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="tb"><div class="hd"><span class="on">題目</span><span>解答</span></div><div class="bd">地球繞太陽一圈要多久？</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Study -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 讀書超好用</span>
+  <h2>題目、解答、筆記<br><span style="color:var(--pur)">分開放</span></h2>
+  <div class="tb"><div class="hd"><span>題目</span><span class="on">解答</span><span>我的筆記</span></div>
+  <div class="bd">約 365.25 天<small>所以每 4 年要多一天，這就是閏年 🗓️</small></div></div>
+  <div class="tip">💡 先想再點「解答」，<b>自我測驗更有效</b></div>
+  <div class="tip" style="margin-top:14px">📚 背單字也適合：<b>單字／例句／中文</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Compare -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>多個版本<br><span style="color:var(--pur)">點一下就切換</span></h2>
+  <div class="tb"><div class="hd"><span>方案 A</span><span class="on">方案 B</span><span>方案 C</span></div>
+  <div class="bd">🚄 高鐵＋租車<small>預算 8,000 元｜自由度高｜要會開車</small></div></div>
+  <div class="tb" style="margin-top:22px"><div class="hd"><span class="on">Windows</span><span>Mac</span><span>手機</span></div>
+  <div class="bd">⌨️ Ctrl + P 打開指令面板</div></div>
+  <div class="tip">✨ 旅行方案、不同系統教學，<b>一篇搞定</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>內容多又想清爽<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📝</div><b>題目解答</b><small>自我測驗</small></div>
+    <div class="card"><div class="e">✈️</div><b>方案比較</b><small>A、B、C 一篇看</small></div>
+    <div class="card"><div class="e">💻</div><b>多系統教學</b><small>Win、Mac、手機</small></div>
+    <div class="card"><div class="e">🌏</div><b>中英對照</b><small>原文、翻譯切換</small></div>
+  </div>
+  <div class="tip">💡 左右並排看 <b>#142 Multi-Column</b>；<br>摺疊隱藏看 <b>#202 Spoilers</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記分頁切換</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Tabs</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記放 tabs 程式碼區塊</p></div>
+    <div class="card"><div class="num">3</div><p>用「--- 分頁名稱」分隔內容 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 沒裝外掛的地方只會看到原始文字；<br>分頁 <b>2～4 個</b>最好讀</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一篇筆記<br>分頁切換超清爽 🗂️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Table Generator<br>拉格子一秒插入表格 📐</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想分哪些頁</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
