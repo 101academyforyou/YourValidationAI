@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.chat{background:#dfe9f5;border-radius:22px;padding:22px;box-shadow:0 14px 40px rgba(40,20,90,.18)}
+.chat .hd{display:flex;align-items:center;gap:14px;font-size:34px;font-weight:700;color:var(--ink);margin-bottom:14px}
+.chat .hd i{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#b197fc,#7c4dff);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:28px}
+.msg{background:#d6f5c6;border-radius:18px 18px 4px 18px;padding:16px 22px;font-size:38px;color:#222;max-width:80%;margin:10px 0 10px auto;width:fit-content}
+.msg.bot{background:#fff;border-radius:18px 18px 18px 4px;margin:10px auto 10px 0;color:var(--sub);font-size:32px}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 32px;font-size:39px;line-height:1.75;color:var(--ink)}
+.note h4{font-size:40px;margin-bottom:6px}
+.note .t{font-family:'JetBrains Mono',monospace;color:var(--pur);font-weight:700;margin-right:12px}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.types .card{padding:24px;text-align:center}
+.types .e{font-size:52px}
+.types b{display:block;font-size:34px;color:var(--ink);margin-top:8px}
+.types small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #162</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Telegram Sync</span><br>傳訊息<br><span class="hl">就存進筆記</span> ✈️</h1>
+  <p style="margin-top:36px;font-size:42px">手機上想到什麼<br>傳給機器人就收好</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">隨手記錄必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>靈感來了<br><span style="color:var(--pur)">手機打開太慢</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📱 開 Obsidian 手機版要等好久</div>
+    <div class="card">💬 先傳給自己，之後忘了整理</div>
+    <div class="card">🔗 好文章連結散在聊天記錄裡</div>
+  </div>
+  <div class="tip">💡 Telegram Sync <b>傳訊息就存進筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>傳給你的機器人<br><span style="color:var(--pur)">自動存進 Obsidian</span></h2>
+  <div class="chat"><div class="hd"><i>🤖</i>我的筆記機器人</div>
+    <div class="msg">下週 IG 主題：用 Obsidian 做讀書計畫</div>
+    <div class="msg bot">✅ 已存進 Obsidian</div></div>
+  <div class="arrow">↓</div>
+  <div class="note"><h4>🗓️ 11/29 日記</h4><span class="t">14:32</span>下週 IG 主題：用 Obsidian 做讀書計畫</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Daily note -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>一整天的訊息<br><span style="color:var(--pur)">收進今天的日記</span></h2>
+  <div class="note"><h4>🗓️ 11/29 日記</h4>
+    <span class="t">08:15</span>早上讀到：習慣要從小地方開始<br>
+    <span class="t">12:40</span>午餐想到課程新單元<br>
+    <span class="t">14:32</span>下週 IG 主題：讀書計畫</div>
+  <div class="tip">💡 可以每則存成新筆記，<br>也能用範本<b>加到每日筆記</b>，自動帶時間</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Types -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>文字以外<br><span style="color:var(--pur)">這些也能傳</span></h2>
+  <div class="types">
+    <div class="card"><div class="e">🔗</div><b>網址</b><small>好文章先存</small></div>
+    <div class="card"><div class="e">🖼️</div><b>照片</b><small>白板、書頁</small></div>
+    <div class="card"><div class="e">📎</div><b>檔案</b><small>PDF、文件</small></div>
+    <div class="card"><div class="e">🎙️</div><b>語音</b><small>存成音檔</small></div>
+  </div>
+  <div class="tip">✨ 圖片和檔案會一起存進<b>附件資料夾</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>手機就是<br><span style="color:var(--pur)">收件匣</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">💡</div><b>靈感速記</b><small>想到馬上傳</small></div>
+    <div class="card"><div class="e">📖</div><b>讀書摘錄</b><small>拍書頁傳上來</small></div>
+    <div class="card"><div class="e">🔖</div><b>稍後閱讀</b><small>轉傳文章連結</small></div>
+    <div class="card"><div class="e">🛒</div><b>生活清單</b><small>要買的東西</small></div>
+  </div>
+  <div class="tip">💡 電腦上快速記錄，可以看 <b>#56 QuickAdd</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">建好你的機器人</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>Telegram 找 <b>BotFather</b><small>建立機器人，拿到 Token</small></p></div>
+    <div class="card"><div class="num">2</div><p>社群外掛搜尋 <b>Telegram Sync</b><small>安裝後貼上 Token</small></p></div>
+    <div class="card"><div class="num">3</div><p>傳訊息給機器人，筆記自動出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ Obsidian 要<b>開著</b>才會收訊息，晚點打開<br>會補收；Token 像密碼，<b>不要給別人</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">想到就傳<br>筆記自動收好 ✈️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Attachment Management<br>附件自動分資料夾 📎</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都怎麼記靈感</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
