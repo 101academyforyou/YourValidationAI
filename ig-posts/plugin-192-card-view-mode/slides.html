@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:33px;font-weight:900;margin:0 0 10px 6px}
+.wall{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cv{background:#fff;border-radius:18px;box-shadow:0 8px 24px rgba(124,77,255,.14);overflow:hidden}
+.cv .img{height:150px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.cv .bd{padding:16px 20px}
+.cv b{display:block;font-size:38px !important;color:var(--ink)}
+.cv small{display:block;font-size:29px !important;color:var(--sub);margin-top:4px;line-height:1.4}
+.list{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px 22px}
+.list div{font-size:40px !important;padding:8px;color:var(--ink);border-bottom:2px solid #f6f2ff}
+.list div:last-child{border-bottom:0}
+.vs{display:flex;gap:16px}.vs>div{flex:1}
+.vs .list div{font-size:33px !important}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mini span{height:118px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:40px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #192</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Card View Mode</span><br>筆記排成<br><span class="hl">卡片牆</span> 🧱</h1>
+  <p style="margin-top:36px;font-size:42px">有圖有摘要<br>一眼掃過所有筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">視覺控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>檔案列表<br><span style="color:var(--pur)">只看得到檔名</span> 😑</h2>
+  <div class="pain">
+    <div class="card">📄 一排檔名，不點開不知道內容</div>
+    <div class="card">🖼️ 有圖的筆記，在列表看不到</div>
+    <div class="card">🔍 想找某篇，要一篇篇點開看</div>
+  </div>
+  <div class="tip">💡 Card View Mode 把筆記<b>排成卡片牆</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>打開卡片模式<br><span style="color:var(--pur)">筆記變成卡片</span></h2>
+  <div class="wall">
+    <div class="cv"><div class="img" style="background:linear-gradient(135deg,#ffd8a8,#e8590c)">🍰</div><div class="bd"><b>草莓蛋糕</b><small>低糖版本…</small></div></div>
+    <div class="cv"><div class="img" style="background:linear-gradient(135deg,#d0ebff,#1971c2)">🌊</div><div class="bd"><b>花蓮三天兩夜</b><small>第一天去海邊…</small></div></div>
+    <div class="cv"><div class="img" style="background:linear-gradient(135deg,#e7dcff,#7c4dff)">📖</div><div class="bd"><b>原子習慣</b><small>每天進步 1%…</small></div></div>
+    <div class="cv"><div class="img" style="background:linear-gradient(135deg,#d3f9d8,#2b8a3e)">🌿</div><div class="bd"><b>陽台種香草</b><small>羅勒要多曬…</small></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Before/After -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最吸睛</span>
+  <h2>有圖、有摘要<br><span style="color:var(--pur)">一眼找到</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😑 檔案列表</div><div class="list"><div>📄 草莓蛋糕</div><div>📄 花蓮三天兩夜</div><div>📄 原子習慣</div><div>📄 陽台種香草</div></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 卡片牆</div><div class="mini"><span style="background:linear-gradient(135deg,#ffd8a8,#e8590c)">🍰</span><span style="background:linear-gradient(135deg,#d0ebff,#1971c2)">🌊</span><span style="background:linear-gradient(135deg,#e7dcff,#7c4dff)">📖</span><span style="background:linear-gradient(135deg,#d3f9d8,#2b8a3e)">🌿</span></div></div>
+  </div>
+  <div class="tip">💡 自動抓筆記裡的<b>第一張圖</b>和<b>開頭文字</b>當卡片</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Filter -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>點卡片打開<br><span style="color:var(--pur)">也能搜尋篩選</span></h2>
+  <div class="list"><div>🔍 搜尋：食譜</div></div>
+  <div class="wall" style="margin-top:14px">
+    <div class="cv"><div class="img" style="background:linear-gradient(135deg,#ffd8a8,#e8590c)">🍰</div><div class="bd"><b>草莓蛋糕</b><small>低糖版本</small></div></div>
+    <div class="cv"><div class="img" style="background:linear-gradient(135deg,#fff3bf,#f08c00)">🍳</div><div class="bd"><b>十分鐘早餐</b><small>懶人必學</small></div></div>
+  </div>
+  <div class="tip">✨ 輸入關鍵字，<b>卡片馬上篩出來</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有圖的筆記<br><span style="color:var(--pur)">最有感</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🍳</div><b>食譜收藏</b><small>看圖挑菜</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅遊筆記</b><small>回憶一目了然</small></div>
+    <div class="card"><div class="e">📚</div><b>讀書心得</b><small>書封排成書牆</small></div>
+    <div class="card"><div class="e">🎨</div><b>作品集</b><small>設計、手作</small></div>
+  </div>
+  <div class="tip">💡 用屬性做資料庫卡片，看 <b>#55 Bases</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記變卡片牆</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Card View Mode</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>點側邊欄圖示，打開卡片模式</p></div>
+    <div class="card"><div class="num">3</div><p>點卡片就能打開筆記 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 筆記開頭放一張圖，<b>卡片會更好看</b>；<br>筆記很多時載入可能比較慢</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記也能<br>排成卡片牆 🧱</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Reading Time<br>文章要讀幾分鐘一看就知道 ⏱️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你喜歡列表還是卡片</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
