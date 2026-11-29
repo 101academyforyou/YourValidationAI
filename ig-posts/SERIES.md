@@ -162,7 +162,8 @@
 | #158 | Mononote | 同一篇筆記不重複開分頁 | ✅ 完成 |
 | #159 | Front Matter Title | 用屬性標題取代檔名 | ✅ 完成 |
 | #160 | Execute Code | 筆記裡直接執行程式 | ✅ 完成 |
-| #161 | Text to Speech | 筆記念給你聽 | 待製作 |
+| #161 | Text to Speech | 筆記念給你聽 | ✅ 完成 |
+| #162 | Telegram Sync | 傳訊息就存進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

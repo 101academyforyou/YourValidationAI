@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px;font-size:39px;line-height:1.8;color:var(--ink)}
+.note h4{font-size:40px;margin-bottom:8px}
+.rd{background:#e7dcff;border-radius:6px;padding:2px 4px}
+.player{margin-top:20px;background:#2b2540;border-radius:16px;padding:24px 30px;display:flex;align-items:center;gap:22px;color:#fff}
+.player .p{width:96px;height:96px;border-radius:50%;background:var(--pur);display:flex;align-items:center;justify-content:center;font-size:36px}
+.player .w{display:flex;gap:6px;align-items:center}
+.player .w i{display:block;width:11px;border-radius:4px;background:#b197fc}
+.player span{font-size:38px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.28);padding:10px;width:600px;margin:16px 0 0 100px}
+.menu div{font-size:37px;padding:12px 18px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.sl{display:flex;flex-direction:column;gap:16px}
+.sl .card{padding:24px 30px}
+.sl .t{display:flex;justify-content:space-between;font-size:36px;color:var(--ink);font-weight:700;margin-bottom:14px}
+.sl .t b{color:var(--pur);font-family:'JetBrains Mono',monospace}
+.sl .bar{height:12px;border-radius:6px;background:#eee;position:relative}
+.sl .bar i{display:block;height:100%;border-radius:6px;background:var(--pur)}
+.sl .bar u{position:absolute;top:50%;width:34px;height:34px;border-radius:50%;background:#fff;border:4px solid var(--pur);transform:translate(-50%,-50%)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #161</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Text to Speech</span><br>筆記<br><span class="hl">念給你聽</span> 🔊</h1>
+  <p style="margin-top:36px;font-size:42px">眼睛累了<br>換耳朵複習</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">用聽的複習必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記很多<br><span style="color:var(--pur)">卻沒時間看</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">👀 盯螢幕一整天，眼睛好累</div>
+    <div class="card">🚶 通勤、做家事時，沒辦法看筆記</div>
+    <div class="card">✍️ 寫完的文章，不知道順不順</div>
+  </div>
+  <div class="tip">💡 Text to Speech 把<b>筆記念出來給你聽</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>按一下播放<br><span style="color:var(--pur)">整篇念給你聽</span></h2>
+  <div class="note"><h4>📖 原子習慣重點</h4>每天進步 1%，一年後會進步 37 倍。重點是建立系統，而不是只設目標。</div>
+  <div class="player"><div class="p">⏸</div>
+    <div class="w"><i style="height:20px"></i><i style="height:44px"></i><i style="height:30px"></i><i style="height:52px"></i><i style="height:24px"></i><i style="height:40px"></i><i style="height:18px"></i><i style="height:34px"></i></div>
+    <span>朗讀中…</span></div>
+  <div class="tip">✨ 從頭念到尾，<b>隨時可以暫停</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Selection -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>只想聽一段<br><span style="color:var(--pur)">選取就好</span></h2>
+  <div class="note"><span class="rd">Small habits compound over time.</span> 小習慣會累積出複利效果。</div>
+  <div class="menu"><div>📋 複製</div><div class="on">🔊 朗讀選取的文字</div></div>
+  <div class="tip">💡 整篇、選取的段落都能念，<br><b>英文單字的發音也能聽</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Settings -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>聲音、速度<br><span style="color:var(--pur)">自己調</span></h2>
+  <div class="sl">
+    <div class="card"><div class="t">🗣️ 聲音<b>中文（台灣）</b></div></div>
+    <div class="card"><div class="t">⏩ 速度<b>1.2x</b></div><div class="bar"><i style="width:60%"></i><u style="left:60%"></u></div></div>
+    <div class="card"><div class="t">🎵 音調<b>1.0</b></div><div class="bar"><i style="width:50%"></i><u style="left:50%"></u></div></div>
+  </div>
+  <div class="tip">✨ 用電腦<b>內建的語音</b>，不用另外付費</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>用聽的<br><span style="color:var(--pur)">也能學習</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎧</div><b>複習筆記</b><small>眼睛休息時聽</small></div>
+    <div class="card"><div class="e">✍️</div><b>文章校稿</b><small>念出來抓卡住的句子</small></div>
+    <div class="card"><div class="e">🗣️</div><b>外語發音</b><small>單字、例句跟著念</small></div>
+    <div class="card"><div class="e">🎤</div><b>演講練習</b><small>先聽講稿順不順</small></div>
+  </div>
+  <div class="tip">💡 反過來用說的寫筆記，看 <b>#146 Whisper</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記開口說話</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Text to Speech</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選中文聲音、調速度</p></div>
+    <div class="card"><div class="num">3</div><p>指令面板執行朗讀 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 聲音好不好聽要看<b>電腦內建語音</b>，<br>每台電腦、手機不太一樣</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">眼睛休息<br>耳朵繼續學 🔊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Telegram Sync<br>傳訊息就存進筆記 ✈️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會用聽的學嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
