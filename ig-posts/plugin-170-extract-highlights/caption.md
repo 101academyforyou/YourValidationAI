@@ -18,6 +18,6 @@ Extract Highlights 一鍵把劃線抽出來：
 
 👉 先收藏 🔖，讀書時就用得到
 💬 留言告訴我：你最近在讀什麼書？
-下一個外掛：BRAT 搶先試用測試版外掛 🧪 追蹤 @ai.help.365 每集一個好用外掛 ✨
+下一個外掛：Kobo Highlights Importer Kobo 電子書劃線匯入 📚 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #Obsidian外掛 #劃重點 #讀書筆記 #讀書方法 #考前複習 #重點整理 #第二大腦 #筆記術 #數位筆記 #知識管理 #生產力工具 #PKM #Obsidian教學
