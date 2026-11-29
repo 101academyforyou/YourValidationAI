@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.win{background:#fff;border-radius:20px;box-shadow:0 14px 40px rgba(60,40,120,.2);overflow:hidden}
+.stk{background:#f3efff;border-bottom:3px solid var(--pur2);padding:20px 26px;font-size:37px;color:var(--pur);font-weight:700;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stk .h{font-family:'JetBrains Mono',monospace;font-size:28px;background:var(--pur);color:#fff;border-radius:8px;padding:2px 10px}
+.stk .sep{color:#b9addb}
+.body{padding:26px 30px;font-size:38px;line-height:1.8;color:#4b4462;position:relative}
+.body .fade{color:#c7c0d9}
+.scroll{position:absolute;right:10px;top:20px;width:10px;height:120px;border-radius:5px;background:var(--pur2)}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.modes{display:flex;flex-direction:column;gap:16px}
+.modes .card{padding:22px 26px}
+.modes h5{font-size:32px;color:var(--ink);margin-bottom:10px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #164</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Sticky Heading</span><br>標題固定<br><span class="hl">在上方</span> 📌</h1>
+  <p style="margin-top:36px;font-size:42px">長筆記捲到哪<br>都知道在哪一章</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">長筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>長筆記捲著捲著<br><span style="color:var(--pur)">就迷路了</span> 😵‍💫</h2>
+  <div class="pain">
+    <div class="card">🧭 捲到一半，忘了在哪一章</div>
+    <div class="card">⬆️ 要往回捲才看得到標題</div>
+    <div class="card">📑 章節一多，前後跳很麻煩</div>
+  </div>
+  <div class="tip">💡 Sticky Heading 讓<b>目前的標題固定在上方</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>往下捲<br><span style="color:var(--pur)">標題跟著你</span></h2>
+  <div class="win">
+    <div class="stk"><span class="h">H2</span>第二章：雙向連結</div>
+    <div class="body"><span class="scroll" style="top:60px"></span>…所以連結越多，筆記之間的關係就越清楚。<br>接下來試著在每篇筆記至少加一個連結，<br><span class="fade">讓知識慢慢串起來……</span></div>
+  </div>
+  <div class="tip">✨ 不管捲到哪，<b>上方都顯示目前這段的標題</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Hierarchy -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>上一層標題<br><span style="color:var(--pur)">也一起顯示</span></h2>
+  <div class="win">
+    <div class="stk"><span class="h">H1</span>Obsidian 入門<span class="sep">›</span><span class="h">H2</span>雙向連結<span class="sep">›</span><span class="h">H3</span>反向連結</div>
+    <div class="body">打開右側面板，就能看到哪些筆記連到這一篇……</div>
+  </div>
+  <div class="tip">💡 層級一路顯示，<b>知道自己在大綱的哪個位置</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Click -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>點一下標題<br><span style="color:var(--pur)">跳回那一段</span></h2>
+  <div class="win">
+    <div class="stk"><span class="h">H1</span>Obsidian 入門<span class="sep">›</span><span class="h" style="background:#fd7e14">H2</span><u>雙向連結</u> 👆</div>
+  </div>
+  <div class="arrow">↓ 跳回章節開頭</div>
+  <div class="win"><div class="body" style="font-size:38px;color:var(--ink);font-weight:900">## 雙向連結</div></div>
+  <div class="tip">✨ 不用狂捲滑鼠，<b>點標題就回到開頭</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>越長的筆記<br><span style="color:var(--pur)">越有感</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>讀書筆記</b><small>一章一章整理</small></div>
+    <div class="card"><div class="e">🎓</div><b>報告論文</b><small>章節很多</small></div>
+    <div class="card"><div class="e">📋</div><b>SOP 手冊</b><small>步驟分好幾段</small></div>
+    <div class="card"><div class="e">🎤</div><b>課程講義</b><small>邊講邊捲</small></div>
+  </div>
+  <div class="tip">💡 側邊大綱用 <b>#39 Quiet Outline</b>；<br>標題編號用 <b>#133 Number Headings</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>2 步驟<br><span style="color:var(--pur)">不再迷路</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Sticky Heading</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>打開長筆記往下捲，標題固定在上方 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 外掛設定可以選<b>顯示所有上層標題</b>，<br>或只顯示目前這一層</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">捲到哪<br>都知道在哪章 📌</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Meld Encrypt<br>私密筆記加上密碼 🔒</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最長的筆記幾字</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
