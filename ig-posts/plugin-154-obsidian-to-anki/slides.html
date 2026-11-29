@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.65;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .k{color:#c3a6ff;font-weight:700}.code .y{color:#ffd479}.code .g{color:#8ce99a}.code .cc{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.fc{display:flex;gap:16px}
+.fc>div{flex:1;background:#fff;border-radius:20px;box-shadow:0 12px 36px rgba(60,40,120,.18);padding:24px;text-align:center;min-height:170px;display:flex;flex-direction:column;justify-content:center}
+.fc small{font-size:26px;color:var(--sub);font-weight:700}
+.fc b{font-size:46px;color:var(--ink);margin-top:8px}
+.fc .bk b{color:var(--pur)}
+.flow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.flow .card{flex:1;text-align:center;padding:26px 10px}
+.flow .e{font-size:58px}
+.flow b{display:block;font-size:31px;color:var(--ink);margin-top:8px}
+.flow .ar{font-size:44px;color:var(--pur);font-weight:900}
+.toast{margin-top:22px;background:#2b2540;color:#fff;border-radius:16px;padding:20px 28px;font-size:34px;text-align:center}
+.cz{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 30px;font-size:40px;line-height:1.7;color:var(--ink);text-align:center}
+.blank{display:inline-block;background:#f3efff;color:var(--pur);border-radius:10px;padding:0 18px;font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #154</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Obsidian to Anki</span><br>筆記一鍵變<br><span class="hl">Anki 卡片</span> 🃏</h1>
+  <p style="margin-top:36px;font-size:42px">寫筆記順便做卡<br>背誦超有效率</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">Anki 用戶必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記寫一次<br><span style="color:var(--pur)">Anki 再做一次</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🔁 同樣內容，打兩次字</div>
+    <div class="card">⏳ 做卡片花的時間比讀書還多</div>
+    <div class="card">✏️ 筆記改了，卡片沒跟著改</div>
+  </div>
+  <div class="tip">💡 Obsidian to Anki <b>從筆記直接做卡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>照格式寫<br><span style="color:var(--pur)">就是一張卡</span></h2>
+  <div class="code"><span class="k">START</span>
+<span class="cc">Basic</span>
+<span class="y">resilient</span>
+<span class="k">Back:</span> <span class="g">有韌性的</span>
+<span class="k">END</span></div>
+  <div class="arrow">↓ 送到 Anki</div>
+  <div class="fc"><div><small>正面</small><b>resilient</b></div><div class="bk"><small>背面</small><b>有韌性的</b></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Scan -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>按一下掃描<br><span style="color:var(--pur)">卡片自動進 Anki</span></h2>
+  <div class="flow">
+    <div class="card"><div class="e">📝</div><b>寫筆記</b></div><span class="ar">→</span>
+    <div class="card"><div class="e">🔄</div><b>按掃描</b></div><span class="ar">→</span>
+    <div class="card"><div class="e">🃏</div><b>進 Anki</b></div>
+  </div>
+  <div class="toast">✅ 已新增 12 張卡片、更新 3 張</div>
+  <div class="tip">💡 筆記改了再掃描一次，<b>Anki 卡片跟著更新</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Cloze -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>填空題<br><span style="color:var(--pur)">也能做</span></h2>
+  <div class="code" style="white-space:pre-wrap">光合作用在 <span class="y">{{c1::葉綠體}}</span> 進行</div>
+  <div class="arrow">↓ Anki 裡變成</div>
+  <div class="cz">光合作用在 <span class="blank">[...]</span> 進行</div>
+  <div class="tip">✨ 把重點挖空，<b>背課本重點最好用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Deck + uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>指定牌組<br><span style="color:var(--pur)">分類整整齊齊</span></h2>
+  <div class="code"><span class="k">TARGET DECK:</span> <span class="g">英文單字</span></div>
+  <div class="uses" style="margin-top:20px">
+    <div class="card"><div class="e">🔤</div><b>英文單字</b><small>多益、雅思</small></div>
+    <div class="card"><div class="e">📜</div><b>證照考試</b><small>重點反覆背</small></div>
+  </div>
+  <div class="tip">💡 不想裝 Anki，Obsidian 裡複習看 <b>#17 Spaced Repetition</b>；<br>想讓 AI 出題看 <b>#143 Quiz Generator</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記變卡片</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>電腦安裝 <b>Anki</b><small>再裝 AnkiConnect 擴充套件</small></p></div>
+    <div class="card"><div class="num">2</div><p>社群外掛搜尋<br><b>Obsidian to Anki</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">3</div><p>打開 Anki，按側邊欄掃描 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 掃描時 <b>Anki 要開著</b>；外掛會在筆記<br>加上卡片 ID 註解，<b>不要刪掉</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記寫好<br>卡片也做好 🃏</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Extended Graph<br>關係圖加上圖片和顏色 🎨</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>考前用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在背什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

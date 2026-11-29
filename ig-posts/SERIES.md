@@ -155,7 +155,8 @@
 | #151 | Translate | 選取文字一鍵翻譯 | ✅ 完成 |
 | #152 | Virtual Linker | 筆記名稱自動變連結 | ✅ 完成 |
 | #153 | Todoist Sync | 待辦和 Todoist 同步 | ✅ 完成 |
-| #154 | Obsidian to Anki | 筆記一鍵變 Anki 卡片 | 待製作 |
+| #154 | Obsidian to Anki | 筆記一鍵變 Anki 卡片 | ✅ 完成 |
+| #155 | Extended Graph | 關係圖加上圖片和顏色 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
