@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 30px}
+.note h4{font-size:41px;color:var(--ink);margin-bottom:8px}
+.note p{font-size:37px;line-height:1.7;color:#4b4462}
+.prop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:34px;color:var(--sub);border-bottom:2px solid #f1eef8;padding-bottom:14px;margin-bottom:14px}
+.tg{display:inline-block;background:#f3efff;color:var(--pur);border-radius:999px;padding:8px 22px;font-size:36px;font-weight:700}
+.tg.new{background:var(--pur);color:#fff}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.ai{display:flex;align-items:center;justify-content:center;gap:16px;font-size:36px;color:var(--ink);font-weight:700}
+.ai i{font-style:normal;font-size:56px}
+.opt{display:flex;flex-direction:column;gap:14px}
+.opt .card{padding:28px 32px}
+.opt h5{font-size:39px;color:var(--ink);margin-bottom:10px}
+.opt .row{display:flex;gap:10px;flex-wrap:wrap}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #157</span>
+  <h1 style="margin-top:70px;font-size:88px"><span style="color:var(--pur)">Auto Classifier</span><br>AI 自動幫筆記<br><span class="hl">加標籤</span> 🏷️</h1>
+  <p style="margin-top:36px;font-size:42px">不知道該下什麼標籤<br>交給 AI 判斷</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">標籤苦手必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>寫完筆記<br><span style="color:var(--pur)">標籤想半天</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">🏷️ 不知道該下什麼標籤</div>
+    <div class="card">🔀 同一件事，下了好幾種標籤</div>
+    <div class="card">😮‍💨 懶得下，舊筆記全都沒標籤</div>
+  </div>
+  <div class="tip">💡 Auto Classifier 讓 <b>AI 幫你挑標籤</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>AI 讀筆記<br><span style="color:var(--pur)">自動挑標籤</span></h2>
+  <div class="note"><h4>📖 原子習慣讀書心得</h4><p>每天進步 1%，一年後會進步 37 倍。重點是建立系統，而不是只設目標…</p></div>
+  <div class="arrow">↓</div>
+  <div class="ai"><i>🤖</i>AI 分析內容</div>
+  <div class="arrow">↓</div>
+  <div class="note"><div class="prop" style="border:0;margin:0;padding:0">tags：<span class="tg new">#讀書</span><span class="tg new">#習慣</span><span class="tg new">#自我成長</span></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Existing tags -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>從你現有的標籤<br><span style="color:var(--pur)">挑最適合的</span></h2>
+  <div class="note"><div class="prop">你的標籤庫：<span class="tg">#讀書</span><span class="tg">#工作</span><span class="tg">#習慣</span><span class="tg">#旅遊</span><span class="tg">#理財</span></div>
+    <p>AI 從這些標籤裡選 → <span class="tg new">#讀書</span> <span class="tg new">#習慣</span></p></div>
+  <div class="tip">💡 用<b>已經有的標籤</b>，不會亂生新標籤，<br>標籤系統保持乾淨</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Options -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>分析什麼、放哪裡<br><span style="color:var(--pur)">自己選</span></h2>
+  <div class="opt">
+    <div class="card"><h5>📥 讓 AI 看</h5><div class="row"><span class="tg">筆記標題</span><span class="tg">整篇內容</span><span class="tg">選取文字</span></div></div>
+    <div class="card"><h5>📤 結果放在</h5><div class="row"><span class="tg">屬性 tags</span><span class="tg">游標位置</span></div></div>
+    <div class="card"><h5>🔢 一次給幾個</h5><div class="row"><span class="tg">1 個</span><span class="tg">3 個</span><span class="tg">5 個</span></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>標籤整齊了<br><span style="color:var(--pur)">筆記更好找</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📥</div><b>剪藏文章</b><small>存了就自動分類</small></div>
+    <div class="card"><div class="e">📚</div><b>舊筆記補標籤</b><small>一篇篇快速處理</small></div>
+    <div class="card"><div class="e">🗓️</div><b>日記分類</b><small>工作、生活、心情</small></div>
+    <div class="card"><div class="e">💡</div><b>靈感筆記</b><small>主題自動歸類</small></div>
+  </div>
+  <div class="tip">💡 標籤要改名、合併，用 <b>#24 Tag Wrangler</b>；<br>想讓標籤有顏色，看 <b>#110 Colored Tags</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">AI 幫你分類</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Auto Classifier</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定填入 OpenAI API Key</p></div>
+    <div class="card"><div class="num">3</div><p>打開筆記，指令面板執行分類 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ API 依用量計費，筆記內容會送到 AI；<br>AI 選的標籤<b>不一定對</b>，記得看一下</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">標籤交給 AI<br>你專心寫內容 🏷️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Mononote<br>同一篇筆記不重複開分頁 📑</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有在用標籤嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
