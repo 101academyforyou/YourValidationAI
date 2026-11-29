@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.tree{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px 22px}
+.tree.ok{border:3px solid var(--pur2)}
+.tree div{font-size:38px;padding:7px 10px;color:var(--ink);white-space:nowrap}
+.tree .i1{padding-left:40px}.tree .i2{padding-left:78px}
+.tree .m{font-family:'JetBrains Mono',monospace;font-size:32px;color:#777}
+.tree .hl2{background:#f3efff;border-radius:8px;color:var(--pur);font-weight:700}
+.vs{display:flex;gap:16px}.vs>div{flex:1;min-width:0}
+.vs .tree div{font-size:33px}.vs .tree .m{font-size:25px}
+.code{font-size:38px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .y{color:#ffd479}.code .g{color:#8ce99a}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #163</span>
+  <h1 style="margin-top:70px;font-size:80px"><span style="color:var(--pur)">Attachment<br>Management</span><br>附件自動<br><span class="hl">分資料夾</span> 📎</h1>
+  <p style="margin-top:36px;font-size:42px">圖片跟著筆記走<br>不再全擠一堆</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">圖片很多必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>附件資料夾<br><span style="color:var(--pur)">亂成一團</span> 😵</h2>
+  <div class="pain">
+    <div class="card">🖼️ 幾百張圖全擠在同一個資料夾</div>
+    <div class="card">❓ 看不出哪張圖屬於哪篇筆記</div>
+    <div class="card">📦 搬筆記時，圖片還留在原地</div>
+  </div>
+  <div class="tip">💡 Attachment Management 讓附件<b>跟著筆記分好</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>每篇筆記<br><span style="color:var(--pur)">有自己的附件夾</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😵 原本</div><div class="tree">
+      <div>📁 附件</div><div class="i1 m">🖼️ Pasted image 1.png</div><div class="i1 m">🖼️ Pasted image 2.png</div><div class="i1 m">🖼️ Pasted image 3.png</div><div class="i1 m">🖼️ …共 386 張</div></div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 裝了之後</div><div class="tree ok">
+      <div>📁 旅遊</div><div class="i1">📄 京都行程</div><div class="i1 hl2">📁 京都行程</div><div class="i2 m">🖼️ 3 張</div><div class="i1">📄 淡水散步</div><div class="i1 hl2">📁 淡水散步</div><div class="i2 m">🖼️ 5 張</div></div></div>
+  </div>
+  <div class="tip">✨ 哪張圖屬於哪篇，<b>一看就知道</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Path -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>貼上圖片<br><span style="color:var(--pur)">自動放對位置</span></h2>
+  <div class="code"><span class="y">${notepath}</span>/<span class="g">${notename}</span></div>
+  <div class="arrow">↓ 貼上一張圖</div>
+  <div class="tree ok"><div>📁 旅遊</div><div class="i1 hl2">📁 京都行程</div><div class="i2 m">🖼️ 京都行程-1.png ✨</div></div>
+  <div class="tip">💡 用變數設定規則，<b>資料夾、檔名都照規則來</b>，<br>貼一次設定一次就好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Follow -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>筆記改名、搬家<br><span style="color:var(--pur)">附件跟著走</span></h2>
+  <div class="tree"><div>📄 京都行程 → <b style="color:var(--pur)">京都五日遊</b></div></div>
+  <div class="arrow">↓ 自動跟著改</div>
+  <div class="tree ok"><div class="hl2">📁 京都五日遊</div><div class="i1 m">🖼️ 京都五日遊-1.png</div><div class="i1 m">🖼️ 京都五日遊-2.png</div></div>
+  <div class="tip">✨ 不用自己搬圖，<b>連結也不會斷</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>圖片多的筆記<br><span style="color:var(--pur)">最需要</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">✈️</div><b>旅遊筆記</b><small>每趟的照片分開</small></div>
+    <div class="card"><div class="e">🎓</div><b>上課筆記</b><small>截圖、投影片</small></div>
+    <div class="card"><div class="e">🍳</div><b>食譜</b><small>步驟照片</small></div>
+    <div class="card"><div class="e">💼</div><b>專案資料</b><small>附件不再混在一起</small></div>
+  </div>
+  <div class="tip">💡 舊附件也能用指令<b>一次重新整理</b>；<br>清掉沒用的圖看 <b>#84 Janitor</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">附件整整齊齊</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋<br><b>Attachment Management</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定附件資料夾的規則</p></div>
+    <div class="card"><div class="num">3</div><p>貼上圖片，自動放進對應資料夾 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 整理舊附件前，<b>先備份筆記庫</b>；<br>和 #33 一起用要注意命名規則衝突</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">附件跟著筆記<br>整整齊齊 📎</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Sticky Heading<br>捲動時標題固定在上方 📌</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有幾張圖</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
