@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:36px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#7f7699}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.pv{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.pv .h1{font-size:54px;font-weight:900;color:#7c4dff}
+.pv p{font-size:36px !important;color:var(--ink) !important;margin-top:8px}
+.mk{background:rgba(255,224,102,.75);border-radius:4px;padding:0 4px}
+.lst{display:flex;flex-direction:column;gap:14px}
+.lst .card{display:flex;align-items:center;justify-content:space-between;padding:22px 32px;font-size:38px;color:var(--ink)}
+.tg{width:84px;height:46px;border-radius:999px;background:#d0c7e6;position:relative;flex:none}
+.tg:after{content:"";position:absolute;top:5px;left:5px;width:36px;height:36px;border-radius:50%;background:#fff}
+.tg.on{background:var(--pur)}.tg.on:after{left:43px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #226</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">CSS Editor</span><br>直接在 Obsidian<br><span class="hl">改介面樣式</span> 💅</h1>
+  <p style="margin-top:40px;font-size:44px">不用開資料夾<br>改完馬上看到效果</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛美化必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想自己改介面<br><span style="color:var(--pur)">步驟卻好麻煩</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📂 要找到隱藏的 .obsidian/snippets 資料夾</div>
+    <div class="card">📝 另外開記事本寫 CSS，存檔再切回來</div>
+    <div class="card">🔁 改一點就要重新整理，看效果好累</div>
+  </div>
+  <div class="tip">💡 CSS Editor <b>在 Obsidian 裡就能寫、能開關</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>新增一個片段<br><span style="color:var(--pur)">寫 CSS 馬上生效</span></h2>
+  <div class="code"><span class="cc">/* 大標題變紫色 */</span>
+<span class="b">body</span> {
+  <span class="y">--h1-color</span>: <span class="g">#7c4dff</span>;
+}</div>
+  <div class="arrow">↓</div>
+  <div class="pv"><div class="h1">我的讀書筆記</div><p>大標題變成紫色了 ✨</p></div>
+  <div class="tip">✨ 存檔就套用，<b>不用重開 Obsidian</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Examples -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 新手也能改</span>
+  <h2>改一行設定<br><span style="color:var(--pur)">介面就不一樣</span></h2>
+  <div class="code" style="font-size:34px !important"><span class="cc">/* 螢光筆換成黃色 */</span>
+<span class="b">body</span> {
+  <span class="y">--text-highlight-bg</span>:
+    <span class="g">rgba(255, 224, 102, .6)</span>;
+}</div>
+  <div class="pv" style="margin-top:22px"><p style="margin-top:0">這是<span class="mk">重點文字</span>，用螢光筆標起來</p></div>
+  <div class="tip">💡 改的是顏色「變數」，<b>不容易把介面弄壞</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Manage -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>片段一鍵開關<br><span style="color:var(--pur)">隨時換回原樣</span></h2>
+  <div class="lst">
+    <div class="card"><span>🎨 標題變紫色.css</span><span class="tg on"></span></div>
+    <div class="card"><span>🖍️ 黃色螢光筆.css</span><span class="tg on"></span></div>
+    <div class="card"><span>📏 加寬閱讀區.css</span><span class="tg"></span></div>
+  </div>
+  <div class="tip">✨ 新增、編輯、刪除、開關，<b>都用指令面板完成</b></div>
+  <div class="tip" style="margin-top:14px;font-size:30px">💡 改壞了？把片段關掉，<b>介面馬上恢復</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>想要專屬介面<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎨</div><b>標題配色</b><small>換成品牌色</small></div>
+    <div class="card"><div class="e">🖍️</div><b>螢光筆顏色</b><small>更好讀</small></div>
+    <div class="card"><div class="e">📏</div><b>閱讀寬度</b><small>大螢幕更舒服</small></div>
+    <div class="card"><div class="e">📋</div><b>網路上的片段</b><small>貼上就能用</small></div>
+  </div>
+  <div class="tip">💡 用選單調整佈景主題看 <b>#16 Style Settings</b>；<br>配色靈感看 <b>#223 Color Palette</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">打造專屬介面</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>CSS Editor</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板 → 新增 CSS 片段</p></div>
+    <div class="card"><div class="num">3</div><p>寫好 CSS，開啟片段就生效 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 網路上的 CSS 先看懂再貼；<br>換佈景主題後，<b>效果可能不同</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫一行 CSS<br>介面變成你的風格 💅</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Filename Heading Sync<br>檔名和標題自動同步 🔄</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想改哪裡</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

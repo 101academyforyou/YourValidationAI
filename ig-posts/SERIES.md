@@ -227,7 +227,8 @@
 | #223 | Color Palette | 筆記裡做配色卡 | ✅ 完成 |
 | #224 | Dice Roller | 筆記裡擲骰子、隨機抽籤 | ✅ 完成 |
 | #225 | Trash Explorer | 誤刪筆記一鍵救回 | ✅ 完成 |
-| #226 | CSS Editor | 直接在 Obsidian 改介面樣式 | 待製作 |
+| #226 | CSS Editor | 直接在 Obsidian 改介面樣式 | ✅ 完成 |
+| #227 | Filename Heading Sync | 檔名和標題自動同步 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
