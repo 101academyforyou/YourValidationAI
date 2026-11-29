@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px;font-size:38px;line-height:1.8;color:#4b4462}
+.note.ok{border:3px solid var(--pur2);color:var(--ink)}
+.note h4{font-size:41px;color:var(--ink);margin-bottom:6px}
+.hl3{background:#fff3a3;border-radius:4px;padding:0 4px;color:var(--ink)}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.li{display:flex;gap:12px;font-size:39px;color:var(--ink);padding:4px 0}
+.li::before{content:"•";color:var(--pur);font-weight:900}
+.opt{display:flex;flex-direction:column;gap:14px}
+.opt .card{display:flex;align-items:center;gap:20px;padding:28px 32px;font-size:39px;color:var(--ink)}
+.opt .e{font-size:44px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #170</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Extract<br>Highlights</span><br>一鍵整理<br><span class="hl">劃線重點</span> 🖍️</h1>
+  <p style="margin-top:36px;font-size:42px">劃過的重點<br>自動抽出變清單</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">讀書筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>重點劃了一堆<br><span style="color:var(--pur)">複習還要重找</span> 😵</h2>
+  <div class="pain">
+    <div class="card">🖍️ 劃線散在長長的筆記裡</div>
+    <div class="card">📋 想整理重點，要一個個複製</div>
+    <div class="card">⏳ 考前複習，又從頭讀一遍</div>
+  </div>
+  <div class="tip">💡 Extract Highlights <b>一鍵把劃線抽出來</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>劃線的地方<br><span style="color:var(--pur)">自動抽出來</span></h2>
+  <div class="note"><h4>📖 原子習慣 第一章</h4>習慣的效果會累積，<span class="hl3">每天進步 1%，一年後會進步 37 倍</span>。重點不是目標，<span class="hl3">而是建立好的系統</span>……</div>
+  <div class="arrow">↓ 一鍵擷取重點</div>
+  <div class="note ok"><div class="li">每天進步 1%，一年後會進步 37 倍</div><div class="li">而是建立好的系統</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Output -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>重點清單<br><span style="color:var(--pur)">馬上就能用</span></h2>
+  <div class="opt">
+    <div class="card"><span class="e">📋</span>複製到剪貼簿，貼到哪都行</div>
+    <div class="card"><span class="e">📝</span>自動開一篇「重點整理」筆記</div>
+  </div>
+  <div class="note ok" style="margin-top:18px"><h4>📝 原子習慣 重點整理</h4><div class="li">每天進步 1%</div><div class="li">建立好的系統</div></div>
+  <div class="tip">💡 劃線用 <b>==文字==</b> 語法，<br>Obsidian 會顯示成黃色螢光筆</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Headings -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>重點照章節<br><span style="color:var(--pur)">分好類</span></h2>
+  <div class="note ok">
+    <h4>## 第一章 習慣的力量</h4><div class="li">每天進步 1%</div><div class="li">建立好的系統</div>
+    <h4 style="margin-top:12px">## 第二章 身分認同</h4><div class="li">先決定想成為什麼樣的人</div>
+  </div>
+  <div class="tip">✨ 可以把<b>標題一起帶出來</b>，重點清單更有架構</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>讀完一本書<br><span style="color:var(--pur)">重點一次帶走</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>讀書心得</b><small>劃線變摘要</small></div>
+    <div class="card"><div class="e">🎒</div><b>考前複習</b><small>只看重點</small></div>
+    <div class="card"><div class="e">💼</div><b>會議紀錄</b><small>決議事項抽出來</small></div>
+    <div class="card"><div class="e">📱</div><b>寫 IG 文案</b><small>重點直接當素材</small></div>
+  </div>
+  <div class="tip">💡 想要不同顏色的螢光筆，看 <b>#70 Highlightr</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">重點自動整理</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Extract Highlights</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>讀筆記時用 ==文字== 劃重點</p></div>
+    <div class="card"><div class="num">3</div><p>指令面板執行擷取重點 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 幫「擷取重點」設<b>快捷鍵</b>，<br>讀完一章按一下就整理好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">劃過的重點<br>一次帶走 🖍️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">BRAT<br>搶先試用測試版外掛 🧪</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>讀書時用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最近在讀什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

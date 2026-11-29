@@ -171,7 +171,8 @@
 | #167 | Progressbar | 今年過了多少一眼看到 | ✅ 完成 |
 | #168 | WordPress | 筆記一鍵發到部落格 | ✅ 完成 |
 | #169 | Export Image | 筆記一鍵轉成圖片 | ✅ 完成 |
-| #170 | Extract Highlights | 一鍵整理劃線重點 | 待製作 |
+| #170 | Extract Highlights | 一鍵整理劃線重點 | ✅ 完成 |
+| #171 | BRAT | 搶先試用測試版外掛 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
