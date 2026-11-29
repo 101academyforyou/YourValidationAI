@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.canvas{background:#fff;border-radius:20px;box-shadow:0 14px 44px rgba(60,40,120,.2);overflow:hidden}
+.canvas .tb{background:#f1f3f5;padding:12px 18px;display:flex;gap:10px;align-items:center;font-size:30px;color:#555}
+.canvas .tb span{background:#fff;border-radius:8px;padding:4px 12px}
+.canvas .area{display:flex;min-height:520px}
+.canvas .shapes{flex:0 0 120px;background:#f8f9fa;padding:16px;display:flex;flex-direction:column;gap:14px;align-items:center}
+.canvas .shapes i{display:block;width:60px;height:44px;border:3px solid #868e96}
+.canvas .board{flex:1;position:relative}
+.box{position:absolute;transform:translate(-50%,-50%);border:3px solid var(--pur);background:#f3efff;color:var(--ink);font-size:38px;font-weight:700;padding:16px 28px;border-radius:12px;white-space:nowrap}
+.box.d{border-radius:0;transform:translate(-50%,-50%) rotate(45deg);width:150px;height:150px;padding:0;display:flex;align-items:center;justify-content:center}
+.box.d span{transform:rotate(-45deg);font-size:34px}
+.box.e{border-radius:40px;background:#d3f9d8;border-color:#40c057}
+.board svg{position:absolute;inset:0;width:100%;height:100%}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.types .card{padding:26px 20px;text-align:center}
+.types .e{font-size:56px}
+.types b{display:block;font-size:34px;color:var(--ink);margin-top:8px}
+.types small{display:block;font-size:28px;color:var(--sub);margin-top:6px}
+.cmp{display:flex;flex-direction:column;gap:14px}
+.cmp .card{display:flex;align-items:center;gap:20px;padding:26px 30px}
+.cmp .e{font-size:46px}
+.cmp b{font-size:39px;color:var(--ink)}
+.cmp small{display:block;font-size:31px;color:var(--sub);margin-top:4px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #183</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Diagrams</span><br>專業流程圖<br><span class="hl">架構圖</span> 📐</h1>
+  <p style="margin-top:40px;font-size:44px">拖拉圖形就能畫<br>不用另外開軟體</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">畫圖表必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想畫一張流程圖<br><span style="color:var(--pur)">卻要開好幾個軟體</span> 😩</h2>
+  <div class="pain">
+    <div class="card">💻 另外開繪圖軟體，畫完再匯出</div>
+    <div class="card">✏️ 要修改，又得找回原始檔</div>
+    <div class="card">⌨️ 用程式碼畫圖，語法記不住</div>
+  </div>
+  <div class="tip">💡 Diagrams 讓你<b>在 Obsidian 裡拖拉畫圖</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>內建 draw.io<br><span style="color:var(--pur)">拖拉圖形就好</span></h2>
+  <div class="canvas">
+    <div class="tb">📐 <span>流程圖.svg</span></div>
+    <div class="area">
+      <div class="shapes"><i></i><i style="border-radius:50%"></i><i style="transform:rotate(45deg);width:44px"></i><i style="border-radius:20px"></i></div>
+      <div class="board">
+        <svg viewBox="0 0 700 520" preserveAspectRatio="none"><g stroke="#7c4dff" stroke-width="4" fill="none" marker-end="url(#a)"><line x1="350" y1="105" x2="350" y2="150"/><line x1="350" y1="360" x2="350" y2="405"/></g><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c4dff"/></marker></defs></svg>
+        <div class="box e" style="left:50%;top:12%">開始</div>
+        <div class="box d" style="left:50%;top:49%"><span>要報名？</span></div>
+        <div class="box" style="left:50%;top:88%">填寫表單</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Types -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>各種圖表<br><span style="color:var(--pur)">都能畫</span></h2>
+  <div class="types">
+    <div class="card"><div class="e">🔀</div><b>流程圖</b><small>工作步驟</small></div>
+    <div class="card"><div class="e">🏢</div><b>組織圖</b><small>團隊分工</small></div>
+    <div class="card"><div class="e">🖥️</div><b>系統架構圖</b><small>網站、App</small></div>
+    <div class="card"><div class="e">🗺️</div><b>平面圖</b><small>空間配置</small></div>
+  </div>
+  <div class="tip">💡 有大量現成圖形，<b>拖進來就能用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Edit -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>圖放在筆記裡<br><span style="color:var(--pur)">隨時改</span></h2>
+  <div class="cmp">
+    <div class="card"><span class="e">🖼️</span><div><b>筆記裡直接顯示</b><small>像圖片一樣嵌入</small></div></div>
+    <div class="card"><span class="e">✏️</span><div><b>點一下就能編輯</b><small>不用找原始檔</small></div></div>
+    <div class="card"><span class="e">💾</span><div><b>存在筆記庫裡</b><small>跟筆記一起同步備份</small></div></div>
+  </div>
+  <div class="tip">✨ 流程改了，<b>打開圖改一下就好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Compare -->
+<section class="s mid">
+  <span class="step">功能 03 · 怎麼選</span>
+  <h2>三種畫圖外掛<br><span style="color:var(--pur)">各有擅長</span></h2>
+  <div class="cmp">
+    <div class="card"><span class="e">✍️</span><div><b>#3 Excalidraw</b><small>手繪風、自由發想</small></div></div>
+    <div class="card"><span class="e">⌨️</span><div><b>#108 Mermaid Tools</b><small>用文字快速產生</small></div></div>
+    <div class="card" style="border:3px solid var(--pur2)"><span class="e">📐</span><div><b>Diagrams</b><small>正式、整齊的專業圖表</small></div></div>
+  </div>
+  <div class="tip">💡 要給主管、客戶看的圖，<b>選 Diagrams 最專業</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始畫圖</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Diagrams</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>指令面板執行「新增圖表」</p></div>
+    <div class="card"><div class="num">3</div><p>拖拉圖形、拉線連接，存檔 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 第一次打開編輯器<b>可能要連網</b>載入；<br>主要在<b>電腦版</b>操作比較順</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">專業圖表<br>在筆記裡畫好 📐</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Daily Activity<br>今天改了哪些筆記 📋</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常畫哪種圖</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
