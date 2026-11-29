@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px}
+.note.ok{border:3px solid var(--pur2)}
+.hd{display:flex;align-items:center;gap:18px;font-size:42px;font-weight:900;color:var(--ink);margin:14px 0 18px}
+.note.ok .hd+.hd{margin-top:30px}
+.pb{flex:1;display:flex;align-items:center;gap:12px}
+.pb .bar{flex:1;height:28px;border-radius:14px;background:#eee;overflow:hidden}
+.pb .bar i{display:block;height:100%;border-radius:11px;background:linear-gradient(90deg,#a88bff,#7c4dff)}
+.pb .bar i.g{background:linear-gradient(90deg,#8ce99a,#2b8a3e)}
+.pb b{font-family:'JetBrains Mono',monospace;font-size:36px;color:var(--pur)}
+.td{display:flex;align-items:center;gap:16px;font-size:42px;color:var(--ink);padding:5px 0 5px 20px}
+.td i{flex:none;width:36px;height:36px;border:3px solid #b9addb;border-radius:8px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px;color:#fff}
+.td.done{color:#9a92b3;text-decoration:line-through}
+.td.done i{background:var(--pur);border-color:var(--pur)}
+.raw{font-size:42px;line-height:1.9;color:#4b4462}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #197</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Task Progress<br>Bar</span><br>待辦完成度<br><span class="hl">進度條</span> 📊</h1>
+  <p style="margin-top:36px;font-size:42px">打勾就自動更新<br>做了多少一看就知道</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">清單控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>待辦一長串<br><span style="color:var(--pur)">不知道做到哪了</span> 😵</h2>
+  <div class="pain">
+    <div class="card">📋 清單太長，要從頭數才知道進度</div>
+    <div class="card">😮‍💨 一直做，卻感覺沒完成多少</div>
+    <div class="card">📁 好幾個專案，不知道哪個快完成</div>
+  </div>
+  <div class="tip">💡 Task Progress Bar <b>自動顯示完成度</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>主項目旁邊<br><span style="color:var(--pur)">出現進度條</span></h2>
+  <div class="note ok">
+    <div class="hd">🏠 搬家準備<div class="pb"><div class="bar"><i style="width:60%"></i></div><b>3/5</b></div></div>
+    <div class="td done"><i>✓</i>找搬家公司</div>
+    <div class="td done"><i>✓</i>買紙箱</div>
+    <div class="td done"><i>✓</i>整理衣櫃</div>
+    <div class="td"><i></i>打包書房</div>
+    <div class="td"><i></i>網路移機</div>
+  </div>
+  <div class="tip">✨ 子項目打勾，<b>進度條自動往前跑</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Before/After -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>不用數<br><span style="color:var(--pur)">進度一眼看到</span></h2>
+  <div class="note"><div class="raw">- [x] 找搬家公司<br>- [x] 買紙箱<br>- [ ] 打包書房 …還有幾項？🤔</div></div>
+  <div style="font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700">↓</div>
+  <div class="note ok"><div class="hd">🏠 搬家準備<div class="pb"><div class="bar"><i style="width:60%"></i></div><b>60%</b></div></div></div>
+  <div class="tip">💡 可以顯示<b>數字</b>或<b>百分比</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Multi -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>好幾個專案<br><span style="color:var(--pur)">進度一起比</span></h2>
+  <div class="note ok">
+    <div class="hd"><span style="flex:0 0 270px">📚 新課程</span><div class="pb"><div class="bar"><i style="width:80%"></i></div><b>8/10</b></div></div>
+    <div class="hd"><span style="flex:0 0 270px">📱 IG 改版</span><div class="pb"><div class="bar"><i style="width:40%"></i></div><b>2/5</b></div></div>
+    <div class="hd"><span style="flex:0 0 270px">✈️ 旅行準備</span><div class="pb"><div class="bar"><i class="g" style="width:100%"></i></div><b>6/6</b></div></div>
+  </div>
+  <div class="tip">✨ 全部完成<b>變綠色</b>，很有成就感 🎉</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有子項目的清單<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📁</div><b>專案管理</b><small>里程碑進度</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行打包</b><small>行李清單</small></div>
+    <div class="card"><div class="e">📖</div><b>讀書計畫</b><small>章節進度</small></div>
+    <div class="card"><div class="e">🎯</div><b>年度目標</b><small>完成幾項</small></div>
+  </div>
+  <div class="tip">💡 所有待辦集中看用 <b>#196 Checklist</b>；<br>時間進度條看 <b>#167 Progressbar</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">待辦有進度條</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Task Progress Bar</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>主項目底下<b>縮排</b>寫子項目</p></div>
+    <div class="card"><div class="num">3</div><p>子項目打勾，進度條自動更新 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 子項目要用 <b>Tab 縮排</b>在主項目下面，<br>外掛才算得到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每打一個勾<br>都看得見進步 📊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">YTranscript<br>YouTube 字幕一鍵抓進筆記 📝</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的專案做到幾%</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
