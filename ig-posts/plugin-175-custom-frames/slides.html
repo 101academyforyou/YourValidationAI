@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.app{background:#2b2540;border-radius:20px;padding:12px;box-shadow:0 16px 44px rgba(40,20,90,.3)}
+.app .tabs{display:flex;gap:6px;margin-bottom:10px}
+.app .tabs span{background:#3b3355;color:#cfc6e6;font-size:32px;padding:10px 16px;border-radius:10px}
+.app .tabs span.on{background:#fff;color:var(--ink);font-weight:700}
+.panes{display:flex;gap:10px}
+.pane{flex:1;background:#fff;border-radius:12px;padding:20px 22px;font-size:34px;line-height:1.7;color:var(--ink);min-height:320px}
+.pane h5{font-size:36px;margin-bottom:8px}
+.web{background:#f8f9fa}
+.web .url{font-family:'JetBrains Mono',monospace;font-size:26px;color:#888;background:#fff;border-radius:8px;padding:4px 10px;margin-bottom:12px}
+.bubble{background:#e7dcff;border-radius:14px;padding:12px 16px;font-size:31px;margin:8px 0}
+.bubble.me{background:#d0ebff;margin-left:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid .card{padding:24px 10px;text-align:center}
+.grid .e{font-size:52px}
+.grid b{display:block;font-size:33px;color:var(--ink);margin-top:8px}
+.form{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.22);padding:26px}
+.form h5{font-size:42px;color:var(--ink);margin-bottom:14px}
+.row{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.row label{flex:0 0 130px;font-size:36px;color:var(--sub);font-weight:700}
+.row div{flex:1;border:2px solid #e5defa;border-radius:12px;padding:14px 20px;font-size:37px;color:var(--ink)}
+.row div.m{font-family:'JetBrains Mono',monospace;font-size:33px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #175</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Custom Frames</span><br>常用網頁<br><span class="hl">開在 Obsidian 裡</span> 🪟</h1>
+  <p style="margin-top:36px;font-size:42px">不用切瀏覽器<br>邊看網頁邊寫筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">分頁狂人必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>寫筆記時<br><span style="color:var(--pur)">一直切去瀏覽器</span> 😵‍💫</h2>
+  <div class="pain">
+    <div class="card">🔀 Obsidian、瀏覽器切來切去</div>
+    <div class="card">🗂️ 瀏覽器分頁開太多，找不到</div>
+    <div class="card">📱 一切出去就被別的東西吸走</div>
+  </div>
+  <div class="tip">💡 Custom Frames 把<b>常用網頁開在 Obsidian 裡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>網頁變成<br><span style="color:var(--pur)">Obsidian 的分頁</span></h2>
+  <div class="app">
+    <div class="tabs"><span>📝 讀書筆記</span><span class="on">🤖 ChatGPT</span></div>
+    <div class="panes">
+      <div class="pane"><h5>📖 原子習慣</h5>• 每天進步 1%<br>• 建立系統<br>• 好習慣變簡單</div>
+      <div class="pane web"><div class="url">chatgpt.com</div><div class="bubble me">幫我整理這本書的重點</div><div class="bubble">好的！有三個重點…</div></div>
+    </div>
+  </div>
+  <div class="tip">✨ 左邊寫筆記、右邊開網頁，<b>不用離開 Obsidian</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Presets -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>常用網站<br><span style="color:var(--pur)">一鍵加入</span></h2>
+  <div class="grid">
+    <div class="card"><div class="e">🗓️</div><b>Google 日曆</b></div>
+    <div class="card"><div class="e">🗒️</div><b>Google Keep</b></div>
+    <div class="card"><div class="e">📓</div><b>Notion</b></div>
+    <div class="card"><div class="e">✅</div><b>Todoist</b></div>
+    <div class="card"><div class="e">🌐</div><b>Google 翻譯</b></div>
+    <div class="card"><div class="e">➕</div><b>任何網址</b></div>
+  </div>
+  <div class="tip">💡 內建<b>現成的範本</b>，選了就能用；<br>其他網站貼網址也行</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Custom -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自己的網站<br><span style="color:var(--pur)">也能加</span></h2>
+  <div class="form"><h5>🪟 新增一個 Frame</h5>
+    <div class="row"><label>名稱</label><div>課程後台</div></div>
+    <div class="row"><label>網址</label><div class="m">https://…</div></div>
+    <div class="row"><label>圖示</label><div>🎓</div></div></div>
+  <div class="tip">✨ 加好後會出現在<b>側邊欄</b>，點一下就打開</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>工作台<br><span style="color:var(--pur)">集中在一個地方</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🤖</div><b>AI 助理</b><small>邊問邊記</small></div>
+    <div class="card"><div class="e">🗓️</div><b>行事曆</b><small>排行程不用切</small></div>
+    <div class="card"><div class="e">🎵</div><b>音樂</b><small>邊聽邊寫</small></div>
+    <div class="card"><div class="e">📚</div><b>線上課程</b><small>邊上課邊筆記</small></div>
+  </div>
+  <div class="tip">💡 把網頁存成筆記，看 <b>#35 Web Clipper</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">網頁搬進來</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Custom Frames</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定選範本，或貼上網址</p></div>
+    <div class="card"><div class="num">3</div><p>點側邊欄圖示，網頁開在分頁裡 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 有些網站<b>不允許被嵌入</b>會打不開；<br>主要在<b>電腦版</b>使用，記得登入帳號</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">常用網頁<br>都在 Obsidian 裡 🪟</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Google Calendar<br>行程直接帶進日記 🗓️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常開哪個網站</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

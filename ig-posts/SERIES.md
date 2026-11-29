@@ -176,7 +176,8 @@
 | #172 | Markdown Furigana | 日文漢字標上假名 | ✅ 完成 |
 | #173 | Contacts | 人脈和生日一次管理 | ✅ 完成 |
 | #174 | Weather | 天氣自動寫進日記 | ✅ 完成 |
-| #175 | Custom Frames | 常用網頁開在 Obsidian 裡 | 待製作 |
+| #175 | Custom Frames | 常用網頁開在 Obsidian 裡 | ✅ 完成 |
+| #176 | Google Calendar | 行程直接帶進日記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
