@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.res{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 34px;font-size:40px;color:var(--ink);line-height:1.6}
+.chip{display:inline-block;background:#f0eaff;color:var(--pur);font-weight:900;border-radius:12px;padding:2px 18px;border:2px dashed var(--pur2)}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;justify-content:space-between;padding:24px 34px;font-size:40px;color:var(--ink)}
+.rows code{font-family:"JetBrains Mono",monospace;font-size:42px;color:var(--pur);font-weight:700}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(124,77,255,.12)}
+.tbl th{background:var(--pur);color:#fff;font-size:34px;padding:16px 24px;text-align:left}
+.tbl td{font-size:36px;color:var(--ink);padding:16px 24px;border-bottom:2px solid #f0ebfb}
+.tbl tr.hit td{background:#fff3bf;font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #224</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Dice Roller</span><br>筆記裡擲骰子<br><span class="hl">隨機抽籤</span> 🎲</h1>
+  <p style="margin-top:40px;font-size:44px">選擇困難？<br>交給骰子決定</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">選擇困難必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>每天都要做決定<br><span style="color:var(--pur)">卻遲遲選不出來</span> 😵‍💫</h2>
+  <div class="pain">
+    <div class="card">🍱 午餐吃什麼，想了十分鐘</div>
+    <div class="card">🙋 上課要抽人回答，還得找抽籤 App</div>
+    <div class="card">🎲 玩桌遊忘了帶骰子</div>
+  </div>
+  <div class="tip">💡 Dice Roller <b>筆記裡就能隨機抽</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫一行代碼<br><span style="color:var(--pur)">變成可以點的骰子</span></h2>
+  <div class="code"><span class="cc">在筆記裡打（行內程式碼）</span>
+`<span class="y">dice: 1d6</span>`</div>
+  <div class="arrow">↓</div>
+  <div class="res">今天的點數：<span class="chip">🎲 4</span></div>
+  <div class="tip">✨ 點一下結果，<b>就會重新擲一次</b></div>
+  <div class="tip" style="margin-top:14px;font-size:32px">📖 1d6＝擲 <b>1</b> 顆 <b>6</b> 面骰</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Dice types -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 各種骰子</span>
+  <h2>幾顆、幾面<br><span style="color:var(--pur)">自己決定</span></h2>
+  <div class="rows">
+    <div class="card"><code>1d6</code><span>一般骰子 1～6</span></div>
+    <div class="card"><code>2d6</code><span>兩顆加總 2～12</span></div>
+    <div class="card"><code>1d30</code><span>抽座號 1～30</span></div>
+    <div class="card"><code>1d100</code><span>百分比 1～100</span></div>
+  </div>
+  <div class="tip">💡 全班 30 人？<b>1d30 直接抽座號</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Table -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>從表格裡<br><span style="color:var(--pur)">隨機抽一項</span></h2>
+  <table class="tbl"><tr><th>午餐清單</th></tr><tr><td>🍜 牛肉麵</td></tr><tr class="hit"><td>🍛 咖哩飯　← 抽中！</td></tr><tr><td>🥗 沙拉</td></tr><tr><td>🍣 壽司</td></tr></table>
+  <div class="code" style="margin-top:22px;font-size:34px !important">`<span class="y">dice: [[午餐清單^menu]]</span>`</div>
+  <div class="tip" style="font-size:30px">✨ 表格加上區塊 ID，<b>就能從裡面隨機抽</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>需要隨機的時候<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🙋</div><b>課堂抽人</b><small>抽座號回答</small></div>
+    <div class="card"><div class="e">🍱</div><b>決定午餐</b><small>選擇困難救星</small></div>
+    <div class="card"><div class="e">🎲</div><b>桌遊、跑團</b><small>不用帶骰子</small></div>
+    <div class="card"><div class="e">✍️</div><b>寫作靈感</b><small>隨機抽題目</small></div>
+  </div>
+  <div class="tip">💡 隨機複習舊筆記看 <b>#88 Smart Random Note</b>；<br>做題目測驗看 <b>#143 Quiz Generator</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記裡擲骰子</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Dice Roller</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記裡打 `dice: 1d6`</p></div>
+    <div class="card"><div class="num">3</div><p>切到閱讀或預覽模式，點一下就擲 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 要用<b>半形</b>的反引號 ` 和冒號；<br>抽表格功能比較進階，先從 1d6 玩起</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">選擇困難？<br>交給骰子決定 🎲</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Trash Explorer<br>誤刪筆記一鍵救回 🗑️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想抽什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
