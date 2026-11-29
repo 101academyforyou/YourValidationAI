@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.ed{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:30px 34px;position:relative}
+.ed .tx{font-size:42px;color:var(--ink);line-height:1.6}
+.sel{background:#d9ccff;border-radius:6px;padding:0 4px}
+.menu{margin:18px 0 0 160px;background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden;width:600px}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:14px 0;font-weight:700}
+.eng{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.eng .card{padding:36px;text-align:center}
+.eng .e{font-size:52px}
+.eng b{display:block;font-size:40px;margin-top:8px;color:var(--ink)}
+.code{font-size:36px !important;line-height:1.6;padding:26px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #213</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Search on Internet</span><br>選字右鍵<br><span class="hl">直接上網查</span> 🔎</h1>
+  <p style="margin-top:40px;font-size:44px">看到不懂的詞<br>不用複製貼上</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">查資料更快</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記裡想查一個詞<br><span style="color:var(--pur)">步驟好多</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">📋 複製 → 開瀏覽器 → 貼上 → 搜尋</div>
+    <div class="card">🔀 查完再切回來，思緒都斷了</div>
+    <div class="card">📺 想查 YouTube、字典，又要換網站</div>
+  </div>
+  <div class="tip">💡 Search on Internet <b>右鍵一點就查</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>選字 → 右鍵<br><span style="color:var(--pur)">選要用哪個網站查</span></h2>
+  <div class="ed"><div class="tx">今天讀到<span class="sel">蝴蝶效應</span>這個概念，想再多了解。</div></div>
+  <div class="menu">
+    <div>📋 複製</div>
+    <div class="on">🔎 Search Google</div>
+    <div>📖 Search Wikipedia</div>
+  </div>
+  <div class="arrow">↓</div>
+  <div class="card" style="padding:26px 34px;font-size:36px;color:var(--ink)">🌐 直接打開「蝴蝶效應」的搜尋結果</div>
+  <div class="tip">✨ 不用複製、不用切視窗，<b>一點就查</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Engines -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 常用網站</span>
+  <h2>一個右鍵選單<br><span style="color:var(--pur)">多個網站任你選</span></h2>
+  <div class="eng">
+    <div class="card"><div class="e">🔎</div><b>Google</b></div>
+    <div class="card"><div class="e">📖</div><b>維基百科</b></div>
+    <div class="card"><div class="e">📺</div><b>YouTube</b></div>
+    <div class="card"><div class="e">📚</div><b>線上字典</b></div>
+  </div>
+  <div class="tip">💡 選取文字或<b>筆記標題</b>都能拿來查</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Custom -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自己加<br><span style="color:var(--pur)">常用的搜尋網站</span></h2>
+  <div class="code"><span class="cc">名稱</span>
+<span class="y">YouTube</span>
+<span class="cc">網址（{{query}} 會換成你選的字）</span>
+https://www.youtube.com/
+results?search_query=<span class="g">{{query}}</span></div>
+  <div class="tip">✨ 只要網站有搜尋網址，<b>都能加進右鍵選單</b></div>
+  <div class="tip" style="margin-top:14px;font-size:30px">🔍 找網址：在該網站搜一次，複製網址列，<br>把搜尋的字換成 {{query}}</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>邊寫邊查<br><span style="color:var(--pur)">思緒不中斷</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📚</div><b>讀書筆記</b><small>不懂的名詞馬上查</small></div>
+    <div class="card"><div class="e">🌏</div><b>學外語</b><small>單字查字典</small></div>
+    <div class="card"><div class="e">🎬</div><b>找教學影片</b><small>直接搜 YouTube</small></div>
+    <div class="card"><div class="e">✍️</div><b>寫文章</b><small>查證資料</small></div>
+  </div>
+  <div class="tip">💡 查字典看 <b>#91 Dictionary</b>；<br>維基內容抓進筆記看 <b>#105 Wikipedia</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">右鍵就能上網查</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Search on Internet</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定裡，新增想用的搜尋網站</p></div>
+    <div class="card"><div class="num">3</div><p>選取文字 → 右鍵 → 選網站搜尋 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 可設定在 Obsidian 裡開，或用<b>外部瀏覽器</b>開；<br>網路資料記得多方查證</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">選字右鍵<br>答案馬上找到 🔎</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Dynamic Highlights<br>選一個字，全篇同字一起亮 ✨</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常查哪裡</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
