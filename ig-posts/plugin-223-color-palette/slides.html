@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:36px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#7f7699}.code .g{color:#8ce99a}.code .y{color:#ffd43b}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.pal{display:flex;border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(124,77,255,.18);height:220px}
+.pal div{flex:1;display:flex;align-items:flex-end;justify-content:center;padding-bottom:16px;font-family:'JetBrains Mono',monospace;font-size:29px;font-weight:700}
+.pal.sm{height:150px}
+.lab{font-size:34px;font-weight:700;color:var(--ink);margin:18px 0 10px}
+.grad{height:150px;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.18)}
+.copy{display:inline-block;margin-top:16px;background:var(--ink);color:#fff;border-radius:12px;padding:12px 22px;font-size:32px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #223</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Color Palette</span><br>筆記裡<br><span class="hl">做配色卡</span> 🎨</h1>
+  <p style="margin-top:40px;font-size:44px">色碼變色塊<br>配色一眼就懂</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">做設計必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記裡記了色碼<br><span style="color:var(--pur)">卻看不出是什麼顏色</span> 🤔</h2>
+  <div class="code">主色 #7C4DFF
+輔色 #A88BFF
+重點 #FFE066</div>
+  <div class="pain" style="margin-top:22px">
+    <div class="card">👀 一串色碼，完全想像不出來</div>
+    <div class="card">🖼️ 要另外截圖配色，才知道搭不搭</div>
+  </div>
+  <div class="tip">💡 Color Palette 讓<b>色碼直接變色塊</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫下色碼<br><span style="color:var(--pur)">自動排成配色卡</span></h2>
+  <div class="code"><span class="cc">```</span><span class="g">palette</span>
+<span class="y">#7C4DFF, #A88BFF, #E7DCFF,
+#FFE066, #2D2640</span>
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="pal "><div style="background:#7C4DFF;color:#fff">7C4DFF</div><div style="background:#A88BFF;color:#2d2640">A88BFF</div><div style="background:#E7DCFF;color:#2d2640">E7DCFF</div><div style="background:#FFE066;color:#2d2640">FFE066</div><div style="background:#2D2640;color:#fff">2D2640</div></div>
+  <div class="tip">✨ 色塊排一排，<b>搭不搭一眼就知道</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Copy -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>點一下色塊<br><span style="color:var(--pur)">色碼自動複製</span></h2>
+  <div class="pal "><div style="background:#7C4DFF;color:#fff">7C4DFF</div><div style="background:#A88BFF;color:#2d2640">A88BFF</div><div style="background:#E7DCFF;color:#2d2640">E7DCFF</div><div style="background:#FFE066;color:#2d2640">FFE066</div><div style="background:#2D2640;color:#fff">2D2640</div></div>
+  <div style="text-align:center"><span class="copy">✅ 已複製 #7C4DFF</span></div>
+  <div class="tip">💡 直接貼到 Canva、簡報、設計軟體</div>
+  <div class="tip" style="margin-top:14px">✨ 不用再一個字一個字<b>抄色碼</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Styles -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>收集各種配色<br><span style="color:var(--pur)">整理成色票庫</span></h2>
+  <div class="lab">🌸 春天粉嫩</div>
+  <div class="pal sm"><div style="background:#FFADAD;color:#2d2640">FFADAD</div><div style="background:#FFD6A5;color:#2d2640">FFD6A5</div><div style="background:#FDFFB6;color:#2d2640">FDFFB6</div><div style="background:#CAFFBF;color:#2d2640">CAFFBF</div><div style="background:#A0C4FF;color:#2d2640">A0C4FF</div></div>
+  <div class="lab">🌊 海洋清爽</div>
+  <div class="pal sm"><div style="background:#03045E;color:#fff">03045E</div><div style="background:#0077B6;color:#fff">0077B6</div><div style="background:#00B4D8;color:#fff">00B4D8</div><div style="background:#90E0EF;color:#2d2640">90E0EF</div><div style="background:#CAF0F8;color:#2d2640">CAF0F8</div></div>
+  <div class="lab">🌈 漸層效果</div>
+  <div class="grad" style="background:linear-gradient(90deg,#7C4DFF,#A88BFF,#FFE066)"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>跟顏色有關的筆記<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📱</div><b>IG 版面</b><small>品牌色統一</small></div>
+    <div class="card"><div class="e">🎤</div><b>簡報設計</b><small>主色、輔色</small></div>
+    <div class="card"><div class="e">🏠</div><b>居家佈置</b><small>牆面、家具配色</small></div>
+    <div class="card"><div class="e">👗</div><b>穿搭靈感</b><small>色系搭配</small></div>
+  </div>
+  <div class="tip">💡 檔案上色看 <b>#129 File Color</b>；<br>標籤上色看 <b>#110 Colored Tags</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">做出配色卡</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Color Palette</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記放 palette 程式碼區塊</p></div>
+    <div class="card"><div class="num">3</div><p>貼上色碼，用逗號隔開 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 色碼可以從 Canva、配色網站複製；<br>一組 <b>3～5 色</b>最好搭配</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">色碼變色塊<br>配色一眼就懂 🎨</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Dice Roller<br>筆記裡擲骰子、隨機抽籤 🎲</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的品牌色</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

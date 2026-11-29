@@ -224,7 +224,8 @@
 | #220 | Folder Focus Mode | 檔案列表只看一個資料夾 | ✅ 完成 |
 | #221 | Sticky Notes | 筆記變成桌面便利貼 | ✅ 完成 |
 | #222 | Hotkeys for Specific Files | 常用筆記一鍵打開 | ✅ 完成 |
-| #223 | Color Palette | 筆記裡做配色卡 | 待製作 |
+| #223 | Color Palette | 筆記裡做配色卡 | ✅ 完成 |
+| #224 | Dice Roller | 筆記裡擲骰子、隨機抽籤 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
