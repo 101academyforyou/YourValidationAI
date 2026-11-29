@@ -192,7 +192,8 @@
 | #188 | Version History Diff | 比較筆記改了哪裡 | ✅ 完成 |
 | #189 | Archiver | 完成的筆記一鍵封存 | ✅ 完成 |
 | #190 | ReadItLater | 複製網址存成稍後閱讀 | ✅ 完成 |
-| #191 | Apple Books Highlights | iPad 讀書劃線匯入 | 待製作 |
+| #191 | Apple Books Highlights | 讀書劃線一鍵匯入 | ✅ 完成 |
+| #192 | Card View Mode | 筆記排成卡片牆 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
