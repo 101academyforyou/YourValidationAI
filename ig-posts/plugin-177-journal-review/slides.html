@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.panel{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:24px 26px}
+.panel h5{font-size:42px;color:var(--ink);margin-bottom:12px}
+.mem{border-left:8px solid var(--pur2);background:#f8f5ff;border-radius:0 14px 14px 0;padding:16px 20px;margin-bottom:14px}
+.mem b{display:block;font-size:34px;color:var(--pur);font-family:'JetBrains Mono',monospace}
+.mem p{font-size:40px !important;color:var(--ink) !important;line-height:1.6;margin-top:4px}
+.mem small{font-size:32px;color:var(--sub)}
+.opt{display:flex;flex-direction:column;gap:14px}
+.opt .card{display:flex;align-items:center;gap:20px;padding:28px 32px;font-size:42px;color:var(--ink)}
+.opt .e{font-size:46px}
+.opt small{display:block;font-size:32px;color:var(--sub);margin-top:4px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #177</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Journal Review</span><br>那年今天的<br><span class="hl">日記</span> 🕰️</h1>
+  <p style="margin-top:36px;font-size:42px">一年前的今天<br>你在想什麼？</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫日記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>日記寫了好幾年<br><span style="color:var(--pur)">卻從來沒翻過</span> 📚</h2>
+  <div class="pain">
+    <div class="card">📔 舊日記越來越多，沒時間看</div>
+    <div class="card">🔍 想回顧，不知道從哪篇開始</div>
+    <div class="card">💭 去年的目標和心情，都忘了</div>
+  </div>
+  <div class="tip">💡 Journal Review 每天幫你翻出<b>那年今天的日記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>打開側邊欄<br><span style="color:var(--pur)">回憶自動出現</span></h2>
+  <div class="panel"><h5>🕰️ 那年今天・11/29</h5>
+    <div class="mem"><b>1 年前・2025</b><p>第一次自己去京都旅行，楓葉超美 🍁</p></div>
+    <div class="mem"><b>2 年前・2024</b><p>下定決心每天早起運動</p></div>
+  </div>
+  <div class="tip">✨ 不用自己找，<b>同一天的舊日記自動列出來</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Periods -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>一個月前、半年前<br><span style="color:var(--pur)">也能回顧</span></h2>
+  <div class="opt">
+    <div class="card"><span class="e">🗓️</span><div>1 個月前<small>最近的進度如何</small></div></div>
+    <div class="card"><span class="e">🌗</span><div>6 個月前<small>半年前的煩惱解決了嗎</small></div></div>
+    <div class="card"><span class="e">🎂</span><div>1 年前、2 年前<small>看見自己的成長</small></div></div>
+  </div>
+  <div class="tip">💡 回顧的時間點<b>可以自己設定</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Preview -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>預覽內容<br><span style="color:var(--pur)">點一下打開</span></h2>
+  <div class="panel">
+    <div class="mem"><b>6 個月前・2026/05/29</b><p>今天讀完第一本英文小說，好有成就感！</p><small>👉 點一下打開整篇日記</small></div>
+    <div class="mem"><b>1 個月前・2026/10/29</b><p>週末整理房間，丟掉三大袋舊東西。</p><small>👉 點一下打開整篇日記</small></div>
+  </div>
+  <div class="tip">✨ 先看一小段預覽，<b>有興趣再點進去看全文</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>日記不只寫<br><span style="color:var(--pur)">也要回頭看</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🌱</div><b>看見成長</b><small>當年的煩惱</small></div>
+    <div class="card"><div class="e">🎯</div><b>目標檢視</b><small>去年說要做的事</small></div>
+    <div class="card"><div class="e">💝</div><b>美好回憶</b><small>旅行、紀念日</small></div>
+    <div class="card"><div class="e">📝</div><b>年底回顧</b><small>寫年度總結</small></div>
+  </div>
+  <div class="tip">💡 日記連續一頁看，搭配 <b>#115 Daily Notes Viewer</b>；<br>隨機翻舊筆記看 <b>#88 Smart Random Note</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">回顧那年今天</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Journal Review</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>確認日記用<b>日期當檔名</b><small>例如 2026-11-29</small></p></div>
+    <div class="card"><div class="num">3</div><p>打開側邊欄面板，看那年今天 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 日記要用<b>每日筆記</b>建立、檔名是日期，<br>外掛才找得到同一天的日記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">回頭看看<br>走了多遠 🕰️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Code Editor Shortcuts<br>整行複製、移動快捷鍵 ⌨️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫日記用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>一年前的你在幹嘛</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
