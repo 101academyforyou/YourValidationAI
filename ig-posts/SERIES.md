@@ -207,7 +207,8 @@
 | #203 | CSV Editor | 直接編輯 CSV 表格檔 | ✅ 完成 |
 | #204 | Advanced Merger | 好幾篇筆記合併成一篇 | ✅ 完成 |
 | #205 | Chinese Converter | 簡體繁體一鍵轉換 | ✅ 完成 |
-| #206 | Pretty Properties | 筆記屬性變漂亮 | 待製作 |
+| #206 | Pretty Properties | 筆記屬性變漂亮 | ✅ 完成 |
+| #207 | ePub Reader | 在 Obsidian 裡讀電子書 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
