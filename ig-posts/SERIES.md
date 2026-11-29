@@ -180,7 +180,8 @@
 | #176 | Google Calendar | 行程直接帶進日記 | ✅ 完成 |
 | #177 | Journal Review | 那年今天的日記 | ✅ 完成 |
 | #178 | Code Editor Shortcuts | 整行複製、移動快捷鍵 | ✅ 完成 |
-| #179 | Text Expander | 打幾個字自動展開長句 | 待製作 |
+| #179 | Text Expander | 打幾個字自動展開長句 | ✅ 完成 |
+| #180 | Mood Tracker | 每天心情記錄 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
