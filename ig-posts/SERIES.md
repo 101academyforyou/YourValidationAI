@@ -182,7 +182,8 @@
 | #178 | Code Editor Shortcuts | 整行複製、移動快捷鍵 | ✅ 完成 |
 | #179 | Text Expander | 打幾個字自動展開長句 | ✅ 完成 |
 | #180 | Mood Tracker | 每天心情記錄 | ✅ 完成 |
-| #181 | Webpage HTML Export | 筆記匯出成網頁檔 | 待製作 |
+| #181 | Webpage HTML Export | 筆記匯出成網頁檔 | ✅ 完成 |
+| #182 | Local Images Plus | 網路圖片自動存到本機 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
