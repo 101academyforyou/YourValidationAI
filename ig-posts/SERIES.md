@@ -190,7 +190,8 @@
 | #186 | Tag Summary | 同標籤段落自動彙整 | ✅ 完成 |
 | #187 | Writing Goals | 字數目標一目了然 | ✅ 完成 |
 | #188 | Version History Diff | 比較筆記改了哪裡 | ✅ 完成 |
-| #189 | Archiver | 完成的筆記一鍵封存 | 待製作 |
+| #189 | Archiver | 完成的筆記一鍵封存 | ✅ 完成 |
+| #190 | ReadItLater | 複製網址存成稍後閱讀 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
