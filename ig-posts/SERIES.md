@@ -159,7 +159,8 @@
 | #155 | Extended Graph | 關係圖加上圖片和顏色 | ✅ 完成 |
 | #156 | Docxer | Word 檔直接在 Obsidian 打開 | ✅ 完成 |
 | #157 | Auto Classifier | AI 自動幫筆記加標籤 | ✅ 完成 |
-| #158 | Mononote | 同一篇筆記不重複開分頁 | 待製作 |
+| #158 | Mononote | 同一篇筆記不重複開分頁 | ✅ 完成 |
+| #159 | Front Matter Title | 用屬性標題取代檔名 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

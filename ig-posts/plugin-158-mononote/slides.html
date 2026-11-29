@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.tabs{display:flex;gap:6px;background:#2b2540;border-radius:16px 16px 0 0;padding:12px 12px 0;overflow:hidden}
+.tabs span{flex:0 0 auto;background:#3b3355;color:#cfc6e6;font-size:33px;padding:16px 20px;border-radius:12px 12px 0 0;white-space:nowrap}
+.tabs span.on{background:#fff;color:var(--ink);font-weight:700}
+.tabs span.dup{background:#5c2b3a;color:#ffc9c9}
+.pane{background:#fff;border-radius:0 0 16px 16px;padding:26px 30px;font-size:37px;color:#4b4462;box-shadow:0 12px 36px rgba(60,40,120,.18)}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:12px 0;font-weight:700}
+.link{display:inline-block;color:var(--pur);font-weight:700;text-decoration:underline;text-underline-offset:6px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #158</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Mononote</span><br>同一篇筆記<br><span class="hl">不重複開分頁</span> 📑</h1>
+  <p style="margin-top:40px;font-size:44px">分頁不再越開越多<br>畫面清爽好找</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">分頁爆炸必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>分頁越開越多<br><span style="color:var(--pur)">還一堆重複的</span> 😵</h2>
+  <div class="pain">
+    <div class="card">📑 同一篇筆記，開了三個分頁</div>
+    <div class="card">🔍 想找某篇，要一個個點過去</div>
+    <div class="card">✏️ 在 A 分頁改，B 分頁看到舊畫面</div>
+  </div>
+  <div class="tip">💡 Mononote 讓每篇筆記<b>只開一個分頁</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Before/After -->
+<section class="s mid">
+  <span class="step">前後對比</span>
+  <h2>分頁列<br><span style="color:var(--pur)">乾淨多了</span></h2>
+  <div class="lbl" style="color:var(--sub)">😵 原本</div>
+  <div class="tabs"><span>📄 讀書心得</span><span class="dup">📄 番茄鐘</span><span class="dup">📄 番茄鐘</span><span class="dup on" style="background:#fff;color:#c92a2a">📄 番茄鐘</span></div>
+  <div class="pane">同一篇開了 3 次 ⚠️</div>
+  <div class="arrow">↓ 裝了 Mononote</div>
+  <div class="lbl" style="color:var(--pur)">😍 之後</div>
+  <div class="tabs"><span>📄 讀書心得</span><span class="on">📄 番茄鐘</span></div>
+  <div class="pane">每篇只開一次 ✅</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Jump -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最核心</span>
+  <h2>點已經開的筆記<br><span style="color:var(--pur)">直接跳過去</span></h2>
+  <div class="pane" style="border-radius:16px">今天讀書用了 <span class="link">番茄鐘</span>，效果很好</div>
+  <div class="arrow">↓ 點連結</div>
+  <div class="tabs"><span>📄 讀書心得</span><span class="on">📄 番茄鐘 ✨</span></div>
+  <div class="pane">切換到已經開著的分頁，不會再多開一個</div>
+  <div class="tip">💡 點連結、搜尋、快速切換開筆記，<br><b>都不會重複開分頁</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Simple -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>裝好就生效<br><span style="color:var(--pur)">不用任何設定</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">⚡</div><b>零設定</b><small>啟用就開始作用</small></div>
+    <div class="card"><div class="e">🪶</div><b>超輕量</b><small>不會拖慢速度</small></div>
+    <div class="card"><div class="e">🖥️</div><b>電腦好用</b><small>多分頁時最有感</small></div>
+    <div class="card"><div class="e">🧹</div><b>畫面清爽</b><small>分頁列不再塞爆</small></div>
+  </div>
+  <div class="tip">✨ 只做一件事：<b>同一篇筆記只開一次</b>，<br>簡單又實用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>常開很多分頁<br><span style="color:var(--pur)">的人最有感</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🔗</div><b>愛點連結</b><small>筆記跳來跳去</small></div>
+    <div class="card"><div class="e">✍️</div><b>寫長文</b><small>參考很多篇</small></div>
+    <div class="card"><div class="e">🎓</div><b>做研究</b><small>資料開一整排</small></div>
+    <div class="card"><div class="e">💻</div><b>小螢幕</b><small>分頁列空間有限</small></div>
+  </div>
+  <div class="tip">💡 分頁太多想直排，看 <b>#99 Vertical Tabs</b>；<br>快速切換分頁看 <b>#60 Tab Switcher</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>2 步驟<br><span style="color:var(--pur)">分頁變清爽</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Mononote</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>照常開筆記，重複的分頁不見了 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 如果想<b>故意並排看同一篇</b>（例如上下對照），<br>可以暫時停用外掛</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一篇筆記<br>一個分頁 📑</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Front Matter Title<br>用屬性標題取代檔名 🪪</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你平常開幾個分頁</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
