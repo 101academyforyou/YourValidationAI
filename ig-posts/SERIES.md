@@ -189,7 +189,8 @@
 | #185 | Language Learner | 外文單字查詢、自動建單字本 | ✅ 完成 |
 | #186 | Tag Summary | 同標籤段落自動彙整 | ✅ 完成 |
 | #187 | Writing Goals | 字數目標一目了然 | ✅ 完成 |
-| #188 | Version History Diff | 比較筆記改了哪裡 | 待製作 |
+| #188 | Version History Diff | 比較筆記改了哪裡 | ✅ 完成 |
+| #189 | Archiver | 完成的筆記一鍵封存 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
