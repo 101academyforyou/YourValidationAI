@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.notes{display:flex;flex-direction:column;gap:12px}
+.nt{background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(124,77,255,.1);padding:22px 26px;font-size:40px !important;color:var(--ink);line-height:1.6}
+.nt small{display:block;font-size:30px !important;color:var(--sub)}
+.tg{color:var(--pur);font-weight:700;background:#f3efff;border-radius:8px;padding:0 8px}
+.code{font-size:42px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#7f7699}.code .kk{color:#c3a6ff}.code .g{color:#8ce99a}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.sum{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 30px;border:3px solid var(--pur2)}
+.sum h4{font-size:44px !important;color:var(--ink);margin-bottom:10px}
+.sum .it{border-left:6px solid var(--pur2);padding:6px 16px;margin:10px 0;font-size:40px !important;color:var(--ink);line-height:1.5}
+.sum .it small{display:block;font-size:30px !important;color:var(--pur)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #186</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Tag Summary</span><br>同標籤段落<br><span class="hl">自動彙整</span> 🏷️</h1>
+  <p style="margin-top:40px;font-size:44px">散在各篇的靈感<br>集中在一頁看</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">靈感收集必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>好點子記在<br><span style="color:var(--pur)">各篇日記裡</span> 😵</h2>
+  <div class="pain">
+    <div class="card">💡 靈感散在幾十篇筆記，找不回來</div>
+    <div class="card">🏷️ 標籤搜尋只看到筆記，不是那一段</div>
+    <div class="card">📋 想整理，要一段段複製貼上</div>
+  </div>
+  <div class="tip">💡 Tag Summary 把<b>同標籤的段落集中起來</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>平常寫段落<br><span style="color:var(--pur)">順手加標籤</span></h2>
+  <div class="notes">
+    <div class="nt"><small>📔 11/20 日記</small>做一集外掛比較圖卡 <span class="tg">#靈感</span></div>
+    <div class="nt"><small>📔 11/24 日記</small>直播示範日記範本 <span class="tg">#靈感</span></div>
+    <div class="nt"><small>📝 讀書筆記</small>把書摘做成 IG 輪播 <span class="tg">#靈感</span></div>
+  </div>
+  <div class="tip">✨ 段落寫在哪篇都沒關係，<b>有標籤就抓得到</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Summary -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>一個區塊<br><span style="color:var(--pur)">全部彙整</span></h2>
+  <div class="code"><span class="cc">```</span><span class="g">add-summary</span>
+<span class="kk">tags:</span> #靈感
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="sum"><h4>💡 靈感總整理</h4>
+    <div class="it"><small>11/20 日記</small>做一集外掛比較圖卡</div>
+    <div class="it"><small>11/24 日記</small>直播示範日記範本</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Source -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>附上來源<br><span style="color:var(--pur)">點了就回原文</span></h2>
+  <div class="sum"><h4>📚 #好句子</h4>
+    <div class="it"><small>📎 原子習慣.md</small>每天進步 1%，一年後會進步 37 倍</div>
+    <div class="it"><small>📎 深度工作力.md</small>專注是這個時代的超能力</div></div>
+  <div class="tip">✨ 每段都有<b>來源連結</b>，也能同時篩選好幾個標籤</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>主題資料<br><span style="color:var(--pur)">自動集合</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">💡</div><b>#靈感</b><small>創作點子一頁看</small></div>
+    <div class="card"><div class="e">📚</div><b>#好句子</b><small>書摘金句彙整</small></div>
+    <div class="card"><div class="e">✅</div><b>#決議</b><small>會議決定事項</small></div>
+    <div class="card"><div class="e">❓</div><b>#問題</b><small>待解決的疑問</small></div>
+  </div>
+  <div class="tip">💡 更進階的查詢看 <b>#6 Dataview</b>；<br>只想整理標籤名稱看 <b>#24 Tag Wrangler</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">靈感集中管理</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Tag Summary</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>平常在段落後面加標籤</p></div>
+    <div class="card"><div class="num">3</div><p>新增一篇筆記，放彙整區塊 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 標籤要寫在<b>同一段</b>才會被抓到；<br>一段一個重點最好整理</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">散落的靈感<br>一頁收齊 🏷️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Writing Goals<br>字數目標一目了然 🎯</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常用哪個標籤</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

@@ -187,7 +187,8 @@
 | #183 | Diagrams | 專業流程圖、架構圖 | ✅ 完成 |
 | #184 | Daily Activity | 今天改了哪些筆記 | ✅ 完成 |
 | #185 | Language Learner | 外文單字查詢、自動建單字本 | ✅ 完成 |
-| #186 | Tag Summary | 同標籤段落自動彙整 | 待製作 |
+| #186 | Tag Summary | 同標籤段落自動彙整 | ✅ 完成 |
+| #187 | Writing Goals | 字數目標一目了然 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
