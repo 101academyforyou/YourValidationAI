@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.img{background:#fff;border-radius:16px;box-shadow:0 16px 44px rgba(40,20,90,.25);padding:28px 32px;position:relative}
+.img h4{font-size:44px;color:var(--ink);margin-bottom:10px}
+.img p{font-size:38px;line-height:1.7;color:#4b4462}
+.img .wm{position:absolute;right:20px;bottom:14px;font-size:28px;color:#b9addb;font-weight:700}
+.img .au{display:flex;align-items:center;gap:14px;margin-top:16px;padding-top:14px;border-top:2px solid #f1eef8}
+.img .au i{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#b197fc,#7c4dff);display:block}
+.img .au b{font-size:33px;color:var(--ink)}
+.tagpng{display:inline-block;background:var(--pur);color:#fff;font-size:26px;font-weight:700;border-radius:8px;padding:4px 14px;position:absolute;top:-16px;left:24px}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:12px 0;font-weight:700}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.28);padding:10px;width:620px}
+.menu div{font-size:40px;padding:12px 18px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.opt{display:flex;flex-direction:column;gap:14px}
+.opt .card{display:flex;align-items:center;justify-content:space-between;padding:26px 32px;font-size:39px;color:var(--ink)}
+.opt .card b{color:var(--pur);font-family:'JetBrains Mono',monospace}
+.split{display:flex;gap:14px}
+.split .img{flex:1;padding:20px}
+.split .img p{font-size:27px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #169</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Export Image</span><br>筆記一鍵<br><span class="hl">轉成圖片</span> 🖼️</h1>
+  <p style="margin-top:40px;font-size:44px">分享到 IG、LINE<br>不用再截圖拼接</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛分享必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想分享筆記<br><span style="color:var(--pur)">截圖截半天</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📸 筆記太長，要截好幾張</div>
+    <div class="card">✂️ 截圖還要裁切、拼接</div>
+    <div class="card">😕 截出來字太小、不好看</div>
+  </div>
+  <div class="tip">💡 Export Image 把<b>整篇筆記轉成一張圖</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>右鍵選匯出<br><span style="color:var(--pur)">圖片就產生</span></h2>
+  <div class="menu"><div>📋 複製</div><div class="on">🖼️ 匯出成圖片</div></div>
+  <div class="arrow">↓</div>
+  <div class="img"><span class="tagpng">PNG</span><h4>📖 原子習慣 3 個重點</h4><p>1. 每天進步 1%<br>2. 建立系統，不只設目標<br>3. 讓好習慣變簡單</p></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Watermark -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>加上作者資訊<br><span style="color:var(--pur)">和浮水印</span></h2>
+  <div class="img"><h4>📖 原子習慣 3 個重點</h4><p>1. 每天進步 1%<br>2. 建立系統，不只設目標</p>
+    <div class="au"><i></i><b>Salima 老師 ｜ @ai.help.365</b></div><span class="wm">© ai.help.365</span></div>
+  <div class="tip">💡 分享出去也看得出<b>是你做的</b>，<br>不怕被直接拿走</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Options -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>寬度、解析度<br><span style="color:var(--pur)">自己調</span></h2>
+  <div class="opt">
+    <div class="card">📏 圖片寬度<b>1080px</b></div>
+    <div class="card">🔍 解析度<b>2x 高清</b></div>
+    <div class="card">📑 太長自動分頁<b>開啟</b></div>
+    <div class="card">✂️ 只匯出選取段落<b>可以</b></div>
+  </div>
+  <div class="tip">✨ 長筆記可以<b>切成好幾張</b>，剛好做成輪播圖</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>筆記變成<br><span style="color:var(--pur)">分享圖卡</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📱</div><b>IG 圖卡</b><small>讀書心得分享</small></div>
+    <div class="card"><div class="e">💬</div><b>LINE 群組</b><small>會議重點傳給大家</small></div>
+    <div class="card"><div class="e">🎓</div><b>上課講義</b><small>重點整理給學生</small></div>
+    <div class="card"><div class="e">📝</div><b>部落格配圖</b><small>摘要做成圖</small></div>
+  </div>
+  <div class="tip">💡 要正式文件用 <b>#69 Better Export PDF</b>；<br>只想快速分享，轉圖片最方便</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記變圖片</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Export Image</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定作者名稱、浮水印</p></div>
+    <div class="card"><div class="num">3</div><p>打開筆記，右鍵或指令匯出 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 可以直接<b>複製到剪貼簿</b>，<br>貼到聊天軟體超快</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">筆記一鍵<br>變分享圖卡 🖼️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Extract Highlights<br>一鍵整理劃線重點 🖍️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都分享到哪</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
