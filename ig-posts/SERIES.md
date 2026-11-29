@@ -200,7 +200,8 @@
 | #196 | Checklist | 所有待辦集中一個面板 | ✅ 完成 |
 | #197 | Task Progress Bar | 待辦完成度進度條 | ✅ 完成 |
 | #198 | YTranscript | YouTube 字幕一鍵抓進筆記 | ✅ 完成 |
-| #199 | Auto Template Trigger | 新筆記自動套範本 | 待製作 |
+| #199 | Auto Template Trigger | 新筆記自動套範本 | ✅ 完成 |
+| #200 | 3D Graph | 關係圖變立體 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
