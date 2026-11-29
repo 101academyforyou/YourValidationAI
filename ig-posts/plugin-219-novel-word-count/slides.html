@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.fx{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:14px 0}
+.fx .r{display:flex;align-items:center;gap:16px;padding:16px 30px;font-size:38px;color:var(--ink)}
+.fx .r .t{flex:1}
+.fx .r.sub{padding-left:76px}
+.fx .r.fd{font-weight:700}
+.cnt{font-size:32px;color:var(--pur);font-weight:700;white-space:nowrap;font-family:'JetBrains Mono','Noto Sans TC',monospace}
+.fx .r.fd .cnt{background:#f0eaff;padding:4px 16px;border-radius:999px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.opts .card{padding:26px;text-align:center}
+.opts .e{font-size:48px}
+.opts b{display:block;font-size:36px;margin-top:8px;color:var(--ink)}
+.opts small{display:block;font-size:30px;color:var(--pur);margin-top:6px;font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #219</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Novel Word Count</span><br>檔案列表<br><span class="hl">直接顯示字數</span> 📝</h1>
+  <p style="margin-top:40px;font-size:44px">每篇寫了多少字<br>不用點開就知道</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫作的人必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想知道寫了多少字<br><span style="color:var(--pur)">要一篇篇點開</span> 😮‍💨</h2>
+  <div class="pain">
+    <div class="card">🔍 每篇字數，只能打開才看得到</div>
+    <div class="card">📂 整個資料夾總共幾字，完全不知道</div>
+    <div class="card">✂️ 哪篇太長、哪篇太短，看不出來</div>
+  </div>
+  <div class="tip">💡 Novel Word Count <b>字數直接標在檔名旁</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>裝好就生效<br><span style="color:var(--pur)">檔名旁出現字數</span></h2>
+  <div class="fx">
+    <div class="r fd"><span class="t">📁 部落格文章</span><span class="cnt">5,860 字</span></div>
+    <div class="r sub"><span class="t">📄 新手入門指南</span><span class="cnt">2,340</span></div>
+    <div class="r sub"><span class="t">📄 外掛推薦清單</span><span class="cnt">1,980</span></div>
+    <div class="r sub"><span class="t">📄 旅行心得</span><span class="cnt">1,540</span></div>
+  </div>
+  <div class="tip">✨ 資料夾會<b>自動加總</b>裡面所有筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Folder -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>資料夾總字數<br><span style="color:var(--pur)">一眼看進度</span></h2>
+  <div class="fx">
+    <div class="r fd"><span class="t">📁 我的小說</span><span class="cnt">32,400 字</span></div>
+    <div class="r sub"><span class="t">📁 第一章</span><span class="cnt">12,800</span></div>
+    <div class="r sub"><span class="t">📁 第二章</span><span class="cnt">11,500</span></div>
+    <div class="r sub"><span class="t">📁 第三章</span><span class="cnt">8,100</span></div>
+  </div>
+  <div class="tip">💡 目標 5 萬字？<b>還差多少一看就知道</b></div>
+  <div class="tip" style="margin-top:14px">📚 哪一章特別短？<b>比一比就發現</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Options -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不只字數<br><span style="color:var(--pur)">想看什麼自己選</span></h2>
+  <div class="opts">
+    <div class="card"><div class="e">🔤</div><b>字數</b><small>2,340 字</small></div>
+    <div class="card"><div class="e">⏱️</div><b>閱讀時間</b><small>約 6 分鐘</small></div>
+    <div class="card"><div class="e">📄</div><b>頁數</b><small>約 5 頁</small></div>
+    <div class="card"><div class="e">🗓️</div><b>建立日期</b><small>2026/3/12</small></div>
+  </div>
+  <div class="tip">✨ 在設定裡選<b>要顯示哪一種</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有字數要求的時候<br><span style="color:var(--pur)">最好用</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📖</div><b>寫小說</b><small>每章字數追蹤</small></div>
+    <div class="card"><div class="e">🎓</div><b>寫報告論文</b><small>對照字數要求</small></div>
+    <div class="card"><div class="e">✍️</div><b>寫部落格</b><small>篇幅控制</small></div>
+    <div class="card"><div class="e">📱</div><b>社群貼文</b><small>文案長短一眼看</small></div>
+  </div>
+  <div class="tip">💡 單篇即時字數看 <b>#42 Better Word Count</b>；<br>寫作目標看 <b>#187 Writing Goals</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">字數一眼看</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Novel Word Count</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>檔案列表自動出現字數</p></div>
+    <div class="card"><div class="num">3</div><p>設定裡選要顯示字數、時間或頁數 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 中文字數的算法要確認設定；<br>筆記很多時，第一次計算會花一點時間</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫了多少字<br>檔案列表就看到 📝</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Folder Focus Mode<br>檔案列表只看一個資料夾 🎯</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你寫了幾字</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

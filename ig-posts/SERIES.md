@@ -220,7 +220,8 @@
 | #216 | Table Generator | 拉格子一秒插入表格 | ✅ 完成 |
 | #217 | Note Status | 筆記標上草稿、完成狀態 | ✅ 完成 |
 | #218 | Paste Reformatter | 貼上內容自動整理格式 | ✅ 完成 |
-| #219 | Novel Word Count | 檔案列表直接顯示字數 | 待製作 |
+| #219 | Novel Word Count | 檔案列表直接顯示字數 | ✅ 完成 |
+| #220 | Folder Focus Mode | 檔案列表只看一個資料夾 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
