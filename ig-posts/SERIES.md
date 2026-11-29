@@ -194,7 +194,8 @@
 | #190 | ReadItLater | 複製網址存成稍後閱讀 | ✅ 完成 |
 | #191 | Apple Books Highlights | 讀書劃線一鍵匯入 | ✅ 完成 |
 | #192 | Card View Mode | 筆記排成卡片牆 | ✅ 完成 |
-| #193 | Reading Time | 文章要讀幾分鐘一看就知道 | 待製作 |
+| #193 | Reading Time | 文章要讀幾分鐘一看就知道 | ✅ 完成 |
+| #194 | File Hider | 隱藏不想看到的資料夾 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
