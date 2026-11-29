@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.tree{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px 22px}
+.tree div{font-size:44px !important;padding:9px 12px;color:var(--ink)}
+.tree .i1{padding-left:48px}
+.tree .hl2{background:#f3efff;border-radius:8px;color:var(--pur);font-weight:700}
+.menu{background:#fff;border-radius:16px;box-shadow:0 14px 34px rgba(60,40,120,.28);padding:10px;width:600px;margin:14px 0 0 90px}
+.menu div{font-size:42px !important;padding:12px 18px;border-radius:10px;color:var(--ink)}
+.menu div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.doc{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 30px;border:3px solid var(--pur2)}
+.doc h4{font-size:44px !important;color:var(--ink);margin-bottom:8px}
+.doc .h{font-size:41px !important;color:var(--pur);font-weight:700;margin-top:10px}
+.doc p{font-size:38px !important;color:#4b4462 !important;line-height:1.6}
+.opt{display:flex;flex-direction:column;gap:14px}
+.opt .card{display:flex;align-items:center;gap:20px;padding:30px 32px;font-size:42px !important;color:var(--ink)}
+.opt .e{font-size:46px}
+.opt small{display:block;font-size:33px !important;color:var(--sub);margin-top:4px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #204</span>
+  <h1 style="margin-top:70px;font-size:86px"><span style="color:var(--pur)">Advanced Merger</span><br>好幾篇筆記<br><span class="hl">合併成一篇</span> 🧷</h1>
+  <p style="margin-top:36px;font-size:42px">一個資料夾<br>一鍵變成完整文件</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫長文必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>內容分成好幾篇寫<br><span style="color:var(--pur)">要交時卻得合併</span> 😩</h2>
+  <div class="pain">
+    <div class="card">📑 每章一篇筆記，最後要拼成一份</div>
+    <div class="card">📋 一篇篇複製貼上，好花時間</div>
+    <div class="card">🔀 貼著貼著，順序就亂了</div>
+  </div>
+  <div class="tip">💡 Advanced Merger <b>一鍵把資料夾合併成一篇</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>資料夾按右鍵<br><span style="color:var(--pur)">選合併</span></h2>
+  <div class="tree"><div class="hl2">📁 期末報告</div><div class="i1">📄 01 前言</div><div class="i1">📄 02 研究方法</div><div class="i1">📄 03 結論</div></div>
+  <div class="menu"><div>✏️ 重新命名</div><div class="on">🧷 合併資料夾內的筆記</div></div>
+  <div class="tip">✨ 不用一篇篇複製，<b>右鍵選一下就好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Result -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>依順序合併<br><span style="color:var(--pur)">變成一篇完整文件</span></h2>
+  <div class="doc"><h4>📄 期末報告（合併）</h4>
+    <div class="h"># 01 前言</div><p>本研究想探討……</p>
+    <div class="h"># 02 研究方法</div><p>採用問卷調查……</p>
+    <div class="h"># 03 結論</div><p>結果發現……</p></div>
+  <div class="tip">💡 依檔名排序合併，<b>檔名加上編號</b>就不會亂</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Options -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>合併方式<br><span style="color:var(--pur)">可以調整</span></h2>
+  <div class="opt">
+    <div class="card"><span class="e">🏷️</span><div>檔名當標題<small>每段自動加上標題</small></div></div>
+    <div class="card"><span class="e">📂</span><div>包含子資料夾<small>多層也能一起合併</small></div></div>
+    <div class="card"><span class="e">🛡️</span><div>原本的筆記保留<small>合併成新的一篇</small></div></div>
+  </div>
+  <div class="tip">✨ 照你的需求設定，<b>合併結果更整齊</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>分開寫<br><span style="color:var(--pur)">一起交</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎓</div><b>報告論文</b><small>各章合成一份</small></div>
+    <div class="card"><div class="e">📖</div><b>電子書</b><small>章節合併匯出</small></div>
+    <div class="card"><div class="e">📔</div><b>月度日記</b><small>一個月合成一篇</small></div>
+    <div class="card"><div class="e">📚</div><b>課程講義</b><small>單元整合</small></div>
+  </div>
+  <div class="tip">💡 反過來把長文拆開看 <b>#45 Note Refactor</b>；<br>合併後匯出 PDF 看 <b>#69 Better Export PDF</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記一鍵合併</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Advanced Merger</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>檔名加上 01、02 編號排順序</p></div>
+    <div class="card"><div class="num">3</div><p>資料夾按右鍵，選合併 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 合併前先確認<b>順序</b>；長篇寫作也可以<br>搭配 <b>#72 Longform</b> 管理章節</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">分開寫好<br>一鍵合併 🧷</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Chinese Converter<br>簡體繁體一鍵轉換 🔄</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你都怎麼寫長文</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
