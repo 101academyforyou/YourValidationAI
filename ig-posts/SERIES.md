@@ -211,7 +211,8 @@
 | #207 | ePub Reader | 在 Obsidian 裡讀電子書 | ✅ 完成 |
 | #208 | Desmos | 筆記裡畫數學函數圖 | ✅ 完成 |
 | #209 | Numerals | 筆記裡直接算數學 | ✅ 完成 |
-| #210 | QR Code | 網址、文字變 QR Code | 待製作 |
+| #210 | QR Code | 網址、文字變 QR Code | ✅ 完成 |
+| #211 | Link Converter | 連結格式一鍵互轉 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
