@@ -167,7 +167,8 @@
 | #163 | Attachment Management | 附件自動分資料夾 | ✅ 完成 |
 | #164 | Sticky Heading | 捲動時標題固定在上方 | ✅ 完成 |
 | #165 | Meld Encrypt | 私密筆記加上密碼 | ✅ 完成 |
-| #166 | Ledger | 用 Obsidian 記帳 | 待製作 |
+| #166 | Ledger | 用 Obsidian 記帳 | ✅ 完成 |
+| #167 | Progressbar | 今年過了多少一眼看到 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
