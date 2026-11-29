@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:40px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .y{color:#ffd479}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.note{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:28px 32px;font-size:39px;line-height:1.75;color:var(--ink)}
+.note.ok{border:3px solid var(--pur2)}
+.note h4{font-size:42px;margin-bottom:8px}
+.wx{display:inline-block;background:#e7f5ff;color:#1971c2;border-radius:12px;padding:4px 16px;font-weight:700}
+.wcard{background:linear-gradient(135deg,#74c0fc,#4dabf7);border-radius:22px;padding:28px 32px;color:#fff;display:flex;align-items:center;gap:26px;box-shadow:0 14px 40px rgba(25,113,194,.3)}
+.wcard .e{font-size:110px}
+.wcard b{font-size:76px;font-family:'JetBrains Mono',monospace;color:#fff !important}
+.wcard p{font-size:38px;margin-top:4px;color:#fff !important}
+.wcard small{display:block;font-size:31px;color:#fff !important;opacity:.95;margin-top:4px}
+.week{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.week .card{padding:20px 8px;text-align:center}
+.week small{display:block;font-size:31px;color:var(--sub)}
+.week .e{font-size:62px;margin:6px 0}
+.week b{font-size:35px;color:var(--ink);font-family:'JetBrains Mono',monospace}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #174</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Weather</span><br>天氣自動<br><span class="hl">寫進日記</span> 🌤️</h1>
+  <p style="margin-top:40px;font-size:44px">晴天雨天<br>日記自動幫你記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫日記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>日記想記天氣<br><span style="color:var(--pur)">卻每次都忘</span> 🤔</h2>
+  <div class="pain">
+    <div class="card">☁️ 想不起來那天是晴天還雨天</div>
+    <div class="card">📱 要另外開天氣 App 查</div>
+    <div class="card">🌡️ 溫度、天氣要自己打字</div>
+  </div>
+  <div class="tip">💡 Weather 外掛<b>自動把天氣寫進日記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>放一個代碼<br><span style="color:var(--pur)">天氣自動填好</span></h2>
+  <div class="code">天氣：<span class="y">%weather%</span></div>
+  <div class="arrow">↓ 自動變成</div>
+  <div class="note ok">天氣：<span class="wx">🌤️ 晴時多雲 22°C</span></div>
+  <div class="tip">✨ 搭配日記範本，<b>每天打開就有當天天氣</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Diary -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>日記開頭<br><span style="color:var(--pur)">自動記下天氣</span></h2>
+  <div class="note ok"><h4>🗓️ 11/29 日記</h4>
+    <span class="wx">🌧️ 小雨 18°C</span><br>
+    下雨天在家整理筆記，<br>泡了一壺熱茶，很放鬆。</div>
+  <div class="tip">💡 回頭看日記，<b>連那天的天氣都想得起來</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Status -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>現在的天氣<br><span style="color:var(--pur)">隨時看得到</span></h2>
+  <div class="wcard"><span class="e">🌤️</span><div><b>22°C</b><p>台北・晴時多雲</p><small>體感 23°C ・ 濕度 70%</small></div></div>
+  <div class="week" style="margin-top:18px">
+    <div class="card"><small>週六</small><div class="e">☀️</div><b>24°</b></div>
+    <div class="card"><small>週日</small><div class="e">🌦️</div><b>21°</b></div>
+    <div class="card"><small>週一</small><div class="e">🌧️</div><b>18°</b></div>
+    <div class="card"><small>週二</small><div class="e">⛅</div><b>20°</b></div>
+  </div>
+  <div class="tip">✨ 規劃出門、週末活動，<b>不用切去天氣 App</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>天氣也是<br><span style="color:var(--pur)">生活的紀錄</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📔</div><b>每日日記</b><small>記下當天天氣</small></div>
+    <div class="card"><div class="e">✈️</div><b>旅行筆記</b><small>每天天氣都留著</small></div>
+    <div class="card"><div class="e">🌱</div><b>種植紀錄</b><small>天氣和植物狀況</small></div>
+    <div class="card"><div class="e">🏃</div><b>運動紀錄</b><small>天氣好不好跑步</small></div>
+  </div>
+  <div class="tip">💡 日記範本自動建立，看 <b>#4 Templater</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">日記有天氣</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Weather</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>外掛設定城市和溫度單位<small>部分要填天氣服務的 API Key</small></p></div>
+    <div class="card"><div class="num">3</div><p>日記範本放天氣代碼 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 需要<b>連網</b>才抓得到天氣；<br>補寫以前的日記，抓到的會是今天的天氣</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每一天的天氣<br>都留在日記裡 🌤️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Custom Frames<br>常用網頁開在 Obsidian 裡 🪟</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>寫日記用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你那邊今天天氣</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
