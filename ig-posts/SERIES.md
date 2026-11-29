@@ -203,7 +203,8 @@
 | #199 | Auto Template Trigger | 新筆記自動套範本 | ✅ 完成 |
 | #200 | 3D Graph | 關係圖變立體 | ✅ 完成 |
 | #201 | List Callouts | 清單項目加上顏色標記 | ✅ 完成 |
-| #202 | Spoilers | 答案先遮住，點了才看 | 待製作 |
+| #202 | Spoilers | 答案先遮住，點了才看 | ✅ 完成 |
+| #203 | CSV Editor | 直接編輯 CSV 表格檔 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

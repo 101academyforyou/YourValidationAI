@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:40px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#7f7699}.code .g{color:#8ce99a}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.q{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:24px 30px}
+.q h5{font-size:42px;color:var(--ink);margin-bottom:12px}
+.sp{position:relative;border-radius:14px;padding:24px 26px;font-size:41px;color:var(--ink);background:#f3efff;overflow:hidden}
+.sp .blur{filter:blur(12px);user-select:none}
+.sp .cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:36px;color:var(--pur);font-weight:700;background:repeating-linear-gradient(45deg,#e7dcff 0 18px,#efe7ff 18px 36px);border:3px dashed var(--pur2);border-radius:14px}
+.sp.open{background:#ebfbee;border:3px solid #40c057}
+.vs{display:flex;flex-direction:column;gap:14px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #202</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Spoilers</span><br>答案先遮住<br><span class="hl">點了才看</span> 🫣</h1>
+  <p style="margin-top:40px;font-size:44px">筆記變成小考卷<br>複習更有效</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">考前複習必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>複習筆記<br><span style="color:var(--pur)">答案一眼就看到</span> 😅</h2>
+  <div class="pain">
+    <div class="card">👀 題目和答案寫在一起，忍不住偷看</div>
+    <div class="card">📖 只會重看，不知道自己真的記住沒</div>
+    <div class="card">🃏 做記憶卡片又太麻煩</div>
+  </div>
+  <div class="tip">💡 Spoilers 把<b>答案先遮起來</b>，點了才顯示！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>答案放進區塊<br><span style="color:var(--pur)">自動被遮住</span></h2>
+  <div class="code"><span class="cc">```</span><span class="g">spoiler</span>
+答案：葉綠體
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="sp"><span class="blur">答案：葉綠體</span><span class="cover">🫣 點一下顯示答案</span></div>
+  <div class="tip">✨ 答案被遮住，<b>點一下才會顯示</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Quiz -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>先想答案<br><span style="color:var(--pur)">再點開對答案</span></h2>
+  <div class="vs">
+    <div class="q"><h5>Q：光合作用在哪裡進行？</h5><div class="sp"><span class="blur">葉綠體</span><span class="cover">🫣 點一下顯示</span></div></div>
+    <div class="q"><h5>Q：光合作用在哪裡進行？</h5><div class="sp open">✅ 葉綠體</div></div>
+  </div>
+  <div class="tip">💡 先在腦中回想，<b>主動回憶</b>記得最牢</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Other -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不只答案<br><span style="color:var(--pur)">這些也能遮</span></h2>
+  <div class="vs">
+    <div class="q"><h5>🎬 電影心得</h5><div class="sp"><span class="blur">結局主角其實是…</span><span class="cover">⚠️ 劇透警告，點了才看</span></div></div>
+    <div class="q"><h5>🔑 私人備註</h5><div class="sp"><span class="blur">會員編號 A1234</span><span class="cover">🙈 不想被旁人瞄到</span></div></div>
+  </div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>筆記變成<br><span style="color:var(--pur)">互動小考</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🎒</div><b>考前複習</b><small>題目＋答案</small></div>
+    <div class="card"><div class="e">🔤</div><b>背單字</b><small>中文先遮住</small></div>
+    <div class="card"><div class="e">🎬</div><b>影劇心得</b><small>劇透先藏好</small></div>
+    <div class="card"><div class="e">👩‍🏫</div><b>出練習題</b><small>給學生自我測驗</small></div>
+  </div>
+  <div class="tip">💡 系統化背誦用 <b>#17 Spaced Repetition</b>；<br>AI 出考題看 <b>#143 Quiz Generator</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">答案藏起來</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Spoilers</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>答案放進 spoiler 區塊</p></div>
+    <div class="card"><div class="num">3</div><p>切到閱讀模式，點一下顯示 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 只是<b>畫面遮住</b>，不是加密；<br>真正私密的內容用 <b>#165 Meld Encrypt</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">先想再看<br>記得更牢 🫣</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">CSV Editor<br>直接編輯 CSV 表格檔 🧮</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>考前用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在準備什麼考試</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
