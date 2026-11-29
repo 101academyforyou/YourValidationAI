@@ -174,7 +174,8 @@
 | #170 | Extract Highlights | 一鍵整理劃線重點 | ✅ 完成 |
 | #171 | Kobo Highlights Importer | Kobo 電子書劃線匯入 | ✅ 完成 |
 | #172 | Markdown Furigana | 日文漢字標上假名 | ✅ 完成 |
-| #173 | Contacts | 人脈和生日一次管理 | 待製作 |
+| #173 | Contacts | 人脈和生日一次管理 | ✅ 完成 |
+| #174 | Weather | 天氣自動寫進日記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
