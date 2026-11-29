@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.ed{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.14);padding:24px 30px;font-size:42px;line-height:1.75;color:var(--ink)}
+.ed.ok{border:3px solid var(--pur2)}
+.ed .ln{display:block;padding:2px 10px;border-radius:8px}
+.ed .new{background:#d3f9d8}
+.ed .cur{background:#f3efff}
+.ed .sel{background:#d0bfff;border-radius:4px;padding:0 4px}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:8px 0;font-weight:700}
+.arrow kbd{font-size:30px}
+.keys{display:flex;flex-direction:column;gap:14px}
+.keys .card{display:flex;align-items:center;gap:20px;padding:24px 30px}
+.keys .k{flex:0 0 60px;display:flex;gap:6px;align-items:center;font-size:44px;color:var(--sub);font-weight:700}
+.keys kbd{font-size:28px}
+.keys span.d{font-size:40px;color:var(--ink)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #178</span>
+  <h1 style="margin-top:70px;font-size:80px"><span style="color:var(--pur)">Code Editor<br>Shortcuts</span><br>整行複製、移動<br><span class="hl">快捷鍵</span> ⌨️</h1>
+  <p style="margin-top:36px;font-size:42px">編輯文字更快<br>手不用離開鍵盤</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">鍵盤控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>改筆記時<br><span style="color:var(--pur)">一直拿滑鼠選字</span> 😩</h2>
+  <div class="pain">
+    <div class="card">🖱️ 想複製一整行，要拖曳選取</div>
+    <div class="card">✂️ 同一個詞要改好幾處，一個個點</div>
+    <div class="card">🗑️ 刪掉一整行，要按好多次刪除鍵</div>
+  </div>
+  <div class="tip">💡 Code Editor Shortcuts 加上<b>好用的編輯快捷鍵</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 Duplicate -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>一鍵複製<br><span style="color:var(--pur)">游標這一整行</span></h2>
+  <div class="ed"><span class="ln cur">- [ ] 週一：錄影片</span></div>
+  <div class="arrow">↓ 按快捷鍵</div>
+  <div class="ed ok"><span class="ln">- [ ] 週一：錄影片</span><span class="ln new">- [ ] 週一：錄影片 ✨</span></div>
+  <div class="tip">✨ 再把「週一」改成「週二」，<b>重複的清單秒做好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Multi select -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最好用</span>
+  <h2>選取一樣的字<br><span style="color:var(--pur)">一次全部改</span></h2>
+  <div class="ed"><span class="sel">Obsdian</span> 很好用，我每天用 <span class="sel">Obsdian</span> 寫日記，推薦 <span class="sel">Obsdian</span>！</div>
+  <div class="arrow">↓ 直接打字</div>
+  <div class="ed ok">Obsidian 很好用，我每天用 Obsidian 寫日記，推薦 Obsidian！</div>
+  <div class="tip">💡 選一個字，按快捷鍵<b>選取下一個一樣的字</b>，<br>多個游標一起打字</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Keys -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>還有這些<br><span style="color:var(--pur)">實用指令</span></h2>
+  <div class="keys">
+    <div class="card"><span class="k">📋</span><span class="d">複製整行</span></div>
+    <div class="card"><span class="k">🗑️</span><span class="d">刪除整行</span></div>
+    <div class="card"><span class="k">🔀</span><span class="d">選取下一個一樣的字</span></div>
+    <div class="card"><span class="k">↩️</span><span class="d">在上方或下方插入新行</span></div>
+  </div>
+  <div class="tip">✨ 每個指令都能<b>自己設定快捷鍵</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>打字越多<br><span style="color:var(--pur)">越省時間</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">✅</div><b>待辦清單</b><small>複製一行改日期</small></div>
+    <div class="card"><div class="e">✍️</div><b>寫文章</b><small>同一個詞一起改</small></div>
+    <div class="card"><div class="e">📊</div><b>表格</b><small>複製整列再修改</small></div>
+    <div class="card"><div class="e">📋</div><b>範本內容</b><small>重複結構快速做</small></div>
+  </div>
+  <div class="tip">💡 整個筆記庫一起改，<br>看 <b>#139 Global Search and Replace</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">編輯更快</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋<br><b>Code Editor Shortcuts</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>設定 → 快捷鍵，搜尋外掛指令</p></div>
+    <div class="card"><div class="num">3</div><p>幫常用指令設快捷鍵 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 有些功能 Obsidian <b>已經內建</b>（例如上下移動整行），<br>設快捷鍵前先查一下有沒有撞到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">手不離鍵盤<br>改字更快 ⌨️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Text Expander<br>打幾個字自動展開長句 ⚡</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常用哪個快捷鍵</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

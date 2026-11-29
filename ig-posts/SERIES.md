@@ -179,7 +179,8 @@
 | #175 | Custom Frames | 常用網頁開在 Obsidian 裡 | ✅ 完成 |
 | #176 | Google Calendar | 行程直接帶進日記 | ✅ 完成 |
 | #177 | Journal Review | 那年今天的日記 | ✅ 完成 |
-| #178 | Code Editor Shortcuts | 整行複製、移動快捷鍵 | 待製作 |
+| #178 | Code Editor Shortcuts | 整行複製、移動快捷鍵 | ✅ 完成 |
+| #179 | Text Expander | 打幾個字自動展開長句 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
