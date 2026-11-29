@@ -209,7 +209,8 @@
 | #205 | Chinese Converter | 簡體繁體一鍵轉換 | ✅ 完成 |
 | #206 | Pretty Properties | 筆記屬性變漂亮 | ✅ 完成 |
 | #207 | ePub Reader | 在 Obsidian 裡讀電子書 | ✅ 完成 |
-| #208 | Desmos | 筆記裡畫數學函數圖 | 待製作 |
+| #208 | Desmos | 筆記裡畫數學函數圖 | ✅ 完成 |
+| #209 | Numerals | 筆記裡直接算數學 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
