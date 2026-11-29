@@ -157,7 +157,8 @@
 | #153 | Todoist Sync | 待辦和 Todoist 同步 | ✅ 完成 |
 | #154 | Obsidian to Anki | 筆記一鍵變 Anki 卡片 | ✅ 完成 |
 | #155 | Extended Graph | 關係圖加上圖片和顏色 | ✅ 完成 |
-| #156 | Docxer | Word 檔直接在 Obsidian 打開 | 待製作 |
+| #156 | Docxer | Word 檔直接在 Obsidian 打開 | ✅ 完成 |
+| #157 | Auto Classifier | AI 自動幫筆記加標籤 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

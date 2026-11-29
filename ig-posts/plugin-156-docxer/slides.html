@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.tree{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.12);padding:16px 22px}
+.tree div{font-size:38px;padding:10px 12px;border-radius:10px;color:var(--ink)}
+.tree div.on{background:#f3efff;color:var(--pur);font-weight:700}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.doc{background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(60,40,120,.2);overflow:hidden}
+.doc .bar{background:#2b579a;color:#fff;font-size:33px;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+.doc .bar span.b{background:#fff;color:#2b579a;border-radius:8px;padding:4px 14px;font-weight:700}
+.doc .bd{padding:26px 30px;font-size:38px;line-height:1.7;color:#222}
+.doc h4{font-size:42px;margin-bottom:6px}
+.doc table{border-collapse:collapse;width:100%;font-size:36px;margin-top:10px}
+.doc td,.doc th{border:1px solid #ccc;padding:12px 18px}.doc th{background:#eef3fb}
+.md{background:#2b2540;color:#e6dcff;border-radius:18px;padding:22px 28px;font-family:'JetBrains Mono',monospace;font-size:35px;line-height:1.7;white-space:pre;font-variant-ligatures:none}
+.md .h{color:#c3a6ff;font-weight:700}.md .b{color:#ffd479}.md .t{color:#8ce99a}
+.vs{display:flex;gap:16px}.vs>div{flex:1}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #156</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Docxer</span><br>Word 檔<br><span class="hl">直接打開</span> 📄</h1>
+  <p style="margin-top:40px;font-size:44px">不用開 Word<br>還能一鍵轉成筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">常收 Word 檔必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>收到 Word 檔<br><span style="color:var(--pur)">筆記裡打不開</span> 😣</h2>
+  <div class="pain">
+    <div class="card">📄 Word 檔放進筆記庫，點了沒反應</div>
+    <div class="card">💻 每次都要另外開 Word 看</div>
+    <div class="card">📋 想變筆記，只能複製貼上重排</div>
+  </div>
+  <div class="tip">💡 Docxer 讓 Word 檔<b>在 Obsidian 裡直接看</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>點一下 Word 檔<br><span style="color:var(--pur)">直接預覽</span></h2>
+  <div class="tree"><div>📁 課程資料</div><div class="on">　📄 學員講義.docx</div><div>　📝 上課筆記.md</div></div>
+  <div class="arrow">↓ 點開</div>
+  <div class="doc"><div class="bar"><span>📄 學員講義.docx</span></div><div class="bd"><h4>第一週：認識 Obsidian</h4>學會<b>建立筆記</b>和<b>雙向連結</b>，打好第二大腦的基礎。</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Convert -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>一鍵轉成<br><span style="color:var(--pur)">Markdown 筆記</span></h2>
+  <div class="doc"><div class="bar"><span>📄 學員講義.docx</span><span class="b">轉成 Markdown</span></div></div>
+  <div class="arrow">↓ 自動產生</div>
+  <div class="md"><span class="h"># 第一週：認識 Obsidian</span>
+學會<span class="b">**建立筆記**</span>和<span class="b">**雙向連結**</span>
+<span class="t">- 安裝 Obsidian</span>
+<span class="t">- 建立第一個 Vault</span></div>
+  <div class="tip">💡 轉好就能<b>加連結、加標籤</b>，變成真正的筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Format -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>格式盡量<br><span style="color:var(--pur)">幫你保留</span></h2>
+  <div class="doc"><div class="bd">
+    <h4>課程進度</h4>
+    <table><tr><th>週次</th><th>主題</th></tr><tr><td>1</td><td>認識 Obsidian</td></tr><tr><td>2</td><td>雙向連結</td></tr></table>
+  </div></div>
+  <div class="tip">✨ 標題、粗體、清單、表格，<br>轉成筆記後<b>不用重新排版</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>Word 資料<br><span style="color:var(--pur)">收進第二大腦</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🏢</div><b>公司文件</b><small>會議資料、規章</small></div>
+    <div class="card"><div class="e">🎓</div><b>上課講義</b><small>老師給的檔案</small></div>
+    <div class="card"><div class="e">📑</div><b>舊報告</b><small>以前寫的文章</small></div>
+    <div class="card"><div class="e">📨</div><b>合作資料</b><small>客戶寄來的檔</small></div>
+  </div>
+  <div class="tip">💡 反過來把筆記匯出成 Word，看 <b>#89 Pandoc</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">Word 變筆記</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Docxer</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>把 .docx 拖進筆記庫，點開預覽</p></div>
+    <div class="card"><div class="num">3</div><p>按「轉成 Markdown」🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 複雜排版（文字方塊、特殊字型）<br>可能跑掉，<b>轉完記得檢查一次</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">Word 檔<br>也能變筆記 📄</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Auto Classifier<br>AI 自動幫筆記加標籤 🏷️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常收什麼檔</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
