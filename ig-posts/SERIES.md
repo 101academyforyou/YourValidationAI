@@ -217,7 +217,8 @@
 | #213 | Search on Internet | 選字右鍵直接上網查 | ✅ 完成 |
 | #214 | Dynamic Highlights | 選一個字，全篇同字一起亮 | ✅ 完成 |
 | #215 | Tabs | 一篇筆記內容分頁切換 | ✅ 完成 |
-| #216 | Table Generator | 拉格子一秒插入表格 | 待製作 |
+| #216 | Table Generator | 拉格子一秒插入表格 | ✅ 完成 |
+| #217 | Note Status | 筆記標上草稿、完成狀態 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
