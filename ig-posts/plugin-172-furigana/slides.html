@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:44px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none;font-family:'JetBrains Mono','Noto Sans JP',monospace}
+.code .b{color:#c3a6ff}.code .g{color:#8ce99a}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.jp{background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(124,77,255,.15);padding:30px 34px;font-family:'Noto Sans JP',sans-serif;font-size:76px !important;line-height:2;color:var(--ink)}
+.jp.ok{border:3px solid var(--pur2)}
+ruby rt{font-size:.45em;color:var(--pur);font-weight:700}
+.vs{display:flex;flex-direction:column;gap:16px}.vs>div{flex:1}
+.vs .jp{font-size:64px !important;padding:22px 30px;text-align:center}
+.lbl{font-size:30px;font-weight:900;margin:0 0 10px 6px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #172</span>
+  <h1 style="margin-top:70px;font-size:84px"><span style="color:var(--pur)">Markdown<br>Furigana</span><br>日文漢字<br><span class="hl">標上假名</span> ✍️</h1>
+  <p style="margin-top:36px;font-size:42px">讀音寫在漢字上方<br>背單字更好記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">學日文必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:340px;height:340px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>日文單字筆記<br><span style="color:var(--pur)">讀音很難標</span> 😣</h2>
+  <div class="pain">
+    <div class="card">✍️ 讀音只能寫在括號裡</div>
+    <div class="card">👀 漢字和讀音分開，複習要對來對去</div>
+    <div class="card">📖 筆記不像課本那樣好讀</div>
+  </div>
+  <div class="tip">💡 Markdown Furigana 把<b>讀音標在漢字上方</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>大括號寫讀音<br><span style="color:var(--pur)">自動標在上方</span></h2>
+  <div class="code"><span class="b">{</span>勉強<span class="b">|</span><span class="g">べんきょう</span><span class="b">}</span>します</div>
+  <div class="arrow">↓ 顯示成</div>
+  <div class="jp ok"><ruby>勉強<rt>べんきょう</rt></ruby>します</div>
+  <div class="tip">✨ 寫法簡單：<b>{漢字|讀音}</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Before/After -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>單字筆記<br><span style="color:var(--pur)">像課本一樣好讀</span></h2>
+  <div class="vs">
+    <div><div class="lbl" style="color:var(--sub)">😣 原本</div><div class="jp">東京（とうきょう）</div></div>
+    <div><div class="lbl" style="color:var(--pur)">😍 標上假名</div><div class="jp ok"><ruby>東京<rt>とうきょう</rt></ruby></div></div>
+  </div>
+  <div class="tip">💡 讀音就在漢字正上方，<b>一眼對照不用找</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Per char -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>每個字<br><span style="color:var(--pur)">分開標也可以</span></h2>
+  <div class="code"><span class="b">{</span>東京<span class="b">|</span><span class="g">とう</span><span class="b">|</span><span class="g">きょう</span><span class="b">}</span></div>
+  <div class="arrow">↓</div>
+  <div class="jp ok" style="text-align:center"><ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby></div>
+  <div class="tip">✨ 每個漢字對應自己的讀音，<b>更清楚好學</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>語言筆記<br><span style="color:var(--pur)">更好讀</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🗾</div><b>日文單字</b><small>漢字加假名</small></div>
+    <div class="card"><div class="e">🎵</div><b>日文歌詞</b><small>邊聽邊跟唱</small></div>
+    <div class="card"><div class="e">📺</div><b>日劇台詞</b><small>學道地用法</small></div>
+    <div class="card"><div class="e">🀄</div><b>中文拼音</b><small>上方標拼音也行</small></div>
+  </div>
+  <div class="tip">💡 單字發音想聽，搭配 <b>#161 Text to Speech</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">漢字標上假名</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Markdown Furigana</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>用 {漢字|讀音} 的格式寫</p></div>
+    <div class="card"><div class="num">3</div><p>切到閱讀模式，讀音出現在上方 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 讀音要<b>自己輸入</b>，不會自動判斷；<br>大括號和直線記得用半形</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">日文筆記<br>像課本一樣好讀 ✍️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Contacts<br>人脈和生日一次管理 👥</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>學日文用</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在學哪個語言</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
