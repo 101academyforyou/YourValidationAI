@@ -199,7 +199,8 @@
 | #195 | Image Context Menus | 圖片右鍵複製、另存 | ✅ 完成 |
 | #196 | Checklist | 所有待辦集中一個面板 | ✅ 完成 |
 | #197 | Task Progress Bar | 待辦完成度進度條 | ✅ 完成 |
-| #198 | YTranscript | YouTube 字幕一鍵抓進筆記 | 待製作 |
+| #198 | YTranscript | YouTube 字幕一鍵抓進筆記 | ✅ 完成 |
+| #199 | Auto Template Trigger | 新筆記自動套範本 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
