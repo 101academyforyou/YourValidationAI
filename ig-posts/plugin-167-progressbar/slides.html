@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.7;padding:22px 30px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#7f7699}.code .kk{color:#c3a6ff}.code .g{color:#8ce99a}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.pb{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(124,77,255,.14);padding:22px 28px}
+.pb .t{display:flex;justify-content:space-between;font-size:40px;color:var(--ink);font-weight:700;margin-bottom:12px}
+.pb .t b{font-family:'JetBrains Mono',monospace;color:var(--pur)}
+.pb .bar{height:34px;border-radius:14px;background:#eee;overflow:hidden}
+.pb .bar i{display:block;height:100%;border-radius:14px;background:linear-gradient(90deg,#a88bff,#7c4dff)}
+.pb small{display:block;font-size:31px;color:var(--sub);margin-top:10px}
+.stack{display:flex;flex-direction:column;gap:16px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #167</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Progressbar</span><br>今年過了多少<br><span class="hl">一眼看到</span> 📊</h1>
+  <p style="margin-top:40px;font-size:44px">時間、目標進度<br>變成一條進度條</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">年底必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>一回神<br><span style="color:var(--pur)">一年又快過完了</span> 😱</h2>
+  <div class="pain">
+    <div class="card">🗓️ 不知不覺，又到年底</div>
+    <div class="card">🎯 年初的目標，完成多少了？</div>
+    <div class="card">📖 讀書計畫進度，沒感覺</div>
+  </div>
+  <div class="tip">💡 Progressbar 把時間和進度<b>畫成進度條</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫兩行設定<br><span style="color:var(--pur)">進度條就出現</span></h2>
+  <div class="code"><span class="cc">```</span><span class="g">progressbar</span>
+<span class="kk">kind:</span> day-year
+<span class="kk">name:</span> 2026 年
+<span class="cc">```</span></div>
+  <div class="arrow">↓</div>
+  <div class="pb"><div class="t">2026 年<b>91%</b></div><div class="bar"><i style="width:91%"></i></div><small>已經過了 333 天，剩下 32 天</small></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Time -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>今年、這個月<br><span style="color:var(--pur)">這週過了多少</span></h2>
+  <div class="stack">
+    <div class="pb"><div class="t">📅 今年<b>91%</b></div><div class="bar"><i style="width:91%"></i></div></div>
+    <div class="pb"><div class="t">🗓️ 11 月<b>97%</b></div><div class="bar"><i style="width:97%"></i></div></div>
+    <div class="pb"><div class="t">📆 這週<b>86%</b></div><div class="bar"><i style="width:86%"></i></div></div>
+  </div>
+  <div class="tip">💡 放在首頁或日記，<b>每天提醒自己把握時間</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Manual -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>自己的目標<br><span style="color:var(--pur)">也能做進度條</span></h2>
+  <div class="stack">
+    <div class="pb"><div class="t">📖 讀完 24 本書<b>18/24</b></div><div class="bar"><i style="width:75%"></i></div></div>
+    <div class="pb"><div class="t">📱 IG 貼文 200 篇<b>167/200</b></div><div class="bar"><i style="width:83.5%"></i></div></div>
+  </div>
+  <div class="tip">✨ 填上目前數字和目標，<br><b>進度自動算成百分比</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>看得見進度<br><span style="color:var(--pur)">更有動力</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">🏠</div><b>首頁儀表板</b><small>今年進度</small></div>
+    <div class="card"><div class="e">🎯</div><b>年度目標</b><small>完成幾項</small></div>
+    <div class="card"><div class="e">📖</div><b>讀書計畫</b><small>讀到第幾頁</small></div>
+    <div class="card"><div class="e">💰</div><b>存錢目標</b><small>存到多少</small></div>
+  </div>
+  <div class="tip">💡 首頁設定看 <b>#12 Homepage</b>；<br>習慣打卡看 <b>#95 Habit Tracker</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">進度看得見</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Progressbar</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>筆記放 progressbar 程式碼區塊</p></div>
+    <div class="card"><div class="num">3</div><p>設定種類和名稱，進度條出現 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 自訂目標的數字要<b>自己更新</b>，<br>每週檢視一次剛剛好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">時間看得見<br>更會把握 📊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">WordPress<br>筆記一鍵發到部落格 📝</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>今年目標完成幾%</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

@@ -168,7 +168,8 @@
 | #164 | Sticky Heading | 捲動時標題固定在上方 | ✅ 完成 |
 | #165 | Meld Encrypt | 私密筆記加上密碼 | ✅ 完成 |
 | #166 | Ledger | 用 Obsidian 記帳 | ✅ 完成 |
-| #167 | Progressbar | 今年過了多少一眼看到 | 待製作 |
+| #167 | Progressbar | 今年過了多少一眼看到 | ✅ 完成 |
+| #168 | WordPress | 筆記一鍵發到部落格 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
