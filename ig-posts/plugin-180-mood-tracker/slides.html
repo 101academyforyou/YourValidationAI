@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.pick{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:28px}
+.pick h5{font-size:44px;color:var(--ink);margin-bottom:18px}
+.faces{display:flex;justify-content:space-between}
+.faces span{width:160px;height:170px;border-radius:24px;background:#f6f2ff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:72px}
+.faces span small{font-size:30px;color:var(--sub);margin-top:4px}
+.faces span.on{background:#e7dcff;box-shadow:0 0 0 5px var(--pur)}
+.note{margin-top:18px;border:2px solid #e5defa;border-radius:12px;padding:16px 22px;font-size:37px;color:var(--sub)}
+.chart{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.18);padding:26px}
+.chart h5{font-size:42px;color:var(--ink);margin-bottom:12px}
+.bars{display:flex;align-items:flex-end;gap:14px;height:280px;border-bottom:3px solid #eee;padding:0 6px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.bars i{display:block;width:100%;border-radius:10px 10px 0 0;background:linear-gradient(180deg,#a88bff,#7c4dff)}
+.bars b{font-size:40px;margin-bottom:6px}
+.days{display:flex;gap:14px;padding:8px 6px 0}
+.days span{flex:1;text-align:center;font-size:32px;color:var(--sub)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.cal span{aspect-ratio:1;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:44px;background:#fff;box-shadow:0 4px 12px rgba(124,77,255,.1)}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #180</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Mood Tracker</span><br>每天<br><span class="hl">心情記錄</span> 😊</h1>
+  <p style="margin-top:40px;font-size:44px">點一下表情<br>看見情緒的變化</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">照顧自己必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>最近心情不好<br><span style="color:var(--pur)">卻說不出原因</span> 😔</h2>
+  <div class="pain">
+    <div class="card">😮‍💨 累積很多情緒，自己沒發現</div>
+    <div class="card">✍️ 想寫心情日記，但寫不出長文</div>
+    <div class="card">📉 不知道什麼事讓自己開心或低落</div>
+  </div>
+  <div class="tip">💡 Mood Tracker 讓你<b>點一下就記下心情</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>選一個表情<br><span style="color:var(--pur)">今天的心情記好了</span></h2>
+  <div class="pick"><h5>今天心情如何？</h5>
+    <div class="faces"><span>😢<small>很差</small></span><span>😕<small>不太好</small></span><span>😐<small>普通</small></span><span class="on">🙂<small>不錯</small></span><span>😄<small>超好</small></span></div>
+    <div class="note">📝 備註：完成一支影片，很有成就感</div></div>
+  <div class="tip">✨ 不用寫長文，<b>選表情加一句話就好</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Chart -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>心情變化<br><span style="color:var(--pur)">畫成圖表</span></h2>
+  <div class="chart"><h5>📈 這週心情</h5>
+    <div class="bars"><div><b>😐</b><i style="height:110px"></i></div><div><b>🙂</b><i style="height:150px"></i></div><div><b>😕</b><i style="height:70px"></i></div><div><b>🙂</b><i style="height:150px"></i></div><div><b>😄</b><i style="height:200px"></i></div><div><b>😄</b><i style="height:200px"></i></div><div><b>🙂</b><i style="height:150px"></i></div></div>
+    <div class="days"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div></div>
+  <div class="tip">💡 一眼看出<b>哪幾天比較累</b>，提早照顧自己</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Calendar -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>一整個月<br><span style="color:var(--pur)">心情一目了然</span></h2>
+  <div class="cal">
+    <span>🙂</span><span>😐</span><span>😄</span><span>🙂</span><span>😕</span><span>😐</span><span>😄</span>
+    <span>🙂</span><span>🙂</span><span>😢</span><span>😕</span><span>🙂</span><span>😄</span><span>😄</span>
+    <span>😐</span><span>🙂</span><span>🙂</span><span>😄</span><span>🙂</span><span>😐</span><span>🙂</span>
+  </div>
+  <div class="tip">✨ 回頭看，<b>找出讓自己開心的事</b>，多做一點</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>好好認識<br><span style="color:var(--pur)">自己的情緒</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">📔</div><b>心情日記</b><small>一句話也算數</small></div>
+    <div class="card"><div class="e">🧘</div><b>情緒覺察</b><small>發現壓力來源</small></div>
+    <div class="card"><div class="e">😴</div><b>作息觀察</b><small>睡不好心情差？</small></div>
+    <div class="card"><div class="e">📝</div><b>月底回顧</b><small>這個月過得如何</small></div>
+  </div>
+  <div class="tip">💡 習慣打卡看 <b>#95 Habit Tracker</b>；<br>回顧那年今天看 <b>#177 Journal Review</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始記心情</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Mood Tracker</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>點側邊欄圖示，選今天的心情</p></div>
+    <div class="card"><div class="num">3</div><p>打開統計，看心情變化 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 每天<b>固定時間</b>記一次（例如睡前），<br>資料才會準；心情低落時記得找人聊聊</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">看見心情<br>好好照顧自己 😊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Webpage HTML Export<br>筆記匯出成網頁檔 🌐</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>今天心情幾分</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

@@ -181,7 +181,8 @@
 | #177 | Journal Review | 那年今天的日記 | ✅ 完成 |
 | #178 | Code Editor Shortcuts | 整行複製、移動快捷鍵 | ✅ 完成 |
 | #179 | Text Expander | 打幾個字自動展開長句 | ✅ 完成 |
-| #180 | Mood Tracker | 每天心情記錄 | 待製作 |
+| #180 | Mood Tracker | 每天心情記錄 | ✅ 完成 |
+| #181 | Webpage HTML Export | 筆記匯出成網頁檔 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
