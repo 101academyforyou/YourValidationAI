@@ -197,7 +197,8 @@
 | #193 | Reading Time | 文章要讀幾分鐘一看就知道 | ✅ 完成 |
 | #194 | File Hider | 隱藏不想看到的資料夾 | ✅ 完成 |
 | #195 | Image Context Menus | 圖片右鍵複製、另存 | ✅ 完成 |
-| #196 | Checklist | 所有待辦集中一個面板 | 待製作 |
+| #196 | Checklist | 所有待辦集中一個面板 | ✅ 完成 |
+| #197 | Task Progress Bar | 待辦完成度進度條 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

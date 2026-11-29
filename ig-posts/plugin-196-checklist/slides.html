@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.panel{background:#fff;border-radius:22px;box-shadow:0 14px 44px rgba(60,40,120,.2);padding:24px 28px}
+.panel h5{font-size:40px !important;color:var(--ink);margin-bottom:8px}
+.grp{font-size:34px !important;color:var(--pur);font-weight:700;margin:14px 0 4px}
+.td{display:flex;align-items:center;gap:16px;font-size:42px !important;color:var(--ink);padding:6px 0}
+.td i{flex:none;width:38px;height:38px;border:3px solid #b9addb;border-radius:8px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:24px;color:#fff}
+.td.done{color:#9a92b3;text-decoration:line-through}
+.td.done i{background:var(--pur);border-color:var(--pur)}
+.notes{display:flex;flex-direction:column;gap:10px}
+.nt{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(124,77,255,.1);padding:18px 24px;font-size:38px !important;color:var(--ink)}
+.nt small{font-size:30px;color:var(--sub);margin-right:10px}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<!-- 1 Cover -->
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #196</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Checklist</span><br>所有待辦<br><span class="hl">集中一個面板</span> ☑️</h1>
+  <p style="margin-top:40px;font-size:44px">散在各篇的待辦<br>一次看清楚</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">待辦很多必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<!-- 2 Pain -->
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>待辦寫在<br><span style="color:var(--pur)">好幾篇筆記裡</span> 😵</h2>
+  <div class="pain">
+    <div class="card">📝 會議筆記、日記、專案都有待辦</div>
+    <div class="card">🔍 要一篇篇打開才知道還有什麼沒做</div>
+    <div class="card">😰 有些待辦寫了就忘了</div>
+  </div>
+  <div class="tip">💡 Checklist 把<b>所有待辦集中到側邊欄</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 How -->
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>各篇的待辦<br><span style="color:var(--pur)">自動收集</span></h2>
+  <div class="notes">
+    <div class="nt"><small>💼 會議紀錄</small>- [ ] 寄報價單 #todo</div>
+    <div class="nt"><small>📔 11/29 日記</small>- [ ] 買咖啡豆 #todo</div>
+  </div>
+  <div class="arrow">↓ 側邊欄自動出現</div>
+  <div class="panel"><h5>☑️ Checklist</h5><div class="td"><i></i>寄報價單</div><div class="td"><i></i>買咖啡豆</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 Group -->
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>依筆記或標籤<br><span style="color:var(--pur)">分組顯示</span></h2>
+  <div class="panel"><h5>☑️ Checklist</h5>
+    <div class="grp">💼 課程專案</div><div class="td"><i></i>錄製第三課</div><div class="td done"><i>✓</i>寫講義</div>
+    <div class="grp">📔 日記</div><div class="td"><i></i>買咖啡豆</div></div>
+  <div class="tip">💡 每組上方寫著來源，<b>一眼知道是哪件事</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 Check off -->
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>在面板打勾<br><span style="color:var(--pur)">原筆記也更新</span></h2>
+  <div class="panel"><h5>☑️ Checklist</h5><div class="td done"><i>✓</i>寄報價單</div><div class="td"><i></i>買咖啡豆</div></div>
+  <div class="arrow">↓ 同步</div>
+  <div class="notes"><div class="nt"><small>💼 會議紀錄</small>- [x] 寄報價單</div></div>
+  <div class="tip">✨ 點待辦還能<b>跳回原本的筆記</b>，看前後文</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 Uses -->
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>待辦隨手記<br><span style="color:var(--pur)">一個地方看</span></h2>
+  <div class="uses">
+    <div class="card"><div class="e">💼</div><b>會議待辦</b><small>會後追蹤</small></div>
+    <div class="card"><div class="e">📔</div><b>日記裡的事</b><small>想到就記</small></div>
+    <div class="card"><div class="e">📁</div><b>專案任務</b><small>分專案看</small></div>
+    <div class="card"><div class="e">🛒</div><b>生活清單</b><small>購物、雜事</small></div>
+  </div>
+  <div class="tip">💡 要日期、優先順序等進階功能，看 <b>#20 Tasks</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 Install -->
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">待辦集中管理</span></h2>
+  <div class="steps">
+    <div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Checklist</b><small>安裝 → 啟用</small></p></div>
+    <div class="card"><div class="num">2</div><p>待辦後面加上 <b>#todo</b> 標籤</p></div>
+    <div class="card"><div class="num">3</div><p>打開側邊欄 Checklist 面板 🎉</p></div>
+  </div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 預設收集有 <b>#todo</b> 的待辦，<br>設定裡可以改成收集全部待辦</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">待辦不再<br>散落各處 ☑️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Task Progress Bar<br>待辦完成度進度條 📊</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你現在有幾件待辦</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
