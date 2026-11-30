@@ -283,7 +283,8 @@
 | #279 | PlantUML | 文字畫流程圖 | ✅ 完成 |
 | #280 | File Recovery（內建） | 改壞了找回舊版本 | ✅ 完成 |
 | #281 | Hotkey Helper | 外掛快捷鍵一目了然 | ✅ 完成 |
-| #282 | Habitica Sync | 遊戲化完成待辦 | 待製作 |
+| #282 | Habitica Sync | 遊戲化完成待辦 | ✅ 完成 |
+| #283 | Tags View（內建） | 標籤面板一覽 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
