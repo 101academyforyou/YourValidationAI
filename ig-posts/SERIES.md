@@ -297,7 +297,8 @@
 | #293 | Spotify | 筆記裡控制音樂 | ✅ 完成 |
 | #294 | Emoji Shortcodes | 打冒號代碼變表情 | ✅ 完成 |
 | #295 | Audio Recorder（內建） | 一鍵錄音存進筆記 | ✅ 完成 |
-| #296 | Local REST API | 讓其他 App 操作筆記 | 待製作 |
+| #296 | Local REST API | 讓其他 App 操作筆記 | ✅ 完成 |
+| #297 | Daily Notes（內建） | 一鍵打開今天的日記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
