@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.cam{background:#1e1b2e;border-radius:24px;padding:22px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.cam .vf{height:330px;border-radius:16px;background:linear-gradient(160deg,#b7d3f2,#e8d9ff);display:flex;align-items:center;justify-content:center;font-size:120px;position:relative}
+.cam .vf:before,.cam .vf:after{content:"";position:absolute;width:60px;height:60px;border:5px solid #fff}
+.cam .vf:before{top:20px;left:20px;border-right:0;border-bottom:0}.cam .vf:after{bottom:20px;right:20px;border-left:0;border-top:0}
+.cam .bt{display:flex;justify-content:center;gap:40px;margin-top:18px;align-items:center}
+.cam .bt span{font-size:36px;color:#cfc6ef}
+.cam .sh{width:90px;height:90px;border-radius:50%;background:#fff;border:8px solid #7c4dff}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #238</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Camera</span><br>拍照錄影<br><span class="hl">直接存進筆記</span> 📷</h1>
+  <p style="margin-top:40px;font-size:44px">打開相機拍一張<br>照片自動插入筆記</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">手機記錄必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想拍照記下來<br><span style="color:var(--pur)">步驟卻好多</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">📱 先用相機拍，再到相簿找照片</div><div class="card">📎 照片傳到電腦，再拖進筆記</div><div class="card">🗂️ 照片和筆記分開放，之後對不起來</div></div>
+  <div class="tip">💡 Camera 讓<b>筆記裡直接拍照</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>打開相機<br><span style="color:var(--pur)">拍完自動插入筆記</span></h2>
+  <div class="cam"><div class="vf">📋</div><div class="bt"><span>🎥 錄影</span><div class="sh"></div><span>📷 拍照</span></div></div><div class="tip">✨ 照片存進附件資料夾，<b>筆記裡自動插入</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>白板、講義<br><span style="color:var(--pur)">拍了就有</span></h2>
+  <div class="box"><div class="lb">會議紀錄 12/10</div><div class="tx">📌 白板討論結果：</div><div style="height:200px;margin-top:12px;border-radius:14px;background:linear-gradient(160deg,#f8f9fa,#e9ecef);display:flex;align-items:center;justify-content:center;font-size:36px;color:var(--sub)">🖼️ 白板照片.jpg</div></div><div class="tip">💡 照片和文字<b>放在同一篇</b>，之後一看就懂</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不只拍照<br><span style="color:var(--pur)">還能錄影片</span></h2>
+  <div class="rows"><div class="card"><span class="e">📷</span><div><b>拍照</b><small>白板、講義、收據</small></div></div><div class="card"><span class="e">🎥</span><div><b>錄影</b><small>操作步驟、實驗過程</small></div></div><div class="card"><span class="e">🖼️</span><div><b>從相簿選</b><small>已經拍好的照片也行</small></div></div></div><div class="tip">✨ 手機、電腦（網路攝影機）<b>都能用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>需要拍下來的時候<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">👥</div><b>會議白板</b><small>拍下討論結果</small></div><div class="card"><div class="e">📚</div><b>上課講義</b><small>重點拍起來</small></div><div class="card"><div class="e">🧾</div><b>收據發票</b><small>記帳附照片</small></div><div class="card"><div class="e">🍳</div><b>料理步驟</b><small>邊做邊錄</small></div></div>
+  <div class="tip">💡 照片裡的文字擷取看 <b>#31 Text Extractor</b>；<br>照片排成相簿看 <b>#109 Image Gallery</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記裡直接拍</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Camera</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>指令面板或側邊欄按鈕打開相機</p></div><div class="card"><div class="num">3</div><p>拍照或錄影，自動插入筆記 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 第一次使用要<b>允許相機權限</b>；<br>影片檔案很大，注意同步空間</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">拍一張照片<br>直接存進筆記 📷</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Metadata Hider<br>隱藏不想看到的屬性 🫣</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常拍什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
