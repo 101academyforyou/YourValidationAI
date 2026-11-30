@@ -18,6 +18,6 @@ Stopwatch 讓 Obsidian 裡就有碼錶：
 
 👉 先收藏 🔖，等等來裝
 💬 留言告訴我：你最常需要計時做什麼？
-下一個外掛：Focus Mode 只亮目前段落 🔦 追蹤 @ai.help.365 每集一個好用外掛 ✨
+下一個外掛：Tag Page 標籤自動產生索引頁 🗂️ 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #Obsidian外掛 #碼錶 #計時 #專注 #讀書 #小工具 #第二大腦 #筆記術 #數位筆記 #知識管理 #生產力工具 #PKM #Obsidian教學
