@@ -234,7 +234,8 @@
 | #230 | Daily Note Navbar | 日記上方一排週曆快速切換 | ✅ 完成 |
 | #231 | Unicode Search | 特殊符號一搜就插入 | ✅ 完成 |
 | #232 | Relay | 多人即時共同編輯筆記 | ✅ 完成 |
-| #233 | Image Auto Upload | 圖片自動上傳圖床 | 待製作 |
+| #233 | Image Auto Upload | 圖片自動上傳圖床 | ✅ 完成 |
+| #234 | Note Definitions | 名詞滑過去就顯示解釋 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
