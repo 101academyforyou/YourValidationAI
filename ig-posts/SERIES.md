@@ -245,7 +245,8 @@
 | #241 | Commentator | 筆記也能修訂、留言 | ✅ 完成 |
 | #242 | Wrap with Shortcuts | 底線、上標一鍵包住 | ✅ 完成 |
 | #243 | Modal Forms | 表單填一填寫進筆記 | ✅ 完成 |
-| #244 | Share to Notion | 筆記一鍵同步到 Notion | 待製作 |
+| #244 | Share to Notion | 筆記一鍵同步到 Notion | ✅ 完成 |
+| #245 | TickTick Sync | 滴答清單任務同步 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
