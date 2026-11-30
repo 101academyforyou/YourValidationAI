@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.fc{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 20px}
+.fc .t{font-size:38px;font-weight:900;color:var(--pur);text-align:center;margin-bottom:12px}
+.fc .g{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.fc .h{font-size:30px;font-weight:700;color:var(--sub);text-align:center}
+.fc .c{background:#f6f2ff;border-radius:10px;min-height:92px;font-size:31px;color:var(--ink);padding:6px 8px}
+.fc .c span{display:block;font-size:42px;text-align:center}
+.fc .c.e{background:#ede6ff;border:2px solid var(--pur2)}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #260</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Calendarium</span><br>自訂奇幻世界<br><span class="hl">專屬行事曆</span> 🐉</h1>
+  <p style="margin-top:40px;font-size:44px">月份、星期、月亮<br>全部自己設計</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫小說、跑團必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>自己設計的世界<br><span style="color:var(--pur)">時間線卻一團亂</span> 😵</h2>
+  <div class="pain"><div class="card">📅 一般行事曆，只有現實世界的月份</div><div class="card">🌙 自創的曆法、月亮週期，只能記在腦裡</div><div class="card">📖 故事事件一多，前後順序就搞混</div></div>
+  <div class="tip">💡 Calendarium 讓<b>你設計自己的曆法</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>自訂月份、星期<br><span style="color:var(--pur)">做出專屬行事曆</span></h2>
+  <div class="fc"><div class="t">‹ 霜月 · 星曆 812 年 ›</div><div class="g"><div class="h">火</div><div class="h">水</div><div class="h">風</div><div class="h">土</div><div class="h">光</div><div class="h">影</div><div class="c">1<span></span></div><div class="c">2<span></span></div><div class="c">3<span></span></div><div class="c e">4<span>⚔️</span></div><div class="c">5<span></span></div><div class="c">6<span></span></div><div class="c">7<span></span></div><div class="c">8<span></span></div><div class="c e">9<span>👑</span></div><div class="c">10<span></span></div><div class="c">11<span></span></div><div class="c">12<span></span></div><div class="c">13<span></span></div><div class="c">14<span></span></div><div class="c e">15<span>🌕</span></div><div class="c">16<span></span></div><div class="c">17<span></span></div><div class="c">18<span></span></div><div class="c">19<span></span></div><div class="c">20<span></span></div><div class="c">21<span></span></div><div class="c e">22<span>🐉</span></div><div class="c">23<span></span></div><div class="c">24<span></span></div></div></div><div class="tip" style="margin-top:18px">✨ 一週 6 天、自創月份名稱，<b>都能設定</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>故事事件<br><span style="color:var(--pur)">排進時間線</span></h2>
+  <div class="rows"><div class="card"><span class="e">⚔️</span><div><b>霜月 4 日：北境之戰</b><small>連到「北境之戰」筆記</small></div></div><div class="card"><span class="e">👑</span><div><b>霜月 9 日：新王登基</b><small>連到「王室年表」筆記</small></div></div><div class="card"><span class="e">🐉</span><div><b>霜月 22 日：巨龍甦醒</b><small>連到「第三章」筆記</small></div></div></div><div class="tip">💡 筆記屬性寫上日期，<b>自動出現在行事曆上</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>月亮、紀元<br><span style="color:var(--pur)">細節都能設定</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🌕</div><b>多個月亮</b><small>各有自己的週期</small></div><div class="card"><div class="e">⏳</div><b>紀元年號</b><small>星曆 812 年</small></div><div class="card"><div class="e">🗓️</div><b>內建範本</b><small>也能用一般國曆</small></div><div class="card"><div class="e">📍</div><b>目前日期</b><small>故事進度一眼看</small></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>自己創造世界的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📖</div><b>寫奇幻小說</b><small>事件不打架</small></div><div class="card"><div class="e">🎲</div><b>跑團主持</b><small>戰役進度</small></div><div class="card"><div class="e">🎮</div><b>遊戲設定</b><small>世界觀整理</small></div><div class="card"><div class="e">🎨</div><b>創作企劃</b><small>角色年表</small></div></div>
+  <div class="tip">💡 故事年表看 <b>#114 Timeline</b>；<br>擲骰子看 <b>#224 Dice Roller</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">設計專屬曆法</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Calendarium</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>用範本或自訂月份、星期、月亮</p></div><div class="card"><div class="num">3</div><p>筆記加上日期屬性，排進行事曆 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 先從<b>內建範本改起</b>比較快；<br>設定項目很多，一次調一點就好</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">你的世界<br>有自己的時間 🐉</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Initiative Tracker<br>桌遊戰鬥回合輕鬆管 ⚔️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你在創作什麼世界</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
