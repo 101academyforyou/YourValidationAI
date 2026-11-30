@@ -353,7 +353,8 @@
 | #349 | Kroki | 一個外掛畫多種圖表 | ✅ 完成 |
 | #350 | Fantasy Content Generator | 小說角色名稱產生器 | ✅ 完成 |
 | #351 | tldraw | 筆記裡的無限白板 | ✅ 完成 |
-| #352 | BRAT | 搶先試用測試版外掛 | 待製作 |
+| #352 | BRAT | 搶先試用測試版外掛 | ✅ 完成 |
+| #353 | TaskNotes | 一個任務一篇筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
