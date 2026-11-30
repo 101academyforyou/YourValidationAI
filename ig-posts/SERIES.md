@@ -335,7 +335,8 @@
 | #331 | Canvas Mindmap | 白板上畫心智圖 | ✅ 完成 |
 | #332 | ChatGPT MD | 筆記裡直接跟 AI 對話 | ✅ 完成 |
 | #333 | Chronology | 依日期瀏覽筆記 | ✅ 完成 |
-| #334 | Checklist Reset | 每日清單一鍵重置 | 待製作 |
+| #334 | Checklist Reset | 每日清單一鍵重置 | ✅ 完成 |
+| #335 | Hotkeys++ | 待辦、清單一鍵切換 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
