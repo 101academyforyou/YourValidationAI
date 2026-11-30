@@ -378,7 +378,8 @@
 | #374 | CustomJS | 重複使用自己的 JavaScript | ✅ 完成 |
 | #375 | Better PDF Plugin | PDF 頁面嵌進筆記 | ✅ 完成 |
 | #376 | TaskChute Plus | TaskChute 時間管理法 | ✅ 完成 |
-| #377 | Ninja Cursor | 游標移動有殘影 | 待製作 |
+| #377 | Ninja Cursor | 游標移動有殘影 | ✅ 完成 |
+| #378 | Recipe View | 食譜變成料理卡片 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
