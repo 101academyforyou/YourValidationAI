@@ -328,7 +328,8 @@
 | #324 | DB Folder | 資料夾變成資料庫表格 | ✅ 完成 |
 | #325 | Datacore | 新一代筆記查詢 | ✅ 完成 |
 | #326 | Share as Gist | 程式筆記一鍵分享 | ✅ 完成 |
-| #327 | Floating TOC | 浮動目錄跟著捲動 | 待製作 |
+| #327 | Floating TOC | 浮動目錄跟著捲動 | ✅ 完成 |
+| #328 | Tray | 系統匣隨手記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
