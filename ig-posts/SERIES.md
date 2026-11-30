@@ -250,7 +250,8 @@
 | #246 | Consistent Attachments and Links | 搬筆記附件自動跟著走 | ✅ 完成 |
 | #247 | Raindrop Highlights | 網路書籤同步進筆記 | ✅ 完成 |
 | #248 | Status Bar Organizer | 狀態列整理乾淨 | ✅ 完成 |
-| #249 | Doubleshift | 連按兩下 Shift 叫出指令 | 待製作 |
+| #249 | Doubleshift | 連按兩下 Shift 叫出指令 | ✅ 完成 |
+| #250 | Yearly Glance | 一年行事曆一眼看完 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
