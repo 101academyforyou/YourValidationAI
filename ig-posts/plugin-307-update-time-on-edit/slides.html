@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #307</span>
+  <h1 style="margin-top:60px"><span style="color:var(--pur);font-size:80px">Update Time on Edit</span><br>修改時間<br><span class="hl">自動更新</span> 🕒</h1>
+  <p style="margin-top:40px;font-size:44px">每次改筆記<br>屬性日期自己更新</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">資料控必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記的更新日期<br><span style="color:var(--pur)">每次都忘了改</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">📅 屬性裡的 updated，永遠停在建立那天</div><div class="card">🔄 同步或複製檔案後，系統修改時間就亂了</div><div class="card">🔍 想找「最近改過的筆記」，找不準</div></div>
+  <div class="tip">💡 Update Time on Edit <b>改筆記時自動更新日期屬性</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>編輯筆記<br><span style="color:var(--pur)">日期自動寫進屬性</span></h2>
+  <div class="code" style="font-size:36px !important"><span class="m">---</span>
+<span class="y">created</span>: 2026-11-02 09:15
+<span class="y">updated</span>: <span class="g">2026-12-10 14:30</span>
+<span class="m">---</span></div><div class="arrow">↑ 改完筆記，這行自動更新</div><div class="box"><div class="tx">📝 今天補了第 3 章的重點……</div></div><div class="tip" style="margin-top:18px">✨ 存檔時自動寫入，<b>完全不用手動</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>時間記在筆記裡<br><span style="color:var(--pur)">搬家也不會亂</span></h2>
+  <div class="rows"><div class="card"><span class="e">☁️</span><div><b>同步不怕跑掉</b><small>系統時間會變，屬性不會</small></div></div><div class="card"><span class="e">📦</span><div><b>換電腦、匯出也保留</b><small>日期跟著檔案走</small></div></div><div class="card"><span class="e">🗂️</span><div><b>Bases、Dataview 抓得到</b><small>依更新時間排序</small></div></div></div><div class="tip">💡 「最近更新的筆記」清單<b>變得超準</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>屬性名稱、格式<br><span style="color:var(--pur)">自己決定</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🏷️</div><b>屬性名稱</b><small>updated、修改日期</small></div><div class="card"><div class="e">📅</div><b>日期格式</b><small>YYYY-MM-DD HH:mm</small></div><div class="card"><div class="e">🆕</div><b>建立時間</b><small>也能自動加</small></div><div class="card"><div class="e">🚫</div><b>排除資料夾</b><small>範本不要改</small></div></div><div class="tip">✨ 範本資料夾記得<b>排除</b>，免得範本日期被改</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>用屬性管理筆記的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🗂️</div><b>資料庫</b><small>依日期排序</small></div><div class="card"><div class="e">🔄</div><b>複習</b><small>找久沒更新的</small></div><div class="card"><div class="e">📚</div><b>知識庫</b><small>標示新舊</small></div><div class="card"><div class="e">🌐</div><b>發佈網站</b><small>顯示更新日</small></div></div>
+  <div class="tip">💡 所有屬性一覽看 <b>#286 Properties View</b>；<br>資料庫檢視看 <b>#55 Bases</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">日期自動更新</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Update Time on Edit</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>設定屬性名稱和日期格式</p></div><div class="card"><div class="num">3</div><p>照常編輯筆記，日期自動更新 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 第一次啟用時，<b>先用少量筆記測試</b>；<br>避免一次改到整個筆記庫、觸發大量同步</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">改筆記的同時<br>日期自己更新 🕒</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Media Notes<br>看影片邊記時間戳 🎬</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會記更新日期嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
