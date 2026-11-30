@@ -375,7 +375,8 @@
 | #371 | Force Note View Mode | 指定筆記開啟模式 | ✅ 完成 |
 | #372 | Charted Roots | 族譜家族樹 | ✅ 完成 |
 | #373 | Underline | 一鍵加底線 | ✅ 完成 |
-| #374 | CustomJS | 重複使用自己的 JavaScript | 待製作 |
+| #374 | CustomJS | 重複使用自己的 JavaScript | ✅ 完成 |
+| #375 | Better PDF Plugin | PDF 頁面嵌進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

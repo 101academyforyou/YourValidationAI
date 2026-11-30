@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.js{font-family:'JetBrains Mono',monospace;font-size:30px !important;line-height:1.6}
+.js .kw{color:#ff7b72}.js .fn{color:#d2a8ff}.js .st2{color:#a5d6ff}.js .cm{color:#8b949e}
+.lb5{font-size:30px;font-weight:700;color:var(--sub);margin:10px 0 6px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #374</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">CustomJS</span><br>重複使用<br><span class="hl">自己寫的 JS</span> 🧑‍💻</h1>
+  <p style="margin-top:40px;font-size:44px">寫一次函式<br>Dataview、Templater 都能叫</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">會寫程式必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>同一段程式碼<br><span style="color:var(--pur)">每個範本都貼一次</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">📋 DataviewJS 每篇都貼同樣的函式</div><div class="card">🐞 改一個 bug，要找出所有地方改</div><div class="card">🧩 Templater 範本越寫越長</div></div>
+  <div class="tip">💡 CustomJS <b>把常用程式碼寫成一個檔案，到處呼叫</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫一個類別<br><span style="color:var(--pur)">放在 scripts 資料夾</span></h2>
+  <div class="lb5">📁 scripts/Mood.js</div><div class="code js"><span class="kw">class</span> <span class="fn">Mood</span> {
+  <span class="fn">icon</span>(score) {
+    <span class="kw">return</span> score &gt;= 4 ? <span class="st2">"😄"</span> : <span class="st2">"😐"</span>
+  }
+}</div><div class="lb5">📄 任何筆記的 dataviewjs</div><div class="code js"><span class="kw">const</span> { Mood } = <span class="kw">await</span> <span class="fn">cJS</span>()
+dv.<span class="fn">paragraph</span>(Mood.<span class="fn">icon</span>(5))</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>到處都能用<br><span style="color:var(--pur)">改一次全部更新</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📊</div><b>DataviewJS</b><small>查詢區塊</small></div><div class="card"><div class="e">📄</div><b>Templater</b><small>範本裡呼叫</small></div><div class="card"><div class="e">⌨️</div><b>快捷鍵</b><small>綁定腳本</small></div><div class="card"><div class="e">🚀</div><b>啟動腳本</b><small>開 Obsidian 就跑</small></div></div><div class="tip">💡 一個 bug <b>只要改一個檔案</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>規則<br><span style="color:var(--pur)">要記得</span></h2>
+  <div class="rows"><div class="card"><span class="e">1️⃣</span><div><b>一個檔案只放一個 class</b><small>不能有其他程式碼</small></div></div><div class="card"><span class="e">⏳</span><div><b>用 await cJS() 取得</b><small>確保已經載入</small></div></div><div class="card"><span class="e">🔤</span><div><b>依檔名字母順序載入</b><small>可以互相依賴</small></div></div></div><div class="tip">✨ 電腦版、<b>手機版都能用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>會寫 JS 的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📊</div><b>Dataview 派</b><small>共用函式</small></div><div class="card"><div class="e">📄</div><b>Templater 派</b><small>範本變短</small></div><div class="card"><div class="e">🧑‍💻</div><b>工程師</b><small>整理工具</small></div><div class="card"><div class="e">🔁</div><b>自動化</b><small>一鍵腳本</small></div></div>
+  <div class="tip">💡 資料查詢看 <b>#06 Dataview</b>；<br>範本自動化看 <b>#04 Templater</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">設定共用程式</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>CustomJS</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>設定裡填 JS 檔或資料夾路徑</p></div><div class="card"><div class="num">3</div><p>在 dataviewjs 用 await cJS() 呼叫 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 程式會<b>直接在 Obsidian 裡執行</b>，別放來路不明的腳本；<br>路徑只能用斜線 /</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫一次<br>到處都能用 🧑‍💻</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Better PDF Plugin<br>PDF 頁面嵌進筆記 📑</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會寫 JS 嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
