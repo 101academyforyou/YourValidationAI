@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.ed{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 32px}
+.ed .ln{font-size:38px;color:var(--ink);line-height:1.9;position:relative}
+.cur{display:inline-block;width:4px;height:44px;vertical-align:middle;margin:0 2px;position:relative}
+.cur i{position:absolute;top:-6px;left:10px;font-style:normal;font-size:26px;color:#fff;padding:2px 10px;border-radius:8px;white-space:nowrap;font-weight:700}
+.c1{background:#e8590c}.c1 i{background:#e8590c}.c2{background:#1c7ed6}.c2 i{background:#1c7ed6}
+.av2{display:flex;gap:12px;margin-bottom:16px;align-items:center;font-size:30px;color:var(--sub)}
+.av2 span{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:28px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #232</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Relay</span><br>多人即時<br><span class="hl">共同編輯筆記</span> 👥</h1>
+  <p style="margin-top:40px;font-size:44px">像 Google 文件一樣<br>大家一起寫</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">團隊合作必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>一起整理筆記<br><span style="color:var(--pur)">檔案傳來傳去</span> 😩</h2>
+  <div class="pain"><div class="card">📧 改完寄給對方，對方改完再寄回來</div><div class="card">🔀 兩個人同時改，版本打架</div><div class="card">📁 共用資料夾，常常衝突出現副本</div></div>
+  <div class="tip">💡 Relay 讓<b>大家同時編輯同一篇筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>共享一個資料夾<br><span style="color:var(--pur)">大家即時一起寫</span></h2>
+  <div class="ed"><div class="av2"><span style="background:#7c4dff">我</span><span style="background:#e8590c">美</span><span style="background:#1c7ed6">安</span>3 人正在編輯</div><div class="ln">📋 讀書會分工</div><div class="ln">・第 1 章：小美<span class="cur c1"><i>小美</i></span></div><div class="ln">・第 2 章：阿安<span class="cur c2"><i>阿安</i></span></div><div class="ln">・第 3 章：我</div></div><div class="tip">✨ 看得到<b>對方的游標</b>，打字馬上同步</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最方便</span>
+  <h2>邀請朋友<br><span style="color:var(--pur)">加入共享資料夾</span></h2>
+  <div class="rows"><div class="card"><span class="e">📁</span><div><b>選一個資料夾共享</b><small>其他筆記不受影響</small></div></div><div class="card"><span class="e">🔗</span><div><b>傳邀請給朋友</b><small>對方也裝 Relay 就能加入</small></div></div><div class="card"><span class="e">✍️</span><div><b>一起編輯</b><small>改動即時出現在大家的 Obsidian</small></div></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>只分享一部分<br><span style="color:var(--pur)">私人筆記不外流</span></h2>
+  <div class="rows"><div class="card"><span class="e">👥</span><div><b>📁 讀書會（共享）</b><small>大家都看得到</small></div><span class="rt">共享中</span></div><div class="card"><span class="e">🔒</span><div><b>📁 我的日記</b><small>只有自己看得到</small></div><span class="rt" style="color:var(--sub)">私人</span></div></div><div class="tip">💡 只有<b>指定的資料夾</b>會同步給別人</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>要一起寫的時候<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📚</div><b>讀書會</b><small>分工整理重點</small></div><div class="card"><div class="e">💼</div><b>小組專案</b><small>會議紀錄一起寫</small></div><div class="card"><div class="e">🏠</div><b>家庭共用</b><small>旅行、採買清單</small></div><div class="card"><div class="e">🎓</div><b>師生合作</b><small>講義共同修改</small></div></div>
+  <div class="tip">💡 只想分享唯讀連結看 <b>#124 Share Note</b>；<br>自己多台裝置同步看 <b>#14 Remotely Save</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">大家一起寫</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Relay</b><small>安裝 → 啟用 → 登入帳號</small></p></div><div class="card"><div class="num">2</div><p>建立共享，選要分享的資料夾</p></div><div class="card"><div class="num">3</div><p>邀請朋友加入，開始一起編輯 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 需要<b>註冊 Relay 帳號</b>，筆記會經過它的伺服器；<br>免費方案有人數或容量限制，敏感資料別放共享</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">一篇筆記<br>大家一起寫 👥</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Image Auto Upload<br>圖片自動上傳圖床 ☁️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你想和誰共編</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
