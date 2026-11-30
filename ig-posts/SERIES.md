@@ -326,7 +326,8 @@
 | #322 | Format Converter（內建） | 舊筆記格式一鍵轉換 | ✅ 完成 |
 | #323 | Google Tasks | Google 待辦同步 | ✅ 完成 |
 | #324 | DB Folder | 資料夾變成資料庫表格 | ✅ 完成 |
-| #325 | Datacore | 新一代筆記查詢 | 待製作 |
+| #325 | Datacore | 新一代筆記查詢 | ✅ 完成 |
+| #326 | Share as Gist | 程式筆記一鍵分享 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
