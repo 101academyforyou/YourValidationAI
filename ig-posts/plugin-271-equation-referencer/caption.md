@@ -18,6 +18,6 @@ Theorem & Equation Referencer 讓公式、定理自動編號：
 
 👉 先收藏 🔖，等等來裝
 💬 留言告訴我：你是讀理組的嗎？
-下一個外掛：Advanced Cursors 一次選取相同文字 🖱️ 追蹤 @ai.help.365 每集一個好用外掛 ✨
+下一個外掛：Lapel 標題層級一眼看出 🔠 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #Obsidian外掛 #數學 #物理 #LaTeX #公式 #學術筆記 #第二大腦 #筆記術 #數位筆記 #知識管理 #生產力工具 #PKM #Obsidian教學

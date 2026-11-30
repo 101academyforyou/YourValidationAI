@@ -273,7 +273,7 @@
 | #269 | Scroll to Top | 長筆記一鍵回頂端 | ✅ 完成 |
 | #270 | Asciimath | 簡單語法打數學式 | ✅ 完成 |
 | #271 | Theorem & Equation Referencer | 公式、定理自動編號 | ✅ 完成 |
-| #272 | Advanced Cursors | 一次選取相同文字 | 待製作 |
+| #272 | Lapel | 標題層級一眼看出 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
