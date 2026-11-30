@@ -278,7 +278,8 @@
 | #274 | Microsoft To Do Sync | 微軟待辦同步 | ✅ 完成 |
 | #275 | Pane Relief | 分頁瀏覽紀錄好管理 | ✅ 完成 |
 | #276 | Graph Analysis | 找出相關的筆記 | ✅ 完成 |
-| #277 | Outgoing Links（內建） | 這篇連到哪些筆記 | 待製作 |
+| #277 | Outgoing Links（內建） | 這篇連到哪些筆記 | ✅ 完成 |
+| #278 | Quick Explorer | 標題列快速切換資料夾 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
