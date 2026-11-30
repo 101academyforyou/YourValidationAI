@@ -367,7 +367,8 @@
 | #363 | HTML Reader | 直接打開 HTML 檔 | ✅ 完成 |
 | #364 | Relative Line Numbers | 顯示相對行號 | ✅ 完成 |
 | #365 | PDF Highlights | PDF 螢光筆一鍵匯出 | ✅ 完成 |
-| #366 | Dragger | 拖曳區塊重新排列 | 待製作 |
+| #366 | Dragger | 拖曳區塊重新排列 | ✅ 完成 |
+| #367 | AnyBlock | 一段內容變多種版型 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
