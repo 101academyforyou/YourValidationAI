@@ -274,7 +274,8 @@
 | #270 | Asciimath | 簡單語法打數學式 | ✅ 完成 |
 | #271 | Theorem & Equation Referencer | 公式、定理自動編號 | ✅ 完成 |
 | #272 | Lapel | 標題層級一眼看出 | ✅ 完成 |
-| #273 | Instapaper | 稍後閱讀同步進筆記 | 待製作 |
+| #273 | Instapaper | 稍後閱讀同步進筆記 | ✅ 完成 |
+| #274 | Microsoft To Do Sync | 微軟待辦同步 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
