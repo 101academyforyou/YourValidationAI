@@ -302,7 +302,8 @@
 | #298 | Outline（內建） | 標題大綱一鍵跳轉 | ✅ 完成 |
 | #299 | Workspaces（內建） | 版面配置一鍵切換 | ✅ 完成 |
 | #300 | Templates（內建） | 一鍵插入範本 | ✅ 完成 |
-| #301 | Obsidian Sync（官方） | 多裝置同步最省心 | 待製作 |
+| #301 | Obsidian Sync（官方） | 多裝置同步最省心 | ✅ 完成 |
+| #302 | Obsidian Publish（官方） | 筆記一鍵變成網站 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
