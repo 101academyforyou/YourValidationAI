@@ -256,7 +256,8 @@
 | #252 | Sortable | 點表頭就能排序表格 | ✅ 完成 |
 | #253 | Web Viewer（內建） | Obsidian 裡直接開網頁 | ✅ 完成 |
 | #254 | Chem | 化學結構式直接畫出來 | ✅ 完成 |
-| #255 | Fountain | 劇本格式輕鬆寫 | 待製作 |
+| #255 | Fountain | 劇本格式輕鬆寫 | ✅ 完成 |
+| #256 | Bookmarks（內建） | 常用筆記加入書籤 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
