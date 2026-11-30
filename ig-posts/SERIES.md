@@ -243,7 +243,8 @@
 | #239 | Metadata Hider | 隱藏不想看到的屬性 | ✅ 完成 |
 | #240 | Music Code Blocks | 筆記裡寫五線譜 | ✅ 完成 |
 | #241 | Commentator | 筆記也能修訂、留言 | ✅ 完成 |
-| #242 | Wrap with Shortcuts | 底線、上標一鍵包住 | 待製作 |
+| #242 | Wrap with Shortcuts | 底線、上標一鍵包住 | ✅ 完成 |
+| #243 | Modal Forms | 表單填一填寫進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
