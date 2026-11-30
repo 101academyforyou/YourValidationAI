@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.fr{display:flex;justify-content:space-between;background:#fff;border-radius:12px;border:2px solid var(--pur2);padding:12px 20px;font-size:32px !important;color:var(--ink);margin:8px 0}
+.fr span{color:var(--pur);font-weight:900}
+.fm{background:#fff;border-radius:18px;border:3px solid var(--pur);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:20px 24px;font-size:32px}
+.fm .rw{display:flex;gap:14px;margin:8px 0}.fm .rw span{flex:1;background:#f6f2ff;border-radius:10px;padding:10px 16px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #362</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Multi Properties</span><br>一次幫多篇<br><span class="hl">筆記加屬性</span> 🏷️</h1>
+  <p style="margin-top:40px;font-size:44px">整個資料夾的筆記<br>屬性一次加好</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">整理筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>30 篇讀書筆記<br><span style="color:var(--pur)">要一篇篇加標籤</span> 😩</h2>
+  <div class="pain"><div class="card">📄 每篇都要打開、加屬性、存檔</div><div class="card">🔁 屬性名稱改了，要全部重改</div><div class="card">🗑️ 不要的屬性，一篇篇刪</div></div>
+  <div class="tip">💡 Multi Properties <b>一次幫多篇筆記改屬性</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>右鍵資料夾<br><span style="color:var(--pur)">整批加屬性</span></h2>
+  <div class="lb2" style="font-size:30px;color:var(--sub)">📁 讀書筆記（右鍵 → 加屬性）</div><div class="fr">📄 原子習慣<span>✔</span></div><div class="fr">📄 深度工作<span>✔</span></div><div class="fr">📄 蛤蟆先生去看心理師<span>✔</span></div><div class="arrow">↓</div><div class="fm"><div class="rw"><span>type</span><span>讀書筆記</span></div><div class="rw"><span>year</span><span>2026</span></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>選取方式<br><span style="color:var(--pur)">很多種</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📁</div><b>整個資料夾</b><small>可含子資料夾</small></div><div class="card"><div class="e">🖱️</div><b>多選檔案</b><small>Shift、Ctrl 點選</small></div><div class="card"><div class="e">🔍</div><b>搜尋結果</b><small>右鍵搜尋面板</small></div><div class="card"><div class="e">🗂️</div><b>開著的分頁</b><small>一次全部</small></div></div><div class="tip">💡 搜尋「#待讀」，<b>結果全部加上屬性</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>加、改、刪<br><span style="color:var(--pur)">都能批次</span></h2>
+  <div class="rows"><div class="card"><span class="e">➕</span><div><b>新增屬性</b><small>已有的可選覆蓋或附加</small></div></div><div class="card"><span class="e">✏️</span><div><b>修改屬性值</b><small>同名屬性選「覆蓋」</small></div></div><div class="card"><span class="e">🗑️</span><div><b>移除屬性</b><small>列出所有屬性勾選刪除</small></div></div></div><div class="tip">✨ 可以設<b>預設屬性檔</b>，每次直接套用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>整理筆記的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📚</div><b>讀書筆記</b><small>批次標分類</small></div><div class="card"><div class="e">🗂️</div><b>舊筆記</b><small>補上屬性</small></div><div class="card"><div class="e">💼</div><b>專案</b><small>標狀態</small></div><div class="card"><div class="e">🧹</div><b>大掃除</b><small>刪多餘屬性</small></div></div>
+  <div class="tip">💡 單篇屬性編輯看 <b>#54 Metadata Menu</b>；<br>屬性變漂亮看 <b>#206 Pretty Properties</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">批次加屬性</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Multi Properties</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>右鍵資料夾或選好的檔案</p></div><div class="card"><div class="num">3</div><p>選「加屬性」，填名稱和值 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 批次修改<b>一次改很多篇</b>，按下去前再確認一次；<br>重要金庫先備份</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">屬性<br>一次全部加好 🏷️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">HTML Reader<br>直接打開 HTML 檔 🌐</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有在用屬性嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

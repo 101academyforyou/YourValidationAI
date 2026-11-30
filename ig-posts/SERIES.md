@@ -363,7 +363,8 @@
 | #359 | Journals | 多本日記分開管理 | ✅ 完成 |
 | #360 | Juggl | 可以拖拉的互動關聯圖 | ✅ 完成 |
 | #361 | Harper | 保護隱私的英文文法檢查 | ✅ 完成 |
-| #362 | Multi Properties | 一次幫多篇筆記加屬性 | 待製作 |
+| #362 | Multi Properties | 一次幫多篇筆記加屬性 | ✅ 完成 |
+| #363 | HTML Reader | 直接打開 HTML 檔 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
