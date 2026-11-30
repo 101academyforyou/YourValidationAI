@@ -346,7 +346,8 @@
 | #342 | Vimrc Support | Vim 鍵位自訂 | ✅ 完成 |
 | #343 | Reading View Enhancer | 閱讀模式用鍵盤選段落 | ✅ 完成 |
 | #344 | Heading Level Indent | 內容依標題自動縮排 | ✅ 完成 |
-| #345 | Typing Speed | 即時顯示打字速度 | 待製作 |
+| #345 | Typing Speed | 即時顯示打字速度 | ✅ 完成 |
+| #346 | Word Frequency | 找出最常用的詞 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
