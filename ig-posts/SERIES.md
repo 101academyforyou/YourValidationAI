@@ -349,7 +349,8 @@
 | #345 | Typing Speed | 即時顯示打字速度 | ✅ 完成 |
 | #346 | Word Frequency | 找出最常用的詞 | ✅ 完成 |
 | #347 | Dangerzone Writing | 停筆就刪字的寫作挑戰 | ✅ 完成 |
-| #348 | Plugin Groups | 外掛分組一鍵開關 | 待製作 |
+| #348 | Plugin Groups | 外掛分組一鍵開關 | ✅ 完成 |
+| #349 | Kroki | 一個外掛畫多種圖表 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
