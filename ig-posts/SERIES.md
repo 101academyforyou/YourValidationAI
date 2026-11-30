@@ -350,7 +350,8 @@
 | #346 | Word Frequency | 找出最常用的詞 | ✅ 完成 |
 | #347 | Dangerzone Writing | 停筆就刪字的寫作挑戰 | ✅ 完成 |
 | #348 | Plugin Groups | 外掛分組一鍵開關 | ✅ 完成 |
-| #349 | Kroki | 一個外掛畫多種圖表 | 待製作 |
+| #349 | Kroki | 一個外掛畫多種圖表 | ✅ 完成 |
+| #350 | Fantasy Content Generator | 小說角色名稱產生器 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
