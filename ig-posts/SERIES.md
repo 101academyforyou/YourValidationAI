@@ -287,7 +287,8 @@
 | #283 | Tags View（內建） | 標籤面板一覽 | ✅ 完成 |
 | #284 | LaTeX OCR | 截圖公式變 LaTeX | ✅ 完成 |
 | #285 | Discord Rich Presence | Discord 顯示你在寫筆記 | ✅ 完成 |
-| #286 | Properties View（內建） | 所有屬性一覽 | 待製作 |
+| #286 | Properties View（內建） | 所有屬性一覽 | ✅ 完成 |
+| #287 | Typst | 新一代排版語法 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
