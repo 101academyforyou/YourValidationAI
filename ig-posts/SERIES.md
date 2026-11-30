@@ -380,7 +380,8 @@
 | #376 | TaskChute Plus | TaskChute 時間管理法 | ✅ 完成 |
 | #377 | Ninja Cursor | 游標移動有殘影 | ✅ 完成 |
 | #378 | Recipe View | 食譜變成料理卡片 | ✅ 完成 |
-| #379 | Completed Task Display | 一鍵隱藏已完成任務 | 待製作 |
+| #379 | Completed Task Display | 一鍵隱藏已完成任務 | ✅ 完成 |
+| #380 | StoryLine | 小說規劃軟木板 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
