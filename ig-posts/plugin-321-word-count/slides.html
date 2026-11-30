@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.sbar{display:flex;justify-content:flex-end;gap:10px;background:#2d2640;border-radius:14px;padding:16px 20px}
+.sbar span{background:#3d3557;color:#e6dcff;font-size:38px;border-radius:10px;padding:10px 20px}
+.sel{background:#d9ccff;border-radius:6px;padding:2px 4px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #321</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Word Count</span><br>狀態列<br><span class="hl">字數統計</span> 🔢</h1>
+  <p style="margin-top:40px;font-size:44px">官方內建外掛<br>選取一段也能算</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">寫作必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>寫文案有字數限制<br><span style="color:var(--pur)">要貼到別處數</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">📱 IG 文案、報告有字數上限</div><div class="card">📋 複製到 Word 或網站才知道幾個字</div><div class="card">✂️ 只想算其中一段，沒辦法</div></div>
+  <div class="tip">💡 內建的字數統計，<b>狀態列直接顯示</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>右下角<br><span style="color:var(--pur)">隨時顯示字數</span></h2>
+  <div class="box"><div class="tx">今天想分享 3 個小技巧……</div></div><div class="arrow">↓</div><div class="sbar"><span>412 字</span><span>980 字元</span></div><div class="tip" style="margin-top:18px">✨ 一邊打字，<b>數字一邊跳</b></div><div class="tip" style="margin-top:14px">💡 寫到上限前，<b>先看一眼就知道</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>選取一段<br><span style="color:var(--pur)">只算這一段</span></h2>
+  <div class="box"><div class="tx">開頭寒暄……<br><span class="sel">這段是 IG 文案，想確認有沒有超過字數上限。</span></div></div><div class="arrow">↓</div><div class="sbar"><span>已選取 22 字</span></div><div class="tip" style="margin-top:18px">💡 寫 IG 文案、摘要，<b>選起來就知道長度</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>字數、字元<br><span style="color:var(--pur)">兩種都看得到</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🔤</div><b>字數</b><small>文章長度</small></div><div class="card"><div class="e">🔡</div><b>字元數</b><small>含標點空白</small></div><div class="card"><div class="e">🆓</div><b>內建</b><small>不用下載</small></div><div class="card"><div class="e">🪶</div><b>不佔資源</b><small>預設就開</small></div></div><div class="tip">✨ 想看閱讀時間、目標進度，升級用 <b>#42 Better Word Count</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>有字數要求的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📱</div><b>社群文案</b><small>控制長度</small></div><div class="card"><div class="e">🎓</div><b>作業報告</b><small>字數規定</small></div><div class="card"><div class="e">✍️</div><b>投稿</b><small>篇幅限制</small></div><div class="card"><div class="e">📝</div><b>摘要</b><small>精簡練習</small></div></div>
+  <div class="tip">💡 字數進階版看 <b>#42 Better Word Count</b>；<br>每天寫幾字看 <b>#312 Daily Stats</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">字數一眼看</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>設定 → 核心外掛，確認「字數統計」已開啟</p></div><div class="card"><div class="num">2</div><p>看右下角狀態列</p></div><div class="card"><div class="num">3</div><p>選取文字，只算選取範圍 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 官方內建，<b>不用另外下載</b>；<br>狀態列只在電腦版顯示</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫多少字<br>右下角就看到 🔢</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Format Converter（內建）<br>舊筆記格式一鍵轉換 🔄</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你寫文案會數字數嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
