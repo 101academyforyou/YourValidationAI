@@ -317,7 +317,8 @@
 | #313 | Open In New Tab | 連結都在新分頁開 | ✅ 完成 |
 | #314 | Random Note（內建） | 隨機翻一篇舊筆記 | ✅ 完成 |
 | #315 | Slash Commands（內建） | 打斜線叫出指令 | ✅ 完成 |
-| #316 | Vault Full Statistics | 筆記庫數據總覽 | 待製作 |
+| #316 | Vault Full Statistics | 筆記庫數據總覽 | ✅ 完成 |
+| #317 | Chord Sheets | 吉他和弦譜輕鬆寫 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
