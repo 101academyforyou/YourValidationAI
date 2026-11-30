@@ -379,7 +379,8 @@
 | #375 | Better PDF Plugin | PDF 頁面嵌進筆記 | ✅ 完成 |
 | #376 | TaskChute Plus | TaskChute 時間管理法 | ✅ 完成 |
 | #377 | Ninja Cursor | 游標移動有殘影 | ✅ 完成 |
-| #378 | Recipe View | 食譜變成料理卡片 | 待製作 |
+| #378 | Recipe View | 食譜變成料理卡片 | ✅ 完成 |
+| #379 | Completed Task Display | 一鍵隱藏已完成任務 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
