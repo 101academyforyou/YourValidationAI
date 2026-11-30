@@ -240,7 +240,8 @@
 | #236 | Word Splitting | 中文雙擊正確選取詞語 | ✅ 完成 |
 | #237 | Embed Code File | 程式檔直接嵌入筆記 | ✅ 完成 |
 | #238 | Camera | 拍照錄影直接存進筆記 | ✅ 完成 |
-| #239 | Metadata Hider | 隱藏不想看到的屬性 | 待製作 |
+| #239 | Metadata Hider | 隱藏不想看到的屬性 | ✅ 完成 |
+| #240 | Music Code Blocks | 筆記裡寫五線譜 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
