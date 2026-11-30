@@ -359,7 +359,8 @@
 | #355 | Terminal | Obsidian 裡開終端機 | ✅ 完成 |
 | #356 | Colored Text | 選取文字一鍵上色 | ✅ 完成 |
 | #357 | Google Drive Sync | 金庫同步到 Google 雲端硬碟 | ✅ 完成 |
-| #358 | CardBoard | 任務自動排成看板 | 待製作 |
+| #358 | CardBoard | 任務自動排成看板 | ✅ 完成 |
+| #359 | Journals | 多本日記分開管理 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
