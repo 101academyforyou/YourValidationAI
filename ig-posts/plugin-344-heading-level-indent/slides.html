@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.dc{background:#fff;border-radius:18px;border:3px solid var(--pur2);padding:12px 0}
+.dc .ln{font-size:32px !important;color:var(--ink);padding-top:3px;padding-bottom:3px;line-height:1.4}
+.dc .h{font-weight:900;color:var(--pur)}.lb2{font-size:30px;font-weight:700;color:var(--sub);margin:10px 0 6px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #344</span>
+  <h1 style="margin-top:60px"><span style="color:var(--pur);font-size:66px">Heading Level Indent</span><br>內容依標題<br><span class="hl">自動縮排</span> ↘️</h1>
+  <p style="margin-top:40px;font-size:44px">標題底下的內容<br>自動往內縮一層</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">長筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>長筆記一路往下<br><span style="color:var(--pur)">看不出層級</span> 😵</h2>
+  <div class="pain"><div class="card">📄 三層標題全部靠左，像一面牆</div><div class="card">🔍 不知道這段屬於哪個標題</div><div class="card">📏 想看結構，只能開大綱</div></div>
+  <div class="tip">💡 Heading Level Indent <b>依標題層級自動縮排</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>標題越小<br><span style="color:var(--pur)">內容縮得越進去</span></h2>
+  <div class="lb2">裝之前</div><div class="dc"><div class="ln h" style="padding-left:20px"># 年度計畫</div><div class="ln p" style="padding-left:20px">今年三個方向……</div><div class="ln h" style="padding-left:20px">## 工作</div><div class="ln p" style="padding-left:20px">完成兩個大專案</div><div class="ln h" style="padding-left:20px">### 第一季</div><div class="ln p" style="padding-left:20px">官網改版上線</div></div><div class="lb2">裝之後</div><div class="dc"><div class="ln h" style="padding-left:20px"># 年度計畫</div><div class="ln p" style="padding-left:64px">今年三個方向……</div><div class="ln h" style="padding-left:64px">## 工作</div><div class="ln p" style="padding-left:108px">完成兩個大專案</div><div class="ln h" style="padding-left:108px">### 第一季</div><div class="ln p" style="padding-left:152px">官網改版上線</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>結構一眼看懂<br><span style="color:var(--pur)">像大綱一樣</span></h2>
+  <div class="rows"><div class="card"><span class="e">🪜</span><div><b>層級清楚</b><small>H1、H2、H3 一層層往內</small></div></div><div class="card"><span class="e">👀</span><div><b>段落歸屬明確</b><small>看位置就知道</small></div></div><div class="card"><span class="e">📝</span><div><b>檔案不會改</b><small>只改顯示方式</small></div></div></div><div class="tip">💡 原本的 Markdown <b>一個字都沒動</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>縮排寬度<br><span style="color:var(--pur)">自己調</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📏</div><b>每層寬度</b><small>設定裡調整</small></div><div class="card"><div class="e">📖</div><b>閱讀模式</b><small>看得清楚</small></div><div class="card"><div class="e">✏️</div><b>編輯模式</b><small>寫的時候也有</small></div><div class="card"><div class="e">🪶</div><b>小外掛</b><small>裝了就生效</small></div></div><div class="tip">✨ 支援哪些模式<b>以外掛設定為準</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>寫長筆記的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📚</div><b>讀書筆記</b><small>章節分明</small></div><div class="card"><div class="e">💼</div><b>企劃書</b><small>層層展開</small></div><div class="card"><div class="e">🎓</div><b>課堂筆記</b><small>重點有層次</small></div><div class="card"><div class="e">📖</div><b>手冊</b><small>步驟清楚</small></div></div>
+  <div class="tip">💡 標題自動編號看 <b>#133 Number Headings</b>；<br>標題升降一層看 <b>#144 Heading Shifter</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">依標題縮排</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Heading Level Indent</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>打開任一篇有標題的筆記</p></div><div class="card"><div class="num">3</div><p>內容自動依層級縮排 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 和某些主題、排版外掛<b>可能衝突</b>，<br>畫面怪怪的先關掉其他排版外掛試試</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">長筆記<br>層級一眼看懂 ↘️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Typing Speed<br>即時顯示打字速度 ⚡</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的筆記很長嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
