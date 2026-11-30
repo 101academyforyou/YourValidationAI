@@ -252,7 +252,8 @@
 | #248 | Status Bar Organizer | 狀態列整理乾淨 | ✅ 完成 |
 | #249 | Doubleshift | 連按兩下 Shift 叫出指令 | ✅ 完成 |
 | #250 | Yearly Glance | 一年行事曆一眼看完 | ✅ 完成 |
-| #251 | Local Backup | 自動備份成壓縮檔 | 待製作 |
+| #251 | Local Backup | 自動備份成壓縮檔 | ✅ 完成 |
+| #252 | Sortable | 點表頭就能排序表格 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
