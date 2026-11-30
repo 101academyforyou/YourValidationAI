@@ -253,7 +253,8 @@
 | #249 | Doubleshift | 連按兩下 Shift 叫出指令 | ✅ 完成 |
 | #250 | Yearly Glance | 一年行事曆一眼看完 | ✅ 完成 |
 | #251 | Local Backup | 自動備份成壓縮檔 | ✅ 完成 |
-| #252 | Sortable | 點表頭就能排序表格 | 待製作 |
+| #252 | Sortable | 點表頭就能排序表格 | ✅ 完成 |
+| #253 | Web Viewer（內建） | Obsidian 裡直接開網頁 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
