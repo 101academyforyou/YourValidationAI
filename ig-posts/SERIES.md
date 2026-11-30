@@ -324,7 +324,8 @@
 | #320 | Quick Switcher（內建） | 快速切換筆記 | ✅ 完成 |
 | #321 | Word Count（內建） | 狀態列字數統計 | ✅ 完成 |
 | #322 | Format Converter（內建） | 舊筆記格式一鍵轉換 | ✅ 完成 |
-| #323 | Google Tasks | Google 待辦同步 | 待製作 |
+| #323 | Google Tasks | Google 待辦同步 | ✅ 完成 |
+| #324 | DB Folder | 資料夾變成資料庫表格 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
