@@ -339,7 +339,8 @@
 | #335 | Hotkeys++ | 待辦、清單一鍵切換 | ✅ 完成 |
 | #336 | Trello | 筆記連到 Trello 卡片 | ✅ 完成 |
 | #337 | Jira Issue | 工作票卡嵌進筆記 | ✅ 完成 |
-| #338 | Chesser | 筆記裡下棋記棋譜 | 待製作 |
+| #338 | Chesser | 筆記裡下棋記棋譜 | ✅ 完成 |
+| #339 | Citations | 參考文獻一鍵插入 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
