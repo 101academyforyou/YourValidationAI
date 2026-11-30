@@ -257,7 +257,8 @@
 | #253 | Web Viewer（內建） | Obsidian 裡直接開網頁 | ✅ 完成 |
 | #254 | Chem | 化學結構式直接畫出來 | ✅ 完成 |
 | #255 | Fountain | 劇本格式輕鬆寫 | ✅ 完成 |
-| #256 | Bookmarks（內建） | 常用筆記加入書籤 | 待製作 |
+| #256 | Bookmarks（內建） | 常用筆記加入書籤 | ✅ 完成 |
+| #257 | Unique Note Creator（內建） | 一鍵建立時間戳記筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
