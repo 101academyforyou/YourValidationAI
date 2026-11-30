@@ -370,7 +370,8 @@
 | #366 | Dragger | 拖曳區塊重新排列 | ✅ 完成 |
 | #367 | AnyBlock | 一段內容變多種版型 | ✅ 完成 |
 | #368 | Editor Width Slider | 拉桿調整版面寬度 | ✅ 完成 |
-| #369 | Pandoc Reference List | 側邊欄顯示參考文獻 | 待製作 |
+| #369 | Pandoc Reference List | 側邊欄顯示參考文獻 | ✅ 完成 |
+| #370 | Snipd | Podcast 精華同步進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
