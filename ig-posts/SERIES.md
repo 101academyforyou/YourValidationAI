@@ -242,7 +242,8 @@
 | #238 | Camera | 拍照錄影直接存進筆記 | ✅ 完成 |
 | #239 | Metadata Hider | 隱藏不想看到的屬性 | ✅ 完成 |
 | #240 | Music Code Blocks | 筆記裡寫五線譜 | ✅ 完成 |
-| #241 | Commentator | 筆記也能修訂、留言 | 待製作 |
+| #241 | Commentator | 筆記也能修訂、留言 | ✅ 完成 |
+| #242 | Wrap with Shortcuts | 底線、上標一鍵包住 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
