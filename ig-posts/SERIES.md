@@ -316,7 +316,8 @@
 | #312 | Daily Stats | 每天寫了幾字 | ✅ 完成 |
 | #313 | Open In New Tab | 連結都在新分頁開 | ✅ 完成 |
 | #314 | Random Note（內建） | 隨機翻一篇舊筆記 | ✅ 完成 |
-| #315 | Slash Commands（內建） | 打斜線叫出指令 | 待製作 |
+| #315 | Slash Commands（內建） | 打斜線叫出指令 | ✅ 完成 |
+| #316 | Vault Full Statistics | 筆記庫數據總覽 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
