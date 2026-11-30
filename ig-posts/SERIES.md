@@ -301,7 +301,8 @@
 | #297 | Daily Notes（內建） | 一鍵打開今天的日記 | ✅ 完成 |
 | #298 | Outline（內建） | 標題大綱一鍵跳轉 | ✅ 完成 |
 | #299 | Workspaces（內建） | 版面配置一鍵切換 | ✅ 完成 |
-| #300 | Templates（內建） | 一鍵插入範本 | 待製作 |
+| #300 | Templates（內建） | 一鍵插入範本 | ✅ 完成 |
+| #301 | Obsidian Sync（官方） | 多裝置同步最省心 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
