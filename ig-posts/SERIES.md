@@ -373,7 +373,8 @@
 | #369 | Pandoc Reference List | 側邊欄顯示參考文獻 | ✅ 完成 |
 | #370 | Snipd | Podcast 精華同步進筆記 | ✅ 完成 |
 | #371 | Force Note View Mode | 指定筆記開啟模式 | ✅ 完成 |
-| #372 | Charted Roots | 族譜家族樹 | 待製作 |
+| #372 | Charted Roots | 族譜家族樹 | ✅ 完成 |
+| #373 | Underline | 一鍵加底線 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
