@@ -264,7 +264,8 @@
 | #260 | Calendarium | 自訂奇幻世界行事曆 | ✅ 完成 |
 | #261 | Initiative Tracker | 桌遊戰鬥回合輕鬆管 | ✅ 完成 |
 | #262 | Canvas（內建） | 無限白板整理想法 | ✅ 完成 |
-| #263 | Hypothesis | 網頁畫線同步進筆記 | 待製作 |
+| #263 | Hypothesis | 網頁畫線同步進筆記 | ✅ 完成 |
+| #264 | Graph View（內建） | 關係圖分組上色 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
