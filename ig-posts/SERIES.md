@@ -319,7 +319,8 @@
 | #315 | Slash Commands（內建） | 打斜線叫出指令 | ✅ 完成 |
 | #316 | Vault Full Statistics | 筆記庫數據總覽 | ✅ 完成 |
 | #317 | Chord Sheets | 吉他和弦譜輕鬆寫 | ✅ 完成 |
-| #318 | Stopwatch | 筆記裡的碼錶 | 待製作 |
+| #318 | Stopwatch | 筆記裡的碼錶 | ✅ 完成 |
+| #319 | Focus Mode | 只亮目前段落 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

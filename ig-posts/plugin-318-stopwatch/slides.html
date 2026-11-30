@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.sw{background:#2d2640;border-radius:24px;padding:28px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.sw .t{font-family:'JetBrains Mono',monospace;font-size:100px;color:#fff;font-weight:700}.sw .t small{font-size:50px;color:#a99fc7}
+.sw .bt{display:flex;gap:14px;justify-content:center;margin:18px 0}
+.sw .bt span{background:#7c4dff;color:#fff;border-radius:12px;padding:12px 22px;font-size:36px !important;font-weight:700}
+.sw .lap{text-align:left;background:#3d3557;border-radius:14px;padding:14px 22px}
+.sw .lap div{font-size:38px !important;color:#e6dcff;padding:6px 0;font-family:'JetBrains Mono','Noto Sans TC',monospace}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #318</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Stopwatch</span><br>筆記裡的<br><span class="hl">碼錶計時</span> ⏱️</h1>
+  <p style="margin-top:40px;font-size:44px">計時、分段<br>不用另外開 App</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">練習計時必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想計時<br><span style="color:var(--pur)">還要拿手機出來</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">📱 拿手機開碼錶，一看就滑去社群</div><div class="card">🔀 計時和筆記分開，結果要自己抄</div><div class="card">⏱️ 分段時間，記完就忘</div></div>
+  <div class="tip">💡 Stopwatch <b>Obsidian 裡就有碼錶</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>側邊欄<br><span style="color:var(--pur)">打開碼錶</span></h2>
+  <div class="sw"><div class="t">00:12:48<small>.36</small></div><div class="bt"><span>⏸ 暫停</span><span>🏁 分段</span><span>↺ 重設</span></div>
+<div class="lap"><div>🏁 第 1 段　05:02</div><div>🏁 第 2 段　04:31</div><div>🏁 第 3 段　03:15</div></div></div><div class="tip" style="margin-top:18px">✨ 開始、暫停、分段、重設，<b>跟手機碼錶一樣</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>計時結果<br><span style="color:var(--pur)">一鍵寫進筆記</span></h2>
+  <div class="code" style="font-size:34px !important"><span class="cc">按一下「插入」，時間寫進筆記</span>
+- 讀書第 1 段：<span class="g">05:02</span>
+- 讀書第 2 段：<span class="g">04:31</span></div><div class="rows" style="margin-top:22px"><div class="card"><span class="e">📔</span><div><b>放進日記</b><small>今天讀了多久一目了然</small></div></div></div><div class="tip" style="margin-top:18px">💡 計時和紀錄放在一起，<b>不用自己抄</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>各種計時<br><span style="color:var(--pur)">都用得到</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🏃</div><b>運動</b><small>每組休息</small></div><div class="card"><div class="e">🎤</div><b>練習演講</b><small>控制時間</small></div><div class="card"><div class="e">🍳</div><b>料理</b><small>步驟計時</small></div><div class="card"><div class="e">📝</div><b>模擬考</b><small>每題時間</small></div></div><div class="tip">✨ 不用拿手機，<b>專注不被打斷</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>需要計時的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📚</div><b>讀書</b><small>每段專注</small></div><div class="card"><div class="e">🎤</div><b>簡報練習</b><small>控制時間</small></div><div class="card"><div class="e">🏃</div><b>運動</b><small>組間休息</small></div><div class="card"><div class="e">⌨️</div><b>打字測速</b><small>寫作衝刺</small></div></div>
+  <div class="tip">💡 番茄鐘看 <b>#73 Pomodoro</b>；<br>專案工時紀錄看 <b>#141 Time Tracker</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記裡計時</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Stopwatch</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>側邊欄打開碼錶</p></div><div class="card"><div class="num">3</div><p>開始、分段，結果插入筆記 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">💡 要固定專注時段用 <b>#73 Pomodoro</b>；<br>要記錄專案花多少時間用 <b>#141 Time Tracker</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">碼錶就在筆記裡<br>不用拿手機 ⏱️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Focus Mode<br>只亮目前段落 🔦</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你最常計時什麼</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
