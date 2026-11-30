@@ -368,7 +368,8 @@
 | #364 | Relative Line Numbers | 顯示相對行號 | ✅ 完成 |
 | #365 | PDF Highlights | PDF 螢光筆一鍵匯出 | ✅ 完成 |
 | #366 | Dragger | 拖曳區塊重新排列 | ✅ 完成 |
-| #367 | AnyBlock | 一段內容變多種版型 | 待製作 |
+| #367 | AnyBlock | 一段內容變多種版型 | ✅ 完成 |
+| #368 | Editor Width Slider | 拉桿調整版面寬度 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
