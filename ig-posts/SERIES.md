@@ -330,7 +330,8 @@
 | #326 | Share as Gist | 程式筆記一鍵分享 | ✅ 完成 |
 | #327 | Floating TOC | 浮動目錄跟著捲動 | ✅ 完成 |
 | #328 | Tray | 系統匣隨手記 | ✅ 完成 |
-| #329 | Cloze | 挖空背誦自我測驗 | 待製作 |
+| #329 | Cloze | 挖空背誦自我測驗 | ✅ 完成 |
+| #330 | Periodic PARA | PARA 工作法一鍵整理 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
