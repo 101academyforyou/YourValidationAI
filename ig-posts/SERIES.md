@@ -289,7 +289,8 @@
 | #285 | Discord Rich Presence | Discord 顯示你在寫筆記 | ✅ 完成 |
 | #286 | Properties View（內建） | 所有屬性一覽 | ✅ 完成 |
 | #287 | Typst | 新一代排版語法 | ✅ 完成 |
-| #288 | Password Protection | 筆記庫加上密碼鎖 | 待製作 |
+| #288 | Password Protection | 筆記庫加上密碼鎖 | ✅ 完成 |
+| #289 | Command Palette（內建） | 指令面板置頂常用指令 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
