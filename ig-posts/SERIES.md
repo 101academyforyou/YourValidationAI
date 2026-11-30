@@ -310,7 +310,8 @@
 | #306 | Text Transporter | 段落搬到別篇筆記 | ✅ 完成 |
 | #307 | Update Time on Edit | 修改時間自動更新 | ✅ 完成 |
 | #308 | Media Notes | 看影片邊記時間戳 | ✅ 完成 |
-| #309 | Hotkeys for Templates | 範本也有快捷鍵 | 待製作 |
+| #309 | Hotkeys for Templates | 範本也有快捷鍵 | ✅ 完成 |
+| #310 | Mousewheel Image Zoom | 滾輪調整圖片大小 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
