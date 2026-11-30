@@ -281,7 +281,8 @@
 | #277 | Outgoing Links（內建） | 這篇連到哪些筆記 | ✅ 完成 |
 | #278 | Quick Explorer | 標題列快速切換資料夾 | ✅ 完成 |
 | #279 | PlantUML | 文字畫流程圖 | ✅ 完成 |
-| #280 | File Recovery（內建） | 改壞了找回舊版本 | 待製作 |
+| #280 | File Recovery（內建） | 改壞了找回舊版本 | ✅ 完成 |
+| #281 | Hotkey Helper | 外掛快捷鍵一目了然 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
