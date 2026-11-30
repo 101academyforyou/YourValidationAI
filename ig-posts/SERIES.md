@@ -332,7 +332,8 @@
 | #328 | Tray | 系統匣隨手記 | ✅ 完成 |
 | #329 | Cloze | 挖空背誦自我測驗 | ✅ 完成 |
 | #330 | Periodic PARA | PARA 工作法一鍵整理 | ✅ 完成 |
-| #331 | Canvas Mindmap | 白板上畫心智圖 | 待製作 |
+| #331 | Canvas Mindmap | 白板上畫心智圖 | ✅ 完成 |
+| #332 | ChatGPT MD | 筆記裡直接跟 AI 對話 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
