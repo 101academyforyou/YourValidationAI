@@ -268,7 +268,8 @@
 | #264 | Graph View（內建） | 關係圖分組上色 | ✅ 完成 |
 | #265 | Table to CSV Exporter | 表格匯出成 Excel 檔 | ✅ 完成 |
 | #266 | Backlinks（內建） | 看誰連到這篇筆記 | ✅ 完成 |
-| #267 | Shell Commands | 筆記裡執行電腦指令 | 待製作 |
+| #267 | Shell Commands | 筆記裡執行電腦指令 | ✅ 完成 |
+| #268 | Search（內建） | 搜尋語法精準找筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
