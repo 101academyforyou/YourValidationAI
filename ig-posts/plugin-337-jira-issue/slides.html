@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.is{display:flex;align-items:center;gap:16px;background:#fff;border-radius:14px;border:3px solid #dfe1e6;padding:16px 22px;margin:10px 0}
+.is .k{font-family:'JetBrains Mono',monospace;font-size:30px;color:#0052cc;font-weight:700;flex:none}
+.is .t{flex:1;font-size:34px;color:#172b4d}
+.is .st{font-size:26px;font-weight:700;color:#fff;border-radius:8px;padding:4px 12px;white-space:nowrap}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #337</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Jira Issue</span><br>工作票卡<br><span class="hl">嵌進筆記</span> 🎫</h1>
+  <p style="margin-top:40px;font-size:44px">Jira 狀態即時顯示<br>會議筆記不用切網頁</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">軟體團隊必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>開會講到票卡<br><span style="color:var(--pur)">要一直切 Jira</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">🔀 會議筆記寫 WEB-123，還要另外查狀態</div><div class="card">📋 狀態改了，筆記裡的還是舊的</div><div class="card">🔍 想整理這週的票卡，要開好幾個分頁</div></div>
+  <div class="tip">💡 Jira Issue 讓<b>票卡狀態直接顯示在筆記裡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫下票卡編號<br><span style="color:var(--pur)">自動顯示最新狀態</span></h2>
+  <div class="code" style="font-size:36px !important"><span class="m">```</span><span class="g">jira-issue</span>
+WEB-123
+WEB-128
+<span class="m">```</span></div><div class="arrow">↓</div><div class="is"><span class="k">WEB-123</span><span class="t">首頁載入變慢</span><span class="st" style="background:#0052cc">進行中</span></div><div class="is"><span class="k">WEB-128</span><span class="t">登入按鈕錯位</span><span class="st" style="background:#36b37e">完成</span></div><div class="tip" style="margin-top:18px">✨ Jira 改了狀態，<b>筆記裡也跟著更新</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>用查詢<br><span style="color:var(--pur)">列出一整批票卡</span></h2>
+  <div class="code" style="font-size:34px !important"><span class="m">```</span><span class="g">jira-search</span>
+assignee = currentUser()
+AND status != Done
+<span class="m">```</span></div><div class="tip" style="margin-top:18px">💡 用 JQL 查詢，<b>我手上還沒完成的票卡</b>自動列出</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>行內也能用<br><span style="color:var(--pur)">句子裡直接引用</span></h2>
+  <div class="box"><div class="tx">今天先處理 <span class="hl2">WEB-123 進行中</span>，下午 review 程式碼。</div></div><div class="grid2" style="margin-top:22px"><div class="card"><div class="e">📊</div><b>統計數量</b><small>剩幾張沒做</small></div><div class="card"><div class="e">🔗</div><b>點了就開 Jira</b><small>看完整內容</small></div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>用 Jira 的團隊<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">👥</div><b>站會筆記</b><small>進度一目了然</small></div><div class="card"><div class="e">🗓️</div><b>週報</b><small>本週完成票卡</small></div><div class="card"><div class="e">🧑‍💻</div><b>工程師</b><small>自己的待辦</small></div><div class="card"><div class="e">📋</div><b>PM</b><small>版本追蹤</small></div></div>
+  <div class="tip">💡 Trello 卡片看 <b>#336 Trello</b>；<br>待辦同步看 <b>#153 Todoist</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">票卡嵌進筆記</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Jira Issue</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>設定 Jira 網址和 API Token</p></div><div class="card"><div class="num">3</div><p>筆記放 jira-issue 區塊，寫上票卡編號 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 公司 Jira 可能需要<b>管理員允許</b> API 存取；<br>Token 要保密，別放在公開筆記</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">票卡狀態<br>筆記裡就看到 🎫</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Chesser<br>筆記裡下棋記棋譜 ♟️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你們團隊用 Jira 嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

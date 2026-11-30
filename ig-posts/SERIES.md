@@ -338,7 +338,8 @@
 | #334 | Checklist Reset | 每日清單一鍵重置 | ✅ 完成 |
 | #335 | Hotkeys++ | 待辦、清單一鍵切換 | ✅ 完成 |
 | #336 | Trello | 筆記連到 Trello 卡片 | ✅ 完成 |
-| #337 | Jira Issue | 工作票卡嵌進筆記 | 待製作 |
+| #337 | Jira Issue | 工作票卡嵌進筆記 | ✅ 完成 |
+| #338 | Chesser | 筆記裡下棋記棋譜 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
