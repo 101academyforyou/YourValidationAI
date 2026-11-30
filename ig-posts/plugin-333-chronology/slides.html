@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.cal{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:18px 22px}
+.cal .hd{font-size:38px;font-weight:900;color:var(--ink);text-align:center;margin-bottom:10px}
+.cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.cal .w{font-size:30px;color:var(--sub);text-align:center;font-weight:700}
+.cal .c{font-size:34px;text-align:center;padding:12px 0;border-radius:10px;color:var(--ink);background:#f6f2ff}
+.l1{background:#e5dbff !important}.l2{background:#c9b6ff !important}.l3{background:#a88bff !important;color:#fff !important}.l4{background:#8f6aff !important;color:#fff !important}.l5{background:#7c4dff !important;color:#fff !important}
+.lst{background:#fff;border-radius:18px;border:3px solid var(--pur2);padding:10px 0}
+.lst .hd{font-size:38px !important;font-weight:700;color:var(--pur);padding:10px 26px;border-bottom:2px solid #f3f0fa}
+.lst .r{font-size:40px !important;color:var(--ink);padding:16px 26px}.lst .r small{font-size:30px !important;color:var(--sub);margin-left:10px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #333</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Chronology</span><br>依日期<br><span class="hl">瀏覽筆記</span> 🗓️</h1>
+  <p style="margin-top:40px;font-size:44px">哪天寫了什麼<br>月曆一點就看到</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">回顧必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想知道某一天<br><span style="color:var(--pur)">寫了哪些筆記</span> 🤔</h2>
+  <div class="pain"><div class="card">📅 只記得是「上週三」寫的，找不到</div><div class="card">🔍 檔名沒日期，搜尋也搜不到</div><div class="card">🗂️ 想回顧這個月做了什麼，沒有方法</div></div>
+  <div class="tip">💡 Chronology <b>用月曆看每天建立、修改的筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>打開月曆<br><span style="color:var(--pur)">顏色越深筆記越多</span></h2>
+  <div class="cal"><div class="hd">2026 年 12 月</div><div class="g"><div class="w">一</div><div class="w">二</div><div class="w">三</div><div class="w">四</div><div class="w">五</div><div class="w">六</div><div class="w">日</div><div></div><div class="c l0">1</div><div class="c l1">2</div><div class="c l3">3</div><div class="c l0">4</div><div class="c l2">5</div><div class="c l0">6</div><div class="c l0">7</div><div class="c l4">8</div><div class="c l1">9</div><div class="c l5">10</div><div class="c l0">11</div><div class="c l2">12</div><div class="c l0">13</div><div class="c l0">14</div><div class="c l3">15</div><div class="c l1">16</div><div class="c l2">17</div><div class="c l0">18</div><div class="c l0">19</div><div class="c l0">20</div></div></div><div class="tip" style="margin-top:18px">✨ 一眼看出<b>哪幾天特別認真</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>點一天<br><span style="color:var(--pur)">列出當天的筆記</span></h2>
+  <div class="lst"><div class="hd">📅 12/10（四）</div><div class="r">📄 週會紀錄<small>建立</small></div><div class="r">📄 原子習慣 讀書筆記<small>修改</small></div><div class="r">📄 年度計畫<small>修改</small></div></div><div class="tip" style="margin-top:18px">💡 不用檔名有日期，<b>照建立、修改時間找</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>時間軸<br><span style="color:var(--pur)">一路往回翻</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🕒</div><b>時間軸檢視</b><small>依時間排列</small></div><div class="card"><div class="e">🆕</div><b>建立時間</b><small>哪天新增</small></div><div class="card"><div class="e">✏️</div><b>修改時間</b><small>哪天改過</small></div><div class="card"><div class="e">📆</div><b>切換月份</b><small>往回翻</small></div></div><div class="tip">✨ 月底回顧，<b>這個月做了什麼一目了然</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>想回顧的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🔍</div><b>找筆記</b><small>只記得哪天寫</small></div><div class="card"><div class="e">🔁</div><b>月回顧</b><small>整理成果</small></div><div class="card"><div class="e">📈</div><b>看習慣</b><small>寫作節奏</small></div><div class="card"><div class="e">💼</div><b>工作紀錄</b><small>哪天做了什麼</small></div></div>
+  <div class="tip">💡 日記月曆看 <b>#01 Calendar</b>；<br>寫作熱力圖看 <b>#132 Contribution Graph</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">依日期看筆記</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Chronology</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>側邊欄打開月曆</p></div><div class="card"><div class="num">3</div><p>點日期，看當天的筆記 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 日期依<b>檔案的建立、修改時間</b>判斷，<br>換電腦或同步後時間可能會變</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">哪天寫了什麼<br>月曆告訴你 🗓️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Checklist Reset<br>每日清單一鍵重置 🔁</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會回顧筆記嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

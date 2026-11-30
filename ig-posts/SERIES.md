@@ -334,7 +334,8 @@
 | #330 | Periodic PARA | PARA 工作法一鍵整理 | ✅ 完成 |
 | #331 | Canvas Mindmap | 白板上畫心智圖 | ✅ 完成 |
 | #332 | ChatGPT MD | 筆記裡直接跟 AI 對話 | ✅ 完成 |
-| #333 | Chronology | 依日期瀏覽筆記 | 待製作 |
+| #333 | Chronology | 依日期瀏覽筆記 | ✅ 完成 |
+| #334 | Checklist Reset | 每日清單一鍵重置 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
