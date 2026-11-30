@@ -356,7 +356,8 @@
 | #352 | BRAT | 搶先試用測試版外掛 | ✅ 完成 |
 | #353 | TaskNotes | 一個任務一篇筆記 | ✅ 完成 |
 | #354 | Buttons | 筆記裡放按鈕 | ✅ 完成 |
-| #355 | Terminal | Obsidian 裡開終端機 | 待製作 |
+| #355 | Terminal | Obsidian 裡開終端機 | ✅ 完成 |
+| #356 | Colored Text | 選取文字一鍵上色 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
