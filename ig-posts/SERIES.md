@@ -298,7 +298,8 @@
 | #294 | Emoji Shortcodes | 打冒號代碼變表情 | ✅ 完成 |
 | #295 | Audio Recorder（內建） | 一鍵錄音存進筆記 | ✅ 完成 |
 | #296 | Local REST API | 讓其他 App 操作筆記 | ✅ 完成 |
-| #297 | Daily Notes（內建） | 一鍵打開今天的日記 | 待製作 |
+| #297 | Daily Notes（內建） | 一鍵打開今天的日記 | ✅ 完成 |
+| #298 | Outline（內建） | 標題大綱一鍵跳轉 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
