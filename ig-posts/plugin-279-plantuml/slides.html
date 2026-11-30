@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #279</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">PlantUML</span><br>打字就能畫<br><span class="hl">流程圖、循序圖</span> 📊</h1>
+  <p style="margin-top:40px;font-size:44px">寫幾行文字<br>專業圖表自動畫好</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">工程師、PM 必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>畫系統流程圖<br><span style="color:var(--pur)">拉框拉線拉到崩潰</span> 😵</h2>
+  <div class="pain"><div class="card">🖱️ 用繪圖軟體一個框一個框拉</div><div class="card">🔁 流程改一步，整張圖重排</div><div class="card">📎 圖存成圖片，之後改不了</div></div>
+  <div class="tip">💡 PlantUML 讓<b>寫文字就畫出專業圖表</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>用文字描述<br><span style="color:var(--pur)">自動畫出循序圖</span></h2>
+  <div class="code" style="font-size:32px !important"><span class="m">```</span><span class="g">plantuml</span>
+顧客 -> 網站 : 下單
+網站 -> 金流 : 請款
+金流 --> 顧客 : 付款成功通知
+<span class="m">```</span></div><div class="arrow">↓</div><svg viewBox="0 0 900 420" width="100%" style="background:#fff;border-radius:20px;border:3px solid #a88bff;display:block">
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d2640"/></marker></defs>
+<rect x="60" y="30" width="200" height="64" rx="10" fill="#f0eaff" stroke="#7c4dff" stroke-width="3"/><text x="160" y="72" font-size="32" text-anchor="middle" fill="#2d2640">顧客</text>
+<rect x="350" y="30" width="200" height="64" rx="10" fill="#fff3bf" stroke="#e8a400" stroke-width="3"/><text x="450" y="72" font-size="32" text-anchor="middle" fill="#2d2640">網站</text>
+<rect x="640" y="30" width="200" height="64" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="3"/><text x="740" y="72" font-size="32" text-anchor="middle" fill="#2d2640">金流</text>
+<line x1="160" y1="94" x2="160" y2="400" stroke="#aaa" stroke-dasharray="8 8" stroke-width="3"/><line x1="450" y1="94" x2="450" y2="400" stroke="#aaa" stroke-dasharray="8 8" stroke-width="3"/><line x1="740" y1="94" x2="740" y2="400" stroke="#aaa" stroke-dasharray="8 8" stroke-width="3"/>
+<line x1="160" y1="160" x2="440" y2="160" stroke="#2d2640" stroke-width="3" marker-end="url(#m)"/><text x="300" y="148" font-size="28" text-anchor="middle" fill="#2d2640">下單</text>
+<line x1="450" y1="240" x2="730" y2="240" stroke="#2d2640" stroke-width="3" marker-end="url(#m)"/><text x="595" y="228" font-size="28" text-anchor="middle" fill="#2d2640">請款</text>
+<line x1="740" y1="320" x2="170" y2="320" stroke="#7c4dff" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#m)"/><text x="450" y="308" font-size="28" text-anchor="middle" fill="#7c4dff">付款成功通知</text></svg>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最強大</span>
+  <h2>各種專業圖表<br><span style="color:var(--pur)">都畫得出來</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🔁</div><b>循序圖</b><small>系統互動流程</small></div><div class="card"><div class="e">🔀</div><b>活動圖</b><small>流程分支</small></div><div class="card"><div class="e">🧱</div><b>類別圖</b><small>程式架構</small></div><div class="card"><div class="e">📅</div><b>甘特圖</b><small>專案時程</small></div></div><div class="tip">💡 軟體工程常用的 <b>UML 圖</b>，幾乎都支援</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>改文字<br><span style="color:var(--pur)">圖自動重排</span></h2>
+  <div class="rows"><div class="card"><span class="e">✏️</span><div><b>加一行就多一步</b><small>排版自動處理</small></div></div><div class="card"><span class="e">🔍</span><div><b>搜尋得到</b><small>圖的內容是文字</small></div></div><div class="card"><span class="e">🖼️</span><div><b>可以匯出圖片</b><small>放進簡報、文件</small></div></div></div><div class="tip">✨ 跟 Mermaid 類似，<b>圖表種類更多</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>常畫流程圖的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">💻</div><b>工程師</b><small>系統設計</small></div><div class="card"><div class="e">📋</div><b>PM</b><small>流程規劃</small></div><div class="card"><div class="e">🎓</div><b>資工學生</b><small>UML 作業</small></div><div class="card"><div class="e">🏢</div><b>SOP</b><small>作業流程</small></div></div>
+  <div class="tip">💡 Mermaid 圖表看 <b>#108 Mermaid Tools</b>；<br>手繪流程圖看 <b>#183 Diagrams</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">文字畫圖表</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>PlantUML</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>筆記放 plantuml 程式碼區塊</p></div><div class="card"><div class="num">3</div><p>用 PlantUML 語法描述，圖自動出現 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 預設會把圖表內容送到 <b>PlantUML 官方伺服器</b>產生圖片；<br>機密內容可以改用本機版本</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">寫幾行文字<br>專業圖表畫好 📊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">File Recovery（內建）<br>改壞了找回舊版本 ⏪</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常畫流程圖嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

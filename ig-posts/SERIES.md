@@ -280,7 +280,8 @@
 | #276 | Graph Analysis | 找出相關的筆記 | ✅ 完成 |
 | #277 | Outgoing Links（內建） | 這篇連到哪些筆記 | ✅ 完成 |
 | #278 | Quick Explorer | 標題列快速切換資料夾 | ✅ 完成 |
-| #279 | PlantUML | 文字畫流程圖 | 待製作 |
+| #279 | PlantUML | 文字畫流程圖 | ✅ 完成 |
+| #280 | File Recovery（內建） | 改壞了找回舊版本 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
