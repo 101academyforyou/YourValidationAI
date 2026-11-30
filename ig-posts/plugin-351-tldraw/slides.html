@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.wb{position:relative;height:420px;background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden;
+background-image:radial-gradient(#d0d0e0 2px,transparent 2px);background-size:30px 30px}
+.wb .tb{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.15);padding:8px 18px;font-size:34px;letter-spacing:6px;white-space:nowrap}
+.wb .st{position:absolute;font-size:36px;font-weight:700;color:var(--ink);padding:22px 26px;border-radius:6px;box-shadow:0 4px 10px rgba(0,0,0,.12)}
+.wb .ln{position:absolute;inset:0;width:100%;height:100%}.wb .ln path{fill:none;stroke:#1c1c1c;stroke-width:5;stroke-linecap:round}
+.wb .ci{position:absolute;right:30px;top:40px;font-size:30px;color:#e03131;border:4px solid #e03131;border-radius:50%;padding:18px 20px;transform:rotate(-6deg)}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #351</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">tldraw</span><br>筆記裡的<br><span class="hl">無限白板</span> ✏️</h1>
+  <p style="margin-top:40px;font-size:44px">畫圖、便利貼、箭頭<br>想到哪畫到哪</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛畫圖必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>想畫個圖整理想法<br><span style="color:var(--pur)">筆記只能打字</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">💡 腦力激盪時，條列式不夠直覺</div><div class="card">🖼️ 另開繪圖軟體，檔案又分散</div><div class="card">🔗 畫好的圖，跟筆記連不起來</div></div>
+  <div class="tip">💡 tldraw <b>把無限白板搬進 Obsidian</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>開一張白板<br><span style="color:var(--pur)">隨手畫、隨手貼</span></h2>
+  <div class="wb"><div class="tb">✋ ✏️ ⬜ ⭕ ➡️ 🅣 🗒️</div>
+<div class="st" style="left:40px;top:90px;background:#fff3bf">週末計畫</div>
+<div class="st" style="left:360px;top:60px;background:#d3f9d8">爬山 ⛰️</div>
+<div class="st" style="left:380px;top:200px;background:#d0ebff">看展 🖼️</div>
+<svg class="ln" viewBox="0 0 900 400"><path d="M250 150 C300 120 320 110 360 105" /><path d="M250 165 C300 230 330 260 380 265"/></svg>
+<div class="ci">✏️ 手繪圈起來</div></div><div class="tip" style="margin-top:18px">✨ 白板可以<b>一直往外延伸</b>，空間不怕不夠</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>常用工具<br><span style="color:var(--pur)">都在下方工具列</span></h2>
+  <div class="grid2"><div class="card"><div class="e">✏️</div><b>手繪</b><small>自由畫線</small></div><div class="card"><div class="e">⬜</div><b>形狀</b><small>方框、圓形</small></div><div class="card"><div class="e">➡️</div><b>箭頭</b><small>連起想法</small></div><div class="card"><div class="e">🗒️</div><b>便利貼</b><small>貼上重點</small></div></div><div class="tip">💡 線條自帶<b>手繪感</b>，畫得不整齊也好看</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>存成 Markdown<br><span style="color:var(--pur)">資料在你手上</span></h2>
+  <div class="rows"><div class="card"><span class="e">📄</span><div><b>白板存成 .md 檔</b><small>跟其他筆記放一起</small></div></div><div class="card"><span class="e">🔀</span><div><b>白板、文字模式切換</b><small>可以加標籤、連結</small></div></div><div class="card"><span class="e">🧩</span><div><b>嵌入到筆記</b><small>文章裡直接看圖</small></div></div></div><div class="tip">✨ 切換按鈕在<b>右下角狀態列</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>想視覺化的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">💡</div><b>腦力激盪</b><small>想法亂貼</small></div><div class="card"><div class="e">🗺️</div><b>流程規劃</b><small>箭頭連起來</small></div><div class="card"><div class="e">🏫</div><b>上課</b><small>畫圖講解</small></div><div class="card"><div class="e">🗓️</div><b>旅行計畫</b><small>行程拼圖</small></div></div>
+  <div class="tip">💡 手繪風圖解看 <b>#03 Excalidraw</b>；<br>卡片排版看 <b>#262 Canvas</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始畫白板</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>tldraw</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>指令面板建立新的 tldraw 檔</p></div><div class="card"><div class="num">3</div><p>選工具開始畫 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 預設會從 tldraw 網站<b>載入字型和圖示</b>，<br>想離線用可在設定裡先下載</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">想法畫出來<br>更清楚 ✏️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">BRAT<br>搶先試用測試版外掛 🧪</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你習慣畫圖整理嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
