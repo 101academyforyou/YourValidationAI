@@ -270,7 +270,8 @@
 | #266 | Backlinks（內建） | 看誰連到這篇筆記 | ✅ 完成 |
 | #267 | Shell Commands | 筆記裡執行電腦指令 | ✅ 完成 |
 | #268 | Search（內建） | 搜尋語法精準找筆記 | ✅ 完成 |
-| #269 | Scroll to Top | 長筆記一鍵回頂端 | 待製作 |
+| #269 | Scroll to Top | 長筆記一鍵回頂端 | ✅ 完成 |
+| #270 | Asciimath | 簡單語法打數學式 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
