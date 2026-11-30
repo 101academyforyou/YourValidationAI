@@ -295,7 +295,8 @@
 | #291 | Auto Hide | 側邊欄自動收起 | ✅ 完成 |
 | #292 | Slides（內建） | 筆記直接變簡報 | ✅ 完成 |
 | #293 | Spotify | 筆記裡控制音樂 | ✅ 完成 |
-| #294 | Emoji Shortcodes | 打冒號代碼變表情 | 待製作 |
+| #294 | Emoji Shortcodes | 打冒號代碼變表情 | ✅ 完成 |
+| #295 | Audio Recorder（內建） | 一鍵錄音存進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
