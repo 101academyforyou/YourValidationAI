@@ -247,7 +247,8 @@
 | #243 | Modal Forms | 表單填一填寫進筆記 | ✅ 完成 |
 | #244 | Share to Notion | 筆記一鍵同步到 Notion | ✅ 完成 |
 | #245 | TickTick Sync | 滴答清單任務同步 | ✅ 完成 |
-| #246 | Consistent Attachments and Links | 搬筆記附件自動跟著走 | 待製作 |
+| #246 | Consistent Attachments and Links | 搬筆記附件自動跟著走 | ✅ 完成 |
+| #247 | Raindrop Highlights | 網路書籤同步進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
