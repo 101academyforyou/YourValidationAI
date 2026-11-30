@@ -372,7 +372,8 @@
 | #368 | Editor Width Slider | 拉桿調整版面寬度 | ✅ 完成 |
 | #369 | Pandoc Reference List | 側邊欄顯示參考文獻 | ✅ 完成 |
 | #370 | Snipd | Podcast 精華同步進筆記 | ✅ 完成 |
-| #371 | Force Note View Mode | 指定筆記開啟模式 | 待製作 |
+| #371 | Force Note View Mode | 指定筆記開啟模式 | ✅ 完成 |
+| #372 | Charted Roots | 族譜家族樹 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
