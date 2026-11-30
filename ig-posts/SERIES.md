@@ -360,7 +360,8 @@
 | #356 | Colored Text | 選取文字一鍵上色 | ✅ 完成 |
 | #357 | Google Drive Sync | 金庫同步到 Google 雲端硬碟 | ✅ 完成 |
 | #358 | CardBoard | 任務自動排成看板 | ✅ 完成 |
-| #359 | Journals | 多本日記分開管理 | 待製作 |
+| #359 | Journals | 多本日記分開管理 | ✅ 完成 |
+| #360 | Juggl | 可以拖拉的互動關聯圖 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
