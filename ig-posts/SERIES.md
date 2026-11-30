@@ -343,7 +343,8 @@
 | #339 | Citations | 參考文獻一鍵插入 | ✅ 完成 |
 | #340 | Sheet Plus | 筆記裡用試算表 | ✅ 完成 |
 | #341 | Badges | 筆記裡加小徽章 | ✅ 完成 |
-| #342 | Vimrc Support | Vim 鍵位自訂 | 待製作 |
+| #342 | Vimrc Support | Vim 鍵位自訂 | ✅ 完成 |
+| #343 | Reading View Enhancer | 閱讀模式用鍵盤選段落 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
