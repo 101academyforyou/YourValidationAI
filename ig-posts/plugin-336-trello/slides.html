@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.tc{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.15);padding:20px 24px;width:640px;margin:0 auto}
+.tc .lb{display:flex;gap:8px;margin-bottom:10px}.tc .lb span{width:70px;height:14px;border-radius:7px;display:block}
+.tc b{font-size:46px !important;color:#172b4d;display:block}.tc .mt{font-size:36px !important;color:#5e6c84;margin-top:8px}
+.board{background:#0079bf;border-radius:22px;padding:24px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #336</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Trello</span><br>筆記連到<br><span class="hl">Trello 卡片</span> 📋</h1>
+  <p style="margin-top:40px;font-size:44px">團隊用 Trello 看進度<br>細節寫在 Obsidian</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">用 Trello 的人必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>團隊看 Trello<br><span style="color:var(--pur)">細節卻寫在筆記</span> 😵</h2>
+  <div class="pain"><div class="card">📋 Trello 卡片太小，寫不下會議細節</div><div class="card">🔀 筆記和卡片分兩邊，對不起來</div><div class="card">🔍 想看某張卡片的筆記，找半天</div></div>
+  <div class="tip">💡 Trello 外掛讓<b>筆記和 Trello 卡片連在一起</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>筆記連上一張卡片<br><span style="color:var(--pur)">側邊欄看到卡片資訊</span></h2>
+  <div class="board"><div class="tc"><div class="lb"><span style="background:#61bd4f"></span><span style="background:#f2d600"></span></div><b>官網改版</b><div class="mt">📅 12/20　💬 3　☑️ 2/5</div></div></div><div class="arrow">↕️ 互相連結</div><div class="box"><div class="lb">📄 官網改版 會議筆記</div><div class="tx">首頁要放三個重點服務……</div></div><div class="tip" style="margin-top:18px">✨ 卡片的標籤、期限、留言，<b>筆記旁邊就看得到</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>筆記裡<br><span style="color:var(--pur)">建立新卡片</span></h2>
+  <div class="rows"><div class="card"><span class="e">➕</span><div><b>從筆記建立卡片</b><small>選要放的看板和清單</small></div></div><div class="card"><span class="e">🔗</span><div><b>連結既有卡片</b><small>舊專案也能接上</small></div></div><div class="card"><span class="e">💬</span><div><b>看卡片留言、檢查清單</b><small>不用切到瀏覽器</small></div></div></div><div class="tip">💡 Trello 管進度、<b>Obsidian 寫細節</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>分工清楚<br><span style="color:var(--pur)">團隊、自己都方便</span></h2>
+  <div class="grid2"><div class="card"><div class="e">👥</div><b>團隊</b><small>在 Trello 看進度</small></div><div class="card"><div class="e">📝</div><b>自己</b><small>在筆記寫想法</small></div><div class="card"><div class="e">🔗</div><b>連起來</b><small>點一下就跳過去</small></div><div class="card"><div class="e">🆓</div><b>免費方案</b><small>也能用</small></div></div><div class="tip">✨ 個人看板用 <b>#08 Kanban</b> 就夠；團隊協作再接 Trello</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>用 Trello 的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">💼</div><b>團隊專案</b><small>進度和細節</small></div><div class="card"><div class="e">🎓</div><b>小組報告</b><small>分工追蹤</small></div><div class="card"><div class="e">🎨</div><b>接案</b><small>客戶需求</small></div><div class="card"><div class="e">🏠</div><b>家庭計畫</b><small>裝修、旅行</small></div></div>
+  <div class="tip">💡 筆記裡的看板看 <b>#08 Kanban</b>；<br>工作票卡看 <b>#337 Jira Issue</b>（下一集）</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">筆記連 Trello</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Trello</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>照外掛說明取得 Trello API 金鑰和 Token</p></div><div class="card"><div class="num">3</div><p>打開筆記，連結或建立卡片 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 金鑰和 Token 要<b>保密</b>；<br>外掛維護狀態要先確認，再拿來管重要專案</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">Trello 管進度<br>筆記寫細節 📋</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Jira Issue<br>工作票卡嵌進筆記 🎫</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你用 Trello 嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

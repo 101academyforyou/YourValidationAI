@@ -337,7 +337,8 @@
 | #333 | Chronology | 依日期瀏覽筆記 | ✅ 完成 |
 | #334 | Checklist Reset | 每日清單一鍵重置 | ✅ 完成 |
 | #335 | Hotkeys++ | 待辦、清單一鍵切換 | ✅ 完成 |
-| #336 | Trello | 筆記連到 Trello 卡片 | 待製作 |
+| #336 | Trello | 筆記連到 Trello 卡片 | ✅ 完成 |
+| #337 | Jira Issue | 工作票卡嵌進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
