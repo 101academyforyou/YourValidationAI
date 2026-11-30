@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.gr{position:relative;height:460px;background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);overflow:hidden}
+.gr svg{position:absolute;inset:0;width:100%;height:100%}
+.nd2{position:absolute;color:#fff;font-size:32px;font-weight:700;border-radius:40px;padding:12px 24px;white-space:nowrap}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #360</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Juggl</span><br>可以拖拉的<br><span class="hl">互動關聯圖</span> 🌐</h1>
+  <p style="margin-top:40px;font-size:44px">想看哪裡就展開哪裡<br>顏色、形狀自己決定</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛看關聯圖必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>內建關聯圖<br><span style="color:var(--pur)">點點太多看不清</span> 😵</h2>
+  <div class="pain"><div class="card">🕸️ 筆記一多，關聯圖變一團毛球</div><div class="card">🎨 想讓不同類型筆記顏色不同</div><div class="card">📌 好不容易排好位置，一關就亂掉</div></div>
+  <div class="tip">💡 Juggl <b>可以自己展開、釘選、上色的關聯圖</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>從一篇筆記開始<br><span style="color:var(--pur)">想看哪裡展開哪裡</span></h2>
+  <div class="gr"><svg viewBox="0 0 900 460"><g stroke="#b9a7f5" stroke-width="5">
+<line x1="450" y1="230" x2="210" y2="110"/><line x1="450" y1="230" x2="700" y2="100"/><line x1="450" y1="230" x2="230" y2="370"/><line x1="450" y1="230" x2="690" y2="360"/><line x1="700" y1="100" x2="820" y2="230"/></g></svg>
+<div class="nd2" style="left:370px;top:195px;background:#7c4dff">原子習慣</div>
+<div class="nd2" style="left:120px;top:78px;background:#f59f00">⭐ 習慣疊加</div>
+<div class="nd2" style="left:610px;top:66px;background:#1c7ed6">環境設計</div>
+<div class="nd2" style="left:150px;top:336px;background:#2f9e44">每日紀錄</div>
+<div class="nd2" style="left:610px;top:326px;background:#e03131">📌 讀書會</div>
+<div class="nd2" style="left:745px;top:200px;background:#868e96">…</div></div><div class="tip" style="margin-top:18px">✨ 點兩下節點，<b>展開它的相關筆記</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>工作區模式<br><span style="color:var(--pur)">只放相關的筆記</span></h2>
+  <div class="rows"><div class="card"><span class="e">🧺</span><div><b>挑出這個專案的筆記</b><small>其他的先隱藏</small></div></div><div class="card"><span class="e">📌</span><div><b>釘住節點位置</b><small>排好不會跑掉</small></div></div><div class="card"><span class="e">💾</span><div><b>存起來下次繼續</b><small>工作區不會消失</small></div></div></div><div class="tip">💡 寫報告時，<b>把參考筆記排成一張圖</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>樣式<br><span style="color:var(--pur)">自己設計</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🎨</div><b>顏色、形狀</b><small>依標籤區分</small></div><div class="card"><div class="e">🖼️</div><b>放圖片</b><small>節點顯示圖</small></div><div class="card"><div class="e">🔀</div><b>4 種排列</b><small>換角度看關係</small></div><div class="card"><div class="e">📄</div><b>嵌進筆記</b><small>用程式碼區塊</small></div></div><div class="tip">✨ 手機版<b>也能用</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🎓</div><b>寫論文</b><small>整理參考</small></div><div class="card"><div class="e">📚</div><b>讀書筆記</b><small>概念關係</small></div><div class="card"><div class="e">✍️</div><b>小說</b><small>角色關係圖</small></div><div class="card"><div class="e">💼</div><b>專案</b><small>相關文件</small></div></div>
+  <div class="tip">💡 內建關聯圖看 <b>#264 Graph View</b>；<br>關聯圖加更多樣式看 <b>#155 Extended Graph</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">打開互動關聯圖</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Juggl</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>筆記右上「更多選項」→ 用 Juggl 開啟</p></div><div class="card"><div class="num">3</div><p>點兩下節點展開，拖拉排位置 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 樣式設定要寫 <b>CSS 或 YAML</b>，進階功能有點門檻；<br>筆記很多時可能比較慢</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">關聯圖<br>自己來排 🌐</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Harper<br>保護隱私的英文文法檢查 ✍️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常看關聯圖嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
