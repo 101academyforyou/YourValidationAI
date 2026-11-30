@@ -292,7 +292,8 @@
 | #288 | Password Protection | 筆記庫加上密碼鎖 | ✅ 完成 |
 | #289 | Command Palette（內建） | 指令面板置頂常用指令 | ✅ 完成 |
 | #290 | Page Preview（內建） | 滑過連結就預覽 | ✅ 完成 |
-| #291 | Auto Hide | 側邊欄自動收起 | 待製作 |
+| #291 | Auto Hide | 側邊欄自動收起 | ✅ 完成 |
+| #292 | Slides（內建） | 筆記直接變簡報 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
