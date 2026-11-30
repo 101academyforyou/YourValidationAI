@@ -266,7 +266,8 @@
 | #262 | Canvas（內建） | 無限白板整理想法 | ✅ 完成 |
 | #263 | Hypothesis | 網頁畫線同步進筆記 | ✅ 完成 |
 | #264 | Graph View（內建） | 關係圖分組上色 | ✅ 完成 |
-| #265 | Table to CSV Exporter | 表格匯出成 Excel 檔 | 待製作 |
+| #265 | Table to CSV Exporter | 表格匯出成 Excel 檔 | ✅ 完成 |
+| #266 | Backlinks（內建） | 看誰連到這篇筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
