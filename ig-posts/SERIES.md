@@ -231,7 +231,8 @@
 | #227 | Filename Heading Sync | 檔名和標題自動同步 | ✅ 完成 |
 | #228 | Code Files | 程式檔也能在 Obsidian 編輯 | ✅ 完成 |
 | #229 | Neighbouring Files | 一鍵跳到上一篇、下一篇 | ✅ 完成 |
-| #230 | Daily Note Navbar | 日記上方一排週曆快速切換 | 待製作 |
+| #230 | Daily Note Navbar | 日記上方一排週曆快速切換 | ✅ 完成 |
+| #231 | Unicode Search | 特殊符號一搜就插入 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
