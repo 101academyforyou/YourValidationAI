@@ -229,7 +229,8 @@
 | #225 | Trash Explorer | 誤刪筆記一鍵救回 | ✅ 完成 |
 | #226 | CSS Editor | 直接在 Obsidian 改介面樣式 | ✅ 完成 |
 | #227 | Filename Heading Sync | 檔名和標題自動同步 | ✅ 完成 |
-| #228 | Code Files | 程式檔也能在 Obsidian 編輯 | 待製作 |
+| #228 | Code Files | 程式檔也能在 Obsidian 編輯 | ✅ 完成 |
+| #229 | Neighbouring Files | 一鍵跳到上一篇、下一篇 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
