@@ -369,7 +369,8 @@
 | #365 | PDF Highlights | PDF 螢光筆一鍵匯出 | ✅ 完成 |
 | #366 | Dragger | 拖曳區塊重新排列 | ✅ 完成 |
 | #367 | AnyBlock | 一段內容變多種版型 | ✅ 完成 |
-| #368 | Editor Width Slider | 拉桿調整版面寬度 | 待製作 |
+| #368 | Editor Width Slider | 拉桿調整版面寬度 | ✅ 完成 |
+| #369 | Pandoc Reference List | 側邊欄顯示參考文獻 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
