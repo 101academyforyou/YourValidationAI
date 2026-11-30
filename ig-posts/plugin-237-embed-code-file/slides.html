@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.ide{background:#1e1b2e;border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.ide .tb{background:#2a2640;color:#cfc6ef;font-size:32px;padding:14px 26px}.ide .tb b{color:#fff}
+.ide pre{margin:0;padding:20px 26px;font-family:'JetBrains Mono',monospace;font-size:34px;line-height:1.6;color:#e9e4ff;white-space:pre}
+.ide .n{color:#6c6488;display:inline-block;width:46px}
+.k{color:#c792ea}.s2{color:#8ce99a}.f{color:#82aaff}.c{color:#7f7699}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #237</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Embed Code File</span><br>程式檔<br><span class="hl">直接嵌入筆記</span> 🧾</h1>
+  <p style="margin-top:40px;font-size:44px">程式改了<br>筆記裡自動更新</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">程式筆記必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>筆記裡貼程式碼<br><span style="color:var(--pur)">改了一邊忘了另一邊</span> 😵</h2>
+  <div class="pain"><div class="card">📋 程式改了，筆記裡的還是舊版</div><div class="card">🔁 每次更新都要重新複製貼上</div><div class="card">📏 只想展示幾行，卻貼了一大段</div></div>
+  <div class="tip">💡 Embed Code File <b>直接把程式檔嵌進筆記</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>寫下檔案路徑<br><span style="color:var(--pur)">程式碼自動顯示</span></h2>
+  <div class="code" style="font-size:32px !important"><span class="m">```</span><span class="g">embed-python</span>
+<span class="y">PATH</span>: "vault://程式/hello.py"
+<span class="m">```</span></div><div class="arrow">↓</div><div class="ide"><div class="tb">📄 <b>hello.py</b></div><pre><span class="n">1</span><span class="c"># 打招呼小程式</span>
+<span class="n">2</span><span class="k">def</span> <span class="f">greet</span>(name):
+<span class="n">3</span>    <span class="k">return</span> <span class="s2">f"哈囉，{name}！"</span></pre></div><div class="tip" style="margin-top:18px">✨ 有<b>語法上色、行號</b>，跟原檔一模一樣</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>程式檔改了<br><span style="color:var(--pur)">筆記自動同步</span></h2>
+  <div class="rows"><div class="card"><span class="e">✏️</span><div><b>修改 hello.py</b><small>在程式檔裡改就好</small></div></div><div class="card"><span class="e">🔄</span><div><b>筆記裡自動更新</b><small>不用再複製貼上</small></div></div></div><div class="ide" style="margin-top:22px"><div class="tb">📄 <b>hello.py（已更新）</b></div><pre><span class="n">3</span>    <span class="k">return</span> <span class="s2">f"早安，{name}！"</span></pre></div><div class="tip">💡 程式只存一份，<b>筆記永遠是最新版</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>只顯示幾行<br><span style="color:var(--pur)">還能加上標題</span></h2>
+  <div class="code" style="font-size:32px !important"><span class="y">LINES</span>: "2-3"
+<span class="y">TITLE</span>: "定義函式"</div><div class="arrow">↓</div><div class="ide"><div class="tb">📄 <b>定義函式</b></div><pre><span class="n">2</span><span class="k">def</span> <span class="f">greet</span>(name):
+<span class="n">3</span>    <span class="k">return</span> <span class="s2">f"哈囉，{name}！"</span></pre></div><div class="tip" style="margin-top:18px">✨ 教學筆記<b>只秀重點</b>，不會太長</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>筆記裡有程式碼的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🧑‍🏫</div><b>程式教學</b><small>講義引用範例</small></div><div class="card"><div class="e">📚</div><b>學習筆記</b><small>練習檔對照</small></div><div class="card"><div class="e">🛠️</div><b>專案文件</b><small>說明和程式同步</small></div><div class="card"><div class="e">🌐</div><b>GitHub 程式</b><small>網址也能嵌入</small></div></div>
+  <div class="tip">💡 編輯程式檔看 <b>#228 Code Files</b>；<br>筆記裡直接跑程式看 <b>#160 Execute Code</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">程式嵌入筆記</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Embed Code File</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>筆記放 embed-語言 程式碼區塊</p></div><div class="card"><div class="num">3</div><p>寫上 PATH 檔案路徑，自動顯示 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 路徑要寫對，<b>檔案搬家後要跟著改</b>；<br>嵌入的程式只能看，要到原檔案修改</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">程式只存一份<br>筆記自動同步 🧾</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Camera<br>拍照錄影直接存進筆記 📷</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你寫什麼語言</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

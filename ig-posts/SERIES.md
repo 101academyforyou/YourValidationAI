@@ -238,7 +238,8 @@
 | #234 | Note Definitions | 名詞滑過去就顯示解釋 | ✅ 完成 |
 | #235 | RSS Reader | 在 Obsidian 訂閱網站文章 | ✅ 完成 |
 | #236 | Word Splitting | 中文雙擊正確選取詞語 | ✅ 完成 |
-| #237 | Embed Code File | 程式檔直接嵌入筆記 | 待製作 |
+| #237 | Embed Code File | 程式檔直接嵌入筆記 | ✅ 完成 |
+| #238 | Camera | 拍照錄影直接存進筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
