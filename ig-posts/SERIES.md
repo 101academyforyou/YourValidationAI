@@ -320,7 +320,8 @@
 | #316 | Vault Full Statistics | 筆記庫數據總覽 | ✅ 完成 |
 | #317 | Chord Sheets | 吉他和弦譜輕鬆寫 | ✅ 完成 |
 | #318 | Stopwatch | 筆記裡的碼錶 | ✅ 完成 |
-| #319 | Tag Page | 標籤自動產生索引頁 | 待製作 |
+| #319 | Tag Page | 標籤自動產生索引頁 | ✅ 完成 |
+| #320 | Image Layouts | 多張圖片自動排版 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
