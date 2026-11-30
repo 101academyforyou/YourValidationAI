@@ -307,7 +307,8 @@
 | #303 | Footnotes View（內建） | 腳註集中一覽 | ✅ 完成 |
 | #304 | Custom Font Loader | 換上喜歡的字型 | ✅ 完成 |
 | #305 | Collapse All | 一鍵全部摺疊展開 | ✅ 完成 |
-| #306 | Text Transporter | 段落搬到別篇筆記 | 待製作 |
+| #306 | Text Transporter | 段落搬到別篇筆記 | ✅ 完成 |
+| #307 | Update Time on Edit | 修改時間自動更新 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
