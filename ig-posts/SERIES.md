@@ -365,7 +365,8 @@
 | #361 | Harper | 保護隱私的英文文法檢查 | ✅ 完成 |
 | #362 | Multi Properties | 一次幫多篇筆記加屬性 | ✅ 完成 |
 | #363 | HTML Reader | 直接打開 HTML 檔 | ✅ 完成 |
-| #364 | Relative Line Numbers | 顯示相對行號 | 待製作 |
+| #364 | Relative Line Numbers | 顯示相對行號 | ✅ 完成 |
+| #365 | PDF Highlights | PDF 螢光筆一鍵匯出 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
