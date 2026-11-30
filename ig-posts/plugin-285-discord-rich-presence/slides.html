@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.dc{background:#2b2d31;border-radius:20px;padding:26px;color:#f2f3f5;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.dc .top{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.dc .pic{width:90px;height:90px;border-radius:50%;background:#5865f2;display:flex;align-items:center;justify-content:center;font-size:52px}
+.dc b{font-size:40px;display:block;color:#fff !important}.dc small{display:block;font-size:30px;color:#b5bac1 !important}
+.dc .top small{color:#23a55a !important}
+.dc .act{background:#1e1f22;border-radius:14px;padding:18px 20px}
+.dc .lb{font-size:26px;color:#b5bac1;font-weight:700;margin-bottom:10px}
+.dc .row2{display:flex;gap:18px;align-items:center}
+.dc .ic{width:110px;height:110px;border-radius:16px;background:#7c4dff;display:flex;align-items:center;justify-content:center;font-size:60px;flex:none}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #285</span>
+  <h1 style="margin-top:60px"><span style="color:var(--pur);font-size:74px">Discord Rich Presence</span><br>Discord 顯示<br><span class="hl">你在寫筆記</span> 🎮</h1>
+  <p style="margin-top:40px;font-size:44px">朋友一看就知道<br>你正在專心讀書</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">Discord 用戶必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>跟朋友一起線上讀書<br><span style="color:var(--pur)">卻看不出誰在認真</span> 🤔</h2>
+  <div class="pain"><div class="card">💬 Discord 讀書群，大家狀態一片空白</div><div class="card">⏱️ 不知道自己今天專心了多久</div><div class="card">🎮 朋友以為你在打電動，一直找你</div></div>
+  <div class="tip">💡 Discord Rich Presence <b>讓 Discord 顯示你正在用 Obsidian</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>打開 Obsidian<br><span style="color:var(--pur)">Discord 狀態自動更新</span></h2>
+  <div class="dc"><div class="top"><div class="pic">🙂</div><div><b>小美</b><small>● 線上</small></div></div>
+<div class="act"><div class="lb">正在玩</div><div class="row2"><div class="ic">💎</div><div><b>Obsidian</b><small>編輯：讀書筆記</small><small>筆記庫：我的第二大腦</small><small>已經 1:25:10</small></div></div></div></div><div class="tip" style="margin-top:18px">✨ 朋友在 Discord 上<b>一眼就看到你在寫筆記</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最有感</span>
+  <h2>顯示什麼<br><span style="color:var(--pur)">自己決定</span></h2>
+  <div class="rows"><div class="card"><span class="e">📄</span><div><b>正在編輯的筆記名稱</b><small>可以關掉，保護隱私</small></div></div><div class="card"><span class="e">🗄️</span><div><b>筆記庫名稱</b><small>也能隱藏</small></div></div><div class="card"><span class="e">⏱️</span><div><b>已經用了多久</b><small>專注時間一目了然</small></div></div></div><div class="tip">💡 私人筆記名稱，<b>記得關掉顯示</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>線上讀書會<br><span style="color:var(--pur)">互相督促</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📚</div><b>讀書群</b><small>大家一起拚</small></div><div class="card"><div class="e">✍️</div><b>寫作夥伴</b><small>互相打氣</small></div><div class="card"><div class="e">🤫</div><b>勿擾訊號</b><small>朋友知道你在忙</small></div><div class="card"><div class="e">🆓</div><b>免費</b><small>裝了就生效</small></div></div><div class="tip">✨ 看到朋友都在寫，<b>自己也會想打開</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>用 Discord 的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📚</div><b>線上讀書會</b><small>互相督促</small></div><div class="card"><div class="e">✍️</div><b>寫作社群</b><small>衝字數</small></div><div class="card"><div class="e">💻</div><b>開發者</b><small>展示工作中</small></div><div class="card"><div class="e">🎓</div><b>學生</b><small>考前衝刺</small></div></div>
+  <div class="tip">💡 專注計時看 <b>#73 Pomodoro</b>；<br>寫作衝刺看 <b>#134 Word Sprint</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">Discord 顯示狀態</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>電腦上打開 Discord 桌面版</p></div><div class="card"><div class="num">2</div><p>社群外掛搜尋 <b>Discord Rich Presence</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">3</div><p>設定要顯示的資訊 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 只支援<b>電腦版</b>，要開著 Discord 桌面程式；<br>私人筆記名稱記得設定不顯示</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">朋友一看<br>就知道你在努力 🎮</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Properties View（內建）<br>所有屬性一覽 🗂️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有用 Discord 嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
