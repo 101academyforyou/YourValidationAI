@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.hist{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:10px 0}
+.hist .hd{font-size:32px;color:var(--sub);padding:10px 28px;border-bottom:2px solid #f3f0fa}
+.hist .r{font-size:36px;color:var(--ink);padding:14px 28px}.hist .r.on{background:#f0eaff;color:var(--pur);font-weight:700}
+.tabs{display:flex;gap:8px;background:#ece8f6;border-radius:16px 16px 0 0;padding:10px 10px 0}
+.tabs span{flex:1;background:#d9d2ee;border-radius:12px 12px 0 0;padding:14px 10px;font-size:32px;color:var(--ink);text-align:center}
+.tabs span.on{background:#fff;font-weight:700;color:var(--pur)}
+.tabs i{font-style:normal;display:inline-block;background:var(--pur);color:#fff;border-radius:6px;font-size:24px;padding:0 8px;margin-right:8px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #275</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Pane Relief</span><br>分頁瀏覽紀錄<br><span class="hl">好管理</span> 🪟</h1>
+  <p style="margin-top:40px;font-size:44px">上一頁、下一頁<br>每個分頁各自記住</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">分頁開很多必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>分頁開一堆<br><span style="color:var(--pur)">點來點去迷路了</span> 😵</h2>
+  <div class="pain"><div class="card">🔙 按上一頁，不知道會跳到哪</div><div class="card">🗂️ 分頁太多，要一個個點找</div><div class="card">🔁 剛剛看過的筆記，想回去卻找不到</div></div>
+  <div class="tip">💡 Pane Relief 讓<b>每個分頁的瀏覽紀錄清清楚楚</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>右鍵上一頁<br><span style="color:var(--pur)">列出完整瀏覽紀錄</span></h2>
+  <div class="hist"><div class="hd">⬅️ 這個分頁的瀏覽紀錄</div><div class="r">📄 本週計畫</div><div class="r on">📄 會議紀錄 12/10（目前）</div><div class="r">📄 客戶 A 資料</div><div class="r">📄 報價單範本</div></div><div class="tip" style="margin-top:18px">✨ 想回到哪一篇，<b>直接點就跳過去</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最順手</span>
+  <h2>分頁加上編號<br><span style="color:var(--pur)">快捷鍵直接跳</span></h2>
+  <div class="tabs"><span class=""><i>1</i>日記</span><span class="on"><i>2</i>專案</span><span class=""><i>3</i>讀書</span><span class=""><i>4</i>靈感</span></div><div class="box" style="border-radius:0 0 20px 20px"><div class="tx">按 <b style="color:var(--pur)">Alt + 2</b> → 直接跳到第 2 個分頁</div></div><div class="tip" style="margin-top:18px">💡 分頁再多，<b>一個按鍵就到</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>分頁順序<br><span style="color:var(--pur)">用鍵盤調整</span></h2>
+  <div class="rows"><div class="card"><span class="e">↔️</span><div><b>左右移動分頁</b><small>重要的放前面</small></div></div><div class="card"><span class="e">🔙</span><div><b>每個分頁各自記紀錄</b><small>不會互相干擾</small></div></div><div class="card"><span class="e">⌨️</span><div><b>全部可設快捷鍵</b><small>手不離鍵盤</small></div></div></div><div class="tip">✨ 搭配<b>分割畫面</b>更好用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>分頁開很多的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">📚</div><b>查資料</b><small>跳來跳去不迷路</small></div><div class="card"><div class="e">✍️</div><b>寫論文</b><small>對照多篇筆記</small></div><div class="card"><div class="e">💼</div><b>多專案</b><small>分頁切換</small></div><div class="card"><div class="e">⌨️</div><b>鍵盤派</b><small>快捷鍵跳分頁</small></div></div>
+  <div class="tip">💡 最近使用順序切換看 <b>#60 Tab Switcher</b>；<br>分頁直排看 <b>#99 Vertical Tabs</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">分頁好管理</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Pane Relief</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>右鍵左上角的上一頁箭頭看紀錄</p></div><div class="card"><div class="num">3</div><p>設定快捷鍵，Alt + 數字跳分頁 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 部分功能新版 Obsidian 已<b>內建</b>，裝之前先試試內建的；<br>快捷鍵先確認沒衝突</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">分頁再多<br>也不會迷路 🪟</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Graph Analysis<br>找出相關的筆記 🔗</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你平常開幾個分頁</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
