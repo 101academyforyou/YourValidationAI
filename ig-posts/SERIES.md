@@ -313,7 +313,8 @@
 | #309 | Hotkeys for Templates | 範本也有快捷鍵 | ✅ 完成 |
 | #310 | Mousewheel Image Zoom | 滾輪調整圖片大小 | ✅ 完成 |
 | #311 | Note Composer（內建） | 合併、拆分筆記 | ✅ 完成 |
-| #312 | Daily Stats | 每天寫了幾字 | 待製作 |
+| #312 | Daily Stats | 每天寫了幾字 | ✅ 完成 |
+| #313 | Open In New Tab | 連結都在新分頁開 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
