@@ -290,7 +290,8 @@
 | #286 | Properties View（內建） | 所有屬性一覽 | ✅ 完成 |
 | #287 | Typst | 新一代排版語法 | ✅ 完成 |
 | #288 | Password Protection | 筆記庫加上密碼鎖 | ✅ 完成 |
-| #289 | Command Palette（內建） | 指令面板置頂常用指令 | 待製作 |
+| #289 | Command Palette（內建） | 指令面板置頂常用指令 | ✅ 完成 |
+| #290 | Page Preview（內建） | 滑過連結就預覽 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
