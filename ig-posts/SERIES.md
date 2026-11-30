@@ -323,7 +323,8 @@
 | #319 | Tag Page | 標籤自動產生索引頁 | ✅ 完成 |
 | #320 | Quick Switcher（內建） | 快速切換筆記 | ✅ 完成 |
 | #321 | Word Count（內建） | 狀態列字數統計 | ✅ 完成 |
-| #322 | Format Converter（內建） | 舊筆記格式一鍵轉換 | 待製作 |
+| #322 | Format Converter（內建） | 舊筆記格式一鍵轉換 | ✅ 完成 |
+| #323 | Google Tasks | Google 待辦同步 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
