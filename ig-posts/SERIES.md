@@ -427,7 +427,8 @@
 | #423 | Automatically reveal active file | 檔案總管自動定位 | ✅ 完成 |
 | #424 | Folders to Graph | 資料夾也畫進關聯圖 | ✅ 完成 |
 | #425 | Graph Banner | 筆記頂端顯示關聯圖 | ✅ 完成 |
-| #426 | Quick Tagger | 快速加標籤 | 待製作 |
+| #426 | Quick Tagger | 快速加標籤 | ✅ 完成 |
+| #427 | Show Whitespace | 顯示看不見的空白 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
