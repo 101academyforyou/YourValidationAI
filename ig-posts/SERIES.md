@@ -444,7 +444,8 @@
 | #440 | Copy Inline Code | 行內程式碼一鍵複製 | ✅ 完成 |
 | #441 | Nested tags graph | 巢狀標籤畫進關聯圖 | ✅ 完成 |
 | #442 | Reference Map | 文獻引用關係圖 | ✅ 完成 |
-| #443 | Draw in Canvas | 白板上手繪 | 待製作 |
+| #443 | Draw in Canvas | 白板上手繪 | ✅ 完成 |
+| #444 | Bulk Rename | 檔名批次改名 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
