@@ -396,7 +396,8 @@
 | #392 | 2Hop Links Plus | 兩層相關筆記卡片 | ✅ 完成 |
 | #393 | Featured Image | 第一張圖自動當封面 | ✅ 完成 |
 | #394 | Task Collector | 快捷鍵切換任務狀態 | ✅ 完成 |
-| #395 | Soundscapes | 專注背景音樂 | 待製作 |
+| #395 | Soundscapes | 專注背景音樂 | ✅ 完成 |
+| #396 | Theme Picker | 主題快速預覽切換 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
