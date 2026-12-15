@@ -400,7 +400,8 @@
 | #396 | Theme Picker | 主題快速預覽切換 | ✅ 完成 |
 | #397 | Second Window | 圖片、筆記開新視窗 | ✅ 完成 |
 | #398 | Rewarder | 完成任務抽獎勵 | ✅ 完成 |
-| #399 | MySnippets | 狀態列開關 CSS 片段 | 待製作 |
+| #399 | MySnippets | 狀態列開關 CSS 片段 | ✅ 完成 |
+| #400 | Cornell Marginalia | 康乃爾筆記側邊註記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
