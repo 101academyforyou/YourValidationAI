@@ -436,7 +436,8 @@
 | #432 | Rainbow-Colored Sidebar | 側邊欄彩虹色 | ✅ 完成 |
 | #433 | Jump-to-Date | 小月曆跳到日記 | ✅ 完成 |
 | #434 | Markdown table checkboxes | 表格裡打勾 | ✅ 完成 |
-| #435 | Natural Language Syntax Highlighting | 英文詞性上色 | 待製作 |
+| #435 | Natural Language Syntax Highlighting | 英文詞性上色 | ✅ 完成 |
+| #436 | Audio Player | 音檔播放器加書籤 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
