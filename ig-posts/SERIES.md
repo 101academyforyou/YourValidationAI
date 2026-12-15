@@ -389,7 +389,8 @@
 | #385 | Better Search Views | 搜尋結果變大綱 | ✅ 完成 |
 | #386 | TimeStamper | 一鍵插入時間戳記 | ✅ 完成 |
 | #387 | Open vault in VS Code | 一鍵用 VS Code 開金庫 | ✅ 完成 |
-| #388 | Persistent Graph | 關聯圖位置記起來 | 待製作 |
+| #388 | Persistent Graph | 關聯圖位置記起來 | ✅ 完成 |
+| #389 | Markwhen | 文字寫時間軸、甘特圖 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
