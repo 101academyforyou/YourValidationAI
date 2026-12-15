@@ -439,7 +439,8 @@
 | #435 | Natural Language Syntax Highlighting | 英文詞性上色 | ✅ 完成 |
 | #436 | Audio Player | 音檔播放器加書籤 | ✅ 完成 |
 | #437 | Scribe | 錄音轉文字加摘要 | ✅ 完成 |
-| #438 | HelpMate | 側邊欄看外掛說明 | 待製作 |
+| #438 | HelpMate | 側邊欄看外掛說明 | ✅ 完成 |
+| #439 | Advanced Exclude | 排除檔案更好設定 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
