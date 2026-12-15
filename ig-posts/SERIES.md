@@ -426,7 +426,8 @@
 | #422 | PanGu | 中英文之間自動加空格 | ✅ 完成 |
 | #423 | Automatically reveal active file | 檔案總管自動定位 | ✅ 完成 |
 | #424 | Folders to Graph | 資料夾也畫進關聯圖 | ✅ 完成 |
-| #425 | Graph Banner | 筆記頂端顯示關聯圖 | 待製作 |
+| #425 | Graph Banner | 筆記頂端顯示關聯圖 | ✅ 完成 |
+| #426 | Quick Tagger | 快速加標籤 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
