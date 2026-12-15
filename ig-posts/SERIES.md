@@ -459,7 +459,8 @@
 | #455 | Key Promoter | 提醒你該用的快捷鍵 | ✅ 完成 |
 | #456 | Things3 Sync | Things 3 待辦同步 | ✅ 完成 |
 | #457 | Add links to current note | 反向加連結 | ✅ 完成 |
-| #458 | Sync Graph Settings | 關聯圖顏色同步 | 待製作 |
+| #458 | Sync Graph Settings | 關聯圖顏色同步 | ✅ 完成 |
+| #459 | Custom File Extensions | 自訂副檔名開啟方式 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
