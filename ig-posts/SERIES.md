@@ -382,7 +382,8 @@
 | #378 | Recipe View | 食譜變成料理卡片 | ✅ 完成 |
 | #379 | Completed Task Display | 一鍵隱藏已完成任務 | ✅ 完成 |
 | #380 | StoryLine | 小說規劃軟木板 | ✅ 完成 |
-| #381 | Floating Search | 浮動搜尋視窗 | 待製作 |
+| #381 | Floating Search | 浮動搜尋視窗 | ✅ 完成 |
+| #382 | Better File Link | 連結到電腦裡的檔案 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
