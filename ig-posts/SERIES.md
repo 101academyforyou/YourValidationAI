@@ -384,7 +384,8 @@
 | #380 | StoryLine | 小說規劃軟木板 | ✅ 完成 |
 | #381 | Floating Search | 浮動搜尋視窗 | ✅ 完成 |
 | #382 | Better File Link | 連結到電腦裡的檔案 | ✅ 完成 |
-| #383 | Markdown Export | 筆記連圖片打包匯出 | 待製作 |
+| #383 | Markdown Export | 筆記連圖片打包匯出 | ✅ 完成 |
+| #384 | HiNote | 螢光筆段落加評論 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
