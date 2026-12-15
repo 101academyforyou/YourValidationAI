@@ -419,7 +419,8 @@
 | #415 | Hide Sidebars on Window Resize | 視窗變窄自動收側邊欄 | ✅ 完成 |
 | #416 | Toggl Track | Toggl 計時同步 | ✅ 完成 |
 | #417 | Pixel Perfect Image | 圖片原尺寸顯示 | ✅ 完成 |
-| #418 | Daily Named Folder | 每天一個日記資料夾 | 待製作 |
+| #418 | Daily Named Folder | 每天一個日記資料夾 | ✅ 完成 |
+| #419 | Influx | 反向連結附上前後文 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

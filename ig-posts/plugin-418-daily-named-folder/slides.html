@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.tree3{background:#fff;border-radius:18px;border:3px solid var(--pur2);padding:18px 26px;font-family:'JetBrains Mono','Noto Sans TC',monospace;font-size:31px !important;line-height:1.75;color:var(--ink)}
+.tree3 .d{color:var(--pur);font-weight:700}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #418</span>
+  <h1 style="margin-top:60px"><span style="color:var(--pur);font-size:66px">Daily Named Folder</span><br>每天一個<br><span class="hl">日記資料夾</span> 🗃️</h1>
+  <p style="margin-top:40px;font-size:44px">日記和當天的照片、附件<br>收在同一個資料夾</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">日記附件多必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>日記的照片、附件<br><span style="color:var(--pur)">全混在一起</span> 😵</h2>
+  <div class="pain"><div class="card">🖼️ 每天的照片都丟進同一個附件資料夾</div><div class="card">🔍 想找某天的檔案，翻半天</div><div class="card">📛 檔名只有日期，看不出那天做了什麼</div></div>
+  <div class="tip">💡 Daily Named Folder <b>每天的日記有自己的資料夾</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>建立今天的日記<br><span style="color:var(--pur)">連資料夾一起建</span></h2>
+  <div class="tree3"><span class="d">📁 日記/</span><br>├ <span class="d">📁 20261214_看展覽/</span><br>│　├ 📄 20261214_看展覽.md<br>│　└ 🖼️ 展覽海報.jpg<br>└ <span class="d">📁 20261215_實驗紀錄/</span><br>　　├ 📄 20261215_實驗紀錄.md<br>　　└ 🖼️ 結果圖.png</div><div class="tip" style="margin-top:18px">✨ 檔名加一句<b>當天的摘要</b>，一看就懂</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>前一天、後一天<br><span style="color:var(--pur)">直接跳</span></h2>
+  <div class="rows"><div class="card"><span class="e">⬅️</span><div><b>前一篇日記</b><small>跳過沒寫的日子</small></div></div><div class="card"><span class="e">➡️</span><div><b>後一篇日記</b><small>找最近的那篇</small></div></div><div class="card"><span class="e">☀️</span><div><b>今天的日記</b><small>有就打開，沒有就建立</small></div></div></div><div class="tip">💡 左側欄有按鈕，<b>一鍵到今天</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>範本、格式<br><span style="color:var(--pur)">都能設</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📄</div><b>日記範本</b><small>自動套用</small></div><div class="card"><div class="e">🗓️</div><b>日期格式</b><small>YYYYMMDD 等</small></div><div class="card"><div class="e">💬</div><b>摘要提示</b><small>建立時問一句</small></div><div class="card"><div class="e">✏️</div><b>改名</b><small>資料夾和筆記一起</small></div></div><div class="tip">✨ 原作者拿來當<b>實驗室日誌</b>，放實驗照片</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🔬</div><b>實驗日誌</b><small>照片、數據</small></div><div class="card"><div class="e">📸</div><b>生活紀錄</b><small>當天照片</small></div><div class="card"><div class="e">🧳</div><b>旅行</b><small>每天一包</small></div><div class="card"><div class="e">🏗️</div><b>工地日誌</b><small>現場照片</small></div></div>
+  <div class="tip">💡 內建每日筆記看 <b>#297 Daily Notes</b>；<br>多本日記看 <b>#359 Journals</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">每天一個資料夾</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Daily Named Folder</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>設定日記位置、日期格式、範本</p></div><div class="card"><div class="num">3</div><p>執行「Open Today's daily folder note」🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 和 <b>Calendar 等依賴每日筆記的外掛</b>可能不相容；<br>不需要摘要的話，內建每日筆記就夠用</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">每天的東西<br>收在同一包 🗃️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Influx<br>反向連結附上前後文 🌊</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的日記會放照片嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
