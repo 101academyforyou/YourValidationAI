@@ -450,7 +450,8 @@
 | #446 | Dangling links | 找出還沒建立的連結 | ✅ 完成 |
 | #447 | Settings profiles | 設定檔多金庫共用 | ✅ 完成 |
 | #448 | PDF break page | 匯出 PDF 手動分頁 | ✅ 完成 |
-| #449 | Canvas2Document | 白板轉成長文件 | 待製作 |
+| #449 | Canvas2Document | 白板轉成長文件 | ✅ 完成 |
+| #450 | Confluence Integration | 筆記發布到 Confluence | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
