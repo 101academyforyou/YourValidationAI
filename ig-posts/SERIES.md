@@ -456,7 +456,8 @@
 | #452 | SupSub | 上標下標一鍵加 | ✅ 完成 |
 | #453 | Apply Patterns | 一套規則批次取代文字 | ✅ 完成 |
 | #454 | AutoMOC | 自動補上相關連結 | ✅ 完成 |
-| #455 | Key Promoter | 提醒你該用的快捷鍵 | 待製作 |
+| #455 | Key Promoter | 提醒你該用的快捷鍵 | ✅ 完成 |
+| #456 | Things3 Sync | Things 3 待辦同步 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
