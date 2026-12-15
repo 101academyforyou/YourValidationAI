@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.gr2{display:flex;align-items:center;gap:14px;margin:10px 0}.gr2 .gl{width:180px;font-size:30px;color:var(--ink);font-weight:700}
+.gr2 .gb2{position:relative;flex:1;height:42px;background:#f3f0fa;border-radius:10px}.gr2 .gb2 i{position:absolute;top:0;bottom:0;border-radius:10px}
+.mo{display:flex;margin-left:194px;font-size:24px;color:var(--sub)}.mo span{flex:1}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #389</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Markwhen</span><br>文字寫<br><span class="hl">時間軸、甘特圖</span> 🗓️</h1>
+  <p style="margin-top:40px;font-size:44px">一行一個事件<br>自動畫成時間軸</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">排專案時程必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>專案時程<br><span style="color:var(--pur)">畫甘特圖好麻煩</span> 😵</h2>
+  <div class="pain"><div class="card">📊 用 Excel 畫甘特圖，調一格要半天</div><div class="card">🔁 日期改了，整張圖要重畫</div><div class="card">📝 時程跟筆記分開，找不到</div></div>
+  <div class="tip">💡 Markwhen <b>用文字寫時程，自動畫成時間軸</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>一行一個事件<br><span style="color:var(--pur)">寫日期和名稱</span></h2>
+  <div class="code" style="font-size:32px !important">2027-01/2027-02: 需求訪談
+2027-02/2027-04: 設計
+2027-04/2027-06: 開發
+2027-06: 上線 🎉</div><div class="arrow">↓</div><div class="mo"><span>1月</span><span>2月</span><span>3月</span><span>4月</span><span>5月</span><span>6月</span></div><div class="gr2"><span class="gl">需求訪談</span><span class="gb2"><i style="left:0%;width:30%;background:#1c7ed6"></i></span></div><div class="gr2"><span class="gl">設計</span><span class="gb2"><i style="left:17%;width:50%;background:#f59f00"></i></span></div><div class="gr2"><span class="gl">開發</span><span class="gb2"><i style="left:50%;width:50%;background:#2f9e44"></i></span></div><div class="gr2"><span class="gl">上線</span><span class="gb2"><i style="left:88%;width:8%;background:#e03131"></i></span></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>改文字<br><span style="color:var(--pur)">圖就跟著變</span></h2>
+  <div class="rows"><div class="card"><span class="e">✏️</span><div><b>日期延後？改一行字</b><small>不用重畫</small></div></div><div class="card"><span class="e">🗂️</span><div><b>分組、標籤</b><small>依團隊、階段分</small></div></div><div class="card"><span class="e">📝</span><div><b>就是純文字</b><small>跟筆記放一起</small></div></div></div><div class="tip">💡 語法很像寫清單，<b>不用學程式</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>一份資料<br><span style="color:var(--pur)">多種檢視</span></h2>
+  <div class="grid2"><div class="card"><div class="e">⏳</div><b>時間軸</b><small>事件先後</small></div><div class="card"><div class="e">📊</div><b>甘特圖</b><small>專案時程</small></div><div class="card"><div class="e">🗓️</div><b>行事曆</b><small>月曆檢視</small></div><div class="card"><div class="e">🧾</div><b>文字</b><small>原始檔案</small></div></div><div class="tip">✨ 檢視種類<b>以外掛版本為準</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>排時程的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">💼</div><b>專案</b><small>時程規劃</small></div><div class="card"><div class="e">🎓</div><b>論文</b><small>進度安排</small></div><div class="card"><div class="e">🧳</div><b>旅行</b><small>行程規劃</small></div><div class="card"><div class="e">📚</div><b>歷史</b><small>事件年表</small></div></div>
+  <div class="tip">💡 筆記裡的時間軸看 <b>#114 Timeline</b>；<br>文字畫圖表看 <b>#349 Kroki</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">寫時間軸</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Markwhen</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>建立 Markwhen 檔案</p></div><div class="card"><div class="num">3</div><p>一行一個事件，切到時間軸檢視 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 外掛版本還在<b>早期（0.0.x）</b>，功能可能變動；<br>語法詳見 Markwhen 官方文件</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">時程用寫的<br>圖自動畫 🗓️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Creases<br>摺疊狀態存進筆記 📂</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你會排專案時程嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
