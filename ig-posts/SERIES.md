@@ -440,7 +440,8 @@
 | #436 | Audio Player | 音檔播放器加書籤 | ✅ 完成 |
 | #437 | Scribe | 錄音轉文字加摘要 | ✅ 完成 |
 | #438 | HelpMate | 側邊欄看外掛說明 | ✅ 完成 |
-| #439 | Advanced Exclude | 排除檔案更好設定 | 待製作 |
+| #439 | Advanced Exclude | 排除檔案更好設定 | ✅ 完成 |
+| #440 | Copy Inline Code | 行內程式碼一鍵複製 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
