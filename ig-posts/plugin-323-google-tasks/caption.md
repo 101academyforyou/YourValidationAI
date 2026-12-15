@@ -6,10 +6,10 @@ Gmail 標的待辦筆記裡看不到、行事曆旁邊的任務又是另一個�
 Google Tasks 外掛讓 Google 待辦出現在 Obsidian：
 ⭐ 登入 Google，待辦清單同步到側邊欄，能看能勾
 ➕ 筆記裡直接新增 Google 待辦，手機也會出現
-📅 到期日在 Google 行事曆看得到
+🗓️ 到期日在 Google 行事曆看得到
 📔 嵌進日記，今天的 Google 待辦自動列出
 
-💡 適合：📧 Gmail 待辦、📅 行事曆到期提醒、📔 每日日記、📱 Android 手機提醒
+💡 適合：📧 Gmail 待辦、🗓️ 行事曆到期提醒、📔 每日日記、📱 Android 手機提醒
 微軟待辦看 #274 Microsoft To Do；Google 行事曆看 #176 Google Calendar
 
 📥 安裝：設定 → 社群外掛 → 瀏覽 → 搜尋 Google Tasks → 安裝 → 啟用

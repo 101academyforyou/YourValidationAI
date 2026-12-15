@@ -9,7 +9,7 @@ Google Calendar 外掛把行程帶進 Obsidian：
 ➕ 在 Obsidian 直接新增行程，手機上的 Google 日曆也同步出現
 💼 從行程建立會議筆記，時間、標題自動帶入
 
-💡 適合：📔 每日日記、💼 會議筆記、📅 週回顧、🎓 課表
+💡 適合：📔 每日日記、💼 會議筆記、🗓️ 週回顧、🎓 課表
 用 Obsidian 自己排行程看 #74 Full Calendar；直接開日曆網頁看 #175 Custom Frames
 
 📥 安裝：設定 → 社群外掛 → 瀏覽 → 搜尋 Google Calendar → 安裝 → 啟用
