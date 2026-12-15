@@ -431,7 +431,8 @@
 | #427 | Show Whitespace | 顯示看不見的空白 | ✅ 完成 |
 | #428 | Chat View | 筆記裡做對話框 | ✅ 完成 |
 | #429 | Canvas Presentation | 白板變簡報 | ✅ 完成 |
-| #430 | File Diff | 兩個檔案找不同 | 待製作 |
+| #430 | File Diff | 兩個檔案找不同 | ✅ 完成 |
+| #431 | Journey | 兩篇筆記之間的路 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
