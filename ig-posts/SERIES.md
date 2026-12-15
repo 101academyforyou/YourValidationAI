@@ -409,7 +409,8 @@
 | #405 | Hearth | 自訂首頁控制台 | ✅ 完成 |
 | #406 | Dynamic Views | Bases 變成卡片牆 | ✅ 完成 |
 | #407 | Imagine | 圖片管理一站搞定 | ✅ 完成 |
-| #408 | Smart Context | 筆記一鍵複製給 AI | 待製作 |
+| #408 | Smart Context | 筆記一鍵複製給 AI | ✅ 完成 |
+| #409 | Show Current File Path | 狀態列顯示檔案路徑 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
