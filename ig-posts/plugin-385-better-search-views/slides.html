@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.sr2{background:#fff;border-radius:16px;border:3px solid var(--pur2);padding:16px 20px;margin:8px 0}
+.sr2 .fn2{font-size:36px;font-weight:700;color:var(--ink)}.sr2 .bc{font-size:30px !important;color:var(--pur);margin:6px 0}
+.sr2 .ln2{font-size:34px !important;color:#555}.sr2 mark{background:#ffec99}.sr2 .sub2{font-size:31px !important;color:#666;padding-left:26px;margin-top:4px}
+.lb7{font-size:30px;font-weight:700;color:var(--sub);margin:10px 0 4px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #385</span>
+  <h1 style="margin-top:60px"><span style="color:var(--pur);font-size:66px">Better Search Views</span><br>搜尋結果<br><span class="hl">變大綱</span> 🌲</h1>
+  <p style="margin-top:40px;font-size:44px">每個結果都看得到<br>它在哪個標題底下</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">常搜尋必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>搜尋結果<br><span style="color:var(--pur)">只有一行看不懂</span> 🤔</h2>
+  <div class="pain"><div class="card">🔍 找到「預算」，不知道是哪個段落</div><div class="card">📋 清單裡的結果，看不到下面的子項目</div><div class="card">🔗 反向連結也一樣，缺前後文</div></div>
+  <div class="tip">💡 Better Search Views <b>讓搜尋結果像大綱一樣有脈絡</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>每個結果<br><span style="color:var(--pur)">附上標題路徑</span></h2>
+  <div class="lb7">原本</div><div class="sr2"><div class="fn2">📄 週會紀錄</div><div class="ln2">- 確認<mark>預算</mark></div></div><div class="lb7">裝了之後</div><div class="sr2"><div class="fn2">📄 週會紀錄</div><div class="bc">12/10 週會 › 官網改版 › 待辦</div><div class="ln2">- 確認<mark>預算</mark></div><div class="sub2">- 問財務部上限<br>- 週五前回覆</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>一眼看懂<br><span style="color:var(--pur)">前後文</span></h2>
+  <div class="rows"><div class="card"><span class="e">🧭</span><div><b>標題、清單的路徑</b><small>知道在哪一段</small></div></div><div class="card"><span class="e">↘️</span><div><b>清單的子項目</b><small>一起顯示</small></div></div><div class="card"><span class="e">📑</span><div><b>標題下的第一段</b><small>符合的是標題時</small></div></div></div><div class="tip">💡 結果裡的 Markdown <b>直接顯示成格式</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>不只搜尋<br><span style="color:var(--pur)">這些也變好看</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🔍</div><b>全域搜尋</b><small>側邊欄</small></div><div class="card"><div class="e">🔗</div><b>反向連結</b><small>側邊、筆記底部</small></div><div class="card"><div class="e">🧾</div><b>嵌入查詢</b><small>query 區塊</small></div><div class="card"><div class="e">🍞</div><b>點路徑</b><small>直接跳過去</small></div></div><div class="tip">✨ 按住 <b>Ctrl</b> 滑過去，跳出預覽</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🔍</div><b>常搜尋</b><small>看懂結果</small></div><div class="card"><div class="e">🗒️</div><b>大綱派</b><small>清單筆記</small></div><div class="card"><div class="e">🗓️</div><b>日記派</b><small>找某天紀錄</small></div><div class="card"><div class="e">🔗</div><b>重連結</b><small>反向連結</small></div></div>
+  <div class="tip">💡 內建搜尋看 <b>#268 Search</b>；<br>反向連結看 <b>#266 Backlinks</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">搜尋結果變大綱</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Better Search Views</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p><b>重新啟動 Obsidian</b></p></div><div class="card"><div class="num">3</div><p>照常搜尋，結果多了路徑 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 安裝、更新、停用後都要<b>重新啟動</b>；<br>它改動內建功能，Obsidian 更新後可能暫時失效</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">搜尋結果<br>有頭有尾 🌲</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">TimeStamper<br>一鍵插入時間戳記 🕒</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常用搜尋嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
