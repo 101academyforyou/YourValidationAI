@@ -453,7 +453,8 @@
 | #449 | Canvas2Document | 白板轉成長文件 | ✅ 完成 |
 | #450 | Confluence Integration | 筆記發布到 Confluence | ✅ 完成 |
 | #451 | Wordy | 英文同義詞、押韻 | ✅ 完成 |
-| #452 | SupSub | 上標下標一鍵加 | 待製作 |
+| #452 | SupSub | 上標下標一鍵加 | ✅ 完成 |
+| #453 | Apply Patterns | 一套規則批次取代文字 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
