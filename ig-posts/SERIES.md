@@ -403,7 +403,8 @@
 | #399 | MySnippets | 狀態列開關 CSS 片段 | ✅ 完成 |
 | #400 | Cornell Marginalia | 康乃爾筆記側邊註記 | ✅ 完成 |
 | #401 | Continuous Mode | 分頁連成一長頁 | ✅ 完成 |
-| #402 | Claudian | Claude Code 搬進筆記 | 待製作 |
+| #402 | Claudian | Claude Code 搬進筆記 | ✅ 完成 |
+| #403 | File Explorer++ | 檔案總管釘選、隱藏 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
