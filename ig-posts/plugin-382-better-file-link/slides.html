@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.fl3{display:flex;align-items:center;gap:18px;background:#fff;border-radius:14px;border:2px solid var(--pur2);padding:14px 20px;margin:10px 0}
+.fl3 .e{font-size:48px}.fl3 b{display:block;font-size:34px !important;color:var(--pur);text-decoration:underline}.fl3 small{font-size:26px !important;color:var(--sub)}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #382</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Better File Link</span><br>連結到<br><span class="hl">電腦裡的檔案</span> 🔗</h1>
+  <p style="margin-top:40px;font-size:44px">Word、Excel、影片放原地<br>筆記裡點一下就開</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">檔案很多必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>金庫外的檔案<br><span style="color:var(--pur)">筆記裡連不過去</span> 🤔</h2>
+  <div class="pain"><div class="card">📁 合約、報價單放在電腦的資料夾</div><div class="card">🧲 拖進金庫會複製一份，越來越肥</div><div class="card">🔍 每次都要打開檔案總管找</div></div>
+  <div class="tip">💡 Better File Link <b>在筆記裡加上電腦檔案的連結</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>直接選檔案<br><span style="color:var(--pur)">自動插入連結</span></h2>
+  <div class="box"><div class="lb">📄 客戶 A 專案</div><div class="tx">相關檔案：</div></div><div class="fl3"><span class="e">📝</span><div><b>報價單.docx</b><small>文件 / 客戶A</small></div></div><div class="fl3"><span class="e">📊</span><div><b>預算表.xlsx</b><small>文件 / 客戶A</small></div></div><div class="fl3"><span class="e">🎬</span><div><b>簡報錄影.mp4</b><small>影片 / 2026</small></div></div><div class="tip" style="margin-top:12px">✨ 檔案<b>留在原本位置</b>，不會複製進金庫</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>點連結<br><span style="color:var(--pur)">開檔案或資料夾</span></h2>
+  <div class="rows"><div class="card"><span class="e">🖱️</span><div><b>在 Obsidian 裡選檔案</b><small>不用拖拉</small></div></div><div class="card"><span class="e">📂</span><div><b>開檔案或開所在資料夾</b><small>設定裡可選</small></div></div><div class="card"><span class="e">🔢</span><div><b>一次選多個</b><small>可加前綴符號排好</small></div></div></div><div class="tip">💡 用原本的軟體開，<b>Word 就用 Word 開</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>嵌入預覽<br><span style="color:var(--pur)">檢查壞連結</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🖼️</div><b>圖片、PDF</b><small>可以嵌入看</small></div><div class="card"><div class="e">🎵</div><b>音訊、影片</b><small>直接播放</small></div><div class="card"><div class="e">🩺</div><b>檢查壞連結</b><small>檔案搬走了會提醒</small></div><div class="card"><div class="e">👁️</div><b>副檔名</b><small>可顯示或隱藏</small></div></div><div class="tip">✨ 指令「<b>Check for broken file links</b>」</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>檔案很多的人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">💼</div><b>專案</b><small>合約、報價</small></div><div class="card"><div class="e">🎬</div><b>影音</b><small>大檔不進金庫</small></div><div class="card"><div class="e">🎓</div><b>學生</b><small>作業檔案</small></div><div class="card"><div class="e">🏠</div><b>家庭</b><small>保單、收據</small></div></div>
+  <div class="tip">💡 附件整理看 <b>#163 Attachment Management</b>；<br>程式檔案看 <b>#228 Code Files</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">連結電腦檔案</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Better File Link</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>指令面板「Add file link」</p></div><div class="card"><div class="num">3</div><p>選檔案，按 Add file link 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 連結指向<b>這台電腦的路徑</b>，換電腦或手機可能打不開；<br>檔案搬家要重新連結</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">檔案放原地<br>筆記一點就開 🔗</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Markdown Export<br>筆記連圖片打包匯出 📦</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你的檔案放哪</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

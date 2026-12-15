@@ -383,7 +383,8 @@
 | #379 | Completed Task Display | 一鍵隱藏已完成任務 | ✅ 完成 |
 | #380 | StoryLine | 小說規劃軟木板 | ✅ 完成 |
 | #381 | Floating Search | 浮動搜尋視窗 | ✅ 完成 |
-| #382 | Better File Link | 連結到電腦裡的檔案 | 待製作 |
+| #382 | Better File Link | 連結到電腦裡的檔案 | ✅ 完成 |
+| #383 | Markdown Export | 筆記連圖片打包匯出 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
