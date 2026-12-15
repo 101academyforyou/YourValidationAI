@@ -413,7 +413,8 @@
 | #409 | Show Current File Path | 狀態列顯示檔案路徑 | ✅ 完成 |
 | #410 | Link Exploder | 筆記連結攤成白板 | ✅ 完成 |
 | #411 | Jump to link | 鍵盤跳到任何連結 | ✅ 完成 |
-| #412 | Widgets | 筆記裡放時鐘倒數 | 待製作 |
+| #412 | Widgets | 筆記裡放時鐘倒數 | ✅ 完成 |
+| #413 | Background Image | 自訂背景圖片 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
