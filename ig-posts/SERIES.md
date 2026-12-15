@@ -397,7 +397,8 @@
 | #393 | Featured Image | 第一張圖自動當封面 | ✅ 完成 |
 | #394 | Task Collector | 快捷鍵切換任務狀態 | ✅ 完成 |
 | #395 | Soundscapes | 專注背景音樂 | ✅ 完成 |
-| #396 | Theme Picker | 主題快速預覽切換 | 待製作 |
+| #396 | Theme Picker | 主題快速預覽切換 | ✅ 完成 |
+| #397 | Second Window | 圖片、筆記開新視窗 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
