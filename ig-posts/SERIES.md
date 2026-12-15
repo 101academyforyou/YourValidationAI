@@ -434,7 +434,8 @@
 | #430 | File Diff | 兩個檔案找不同 | ✅ 完成 |
 | #431 | Journey | 兩篇筆記之間的路 | ✅ 完成 |
 | #432 | Rainbow-Colored Sidebar | 側邊欄彩虹色 | ✅ 完成 |
-| #433 | Jump-to-Date | 小月曆跳到日記 | 待製作 |
+| #433 | Jump-to-Date | 小月曆跳到日記 | ✅ 完成 |
+| #434 | Markdown table checkboxes | 表格裡打勾 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
