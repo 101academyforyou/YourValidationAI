@@ -447,7 +447,8 @@
 | #443 | Draw in Canvas | 白板上手繪 | ✅ 完成 |
 | #444 | Bulk Rename | 檔名批次改名 | ✅ 完成 |
 | #445 | Leader Hotkeys | 連續按鍵快捷鍵 | ✅ 完成 |
-| #446 | Dangling links | 找出還沒建立的連結 | 待製作 |
+| #446 | Dangling links | 找出還沒建立的連結 | ✅ 完成 |
+| #447 | Settings profiles | 設定檔多金庫共用 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
