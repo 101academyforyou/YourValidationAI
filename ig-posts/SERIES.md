@@ -387,7 +387,8 @@
 | #383 | Markdown Export | 筆記連圖片打包匯出 | ✅ 完成 |
 | #384 | HiNote | 螢光筆段落加評論 | ✅ 完成 |
 | #385 | Better Search Views | 搜尋結果變大綱 | ✅ 完成 |
-| #386 | TimeStamper | 一鍵插入時間戳記 | 待製作 |
+| #386 | TimeStamper | 一鍵插入時間戳記 | ✅ 完成 |
+| #387 | Open vault in VS Code | 一鍵用 VS Code 開金庫 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
