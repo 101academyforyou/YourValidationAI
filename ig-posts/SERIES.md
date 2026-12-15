@@ -429,7 +429,8 @@
 | #425 | Graph Banner | 筆記頂端顯示關聯圖 | ✅ 完成 |
 | #426 | Quick Tagger | 快速加標籤 | ✅ 完成 |
 | #427 | Show Whitespace | 顯示看不見的空白 | ✅ 完成 |
-| #428 | Chat View | 筆記裡做對話框 | 待製作 |
+| #428 | Chat View | 筆記裡做對話框 | ✅ 完成 |
+| #429 | Canvas Presentation | 白板變簡報 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
