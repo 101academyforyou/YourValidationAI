@@ -442,7 +442,8 @@
 | #438 | HelpMate | 側邊欄看外掛說明 | ✅ 完成 |
 | #439 | Advanced Exclude | 排除檔案更好設定 | ✅ 完成 |
 | #440 | Copy Inline Code | 行內程式碼一鍵複製 | ✅ 完成 |
-| #441 | Nested tags graph | 巢狀標籤畫進關聯圖 | 待製作 |
+| #441 | Nested tags graph | 巢狀標籤畫進關聯圖 | ✅ 完成 |
+| #442 | Reference Map | 文獻引用關係圖 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
