@@ -401,7 +401,8 @@
 | #397 | Second Window | 圖片、筆記開新視窗 | ✅ 完成 |
 | #398 | Rewarder | 完成任務抽獎勵 | ✅ 完成 |
 | #399 | MySnippets | 狀態列開關 CSS 片段 | ✅ 完成 |
-| #400 | Cornell Marginalia | 康乃爾筆記側邊註記 | 待製作 |
+| #400 | Cornell Marginalia | 康乃爾筆記側邊註記 | ✅ 完成 |
+| #401 | Continuous Mode | 分頁連成一長頁 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
