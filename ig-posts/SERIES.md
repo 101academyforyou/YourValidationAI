@@ -394,7 +394,8 @@
 | #390 | Creases | 摺疊狀態存進筆記 | ✅ 完成 |
 | #391 | Fullscreen Mode | 單篇筆記全螢幕 | ✅ 完成 |
 | #392 | 2Hop Links Plus | 兩層相關筆記卡片 | ✅ 完成 |
-| #393 | Featured Image | 第一張圖自動當封面 | 待製作 |
+| #393 | Featured Image | 第一張圖自動當封面 | ✅ 完成 |
+| #394 | Task Collector | 快捷鍵切換任務狀態 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
