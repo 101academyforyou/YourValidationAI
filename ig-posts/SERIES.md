@@ -438,7 +438,8 @@
 | #434 | Markdown table checkboxes | 表格裡打勾 | ✅ 完成 |
 | #435 | Natural Language Syntax Highlighting | 英文詞性上色 | ✅ 完成 |
 | #436 | Audio Player | 音檔播放器加書籤 | ✅ 完成 |
-| #437 | Scribe | 錄音轉文字加摘要 | 待製作 |
+| #437 | Scribe | 錄音轉文字加摘要 | ✅ 完成 |
+| #438 | HelpMate | 側邊欄看外掛說明 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 

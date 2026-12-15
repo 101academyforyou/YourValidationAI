@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.sc2{background:#fff;border-radius:20px;border:3px solid var(--pur2);padding:20px 24px}
+.sc2 h5{margin:0 0 8px;font-size:36px;color:var(--pur)}.sc2 p{margin:0 0 14px;font-size:35px !important;color:var(--ink);line-height:1.5}
+.rec{display:flex;align-items:center;gap:16px;justify-content:center;background:#ffe3e3;border-radius:40px;padding:14px;font-size:34px;color:#c92a2a;font-weight:700;margin-bottom:14px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #437</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Scribe</span><br>錄音轉文字<br><span class="hl">加摘要</span> 🎙️</h1>
+  <p style="margin-top:40px;font-size:44px">說完話<br>逐字稿、摘要、重點一起出來</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">愛用說的必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>邊走邊想到點子<br><span style="color:var(--pur)">打字來不及</span> 😮‍💨</h2>
+  <div class="pain"><div class="card">🚶 走路、開車時想到的事，記不下來</div><div class="card">🎙️ 錄了音，卻懶得回去聽</div><div class="card">📝 逐字稿太長，還要自己整理重點</div></div>
+  <div class="tip">💡 Scribe <b>錄音自動轉文字，再整理成摘要</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>按錄音<br><span style="color:var(--pur)">說完自動整理</span></h2>
+  <div class="rec">● 錄音中 03:12</div><div class="sc2"><h5>📝 摘要</h5><p>週末想帶家人去海邊，要先查天氣和停車場。</p><h5>✅ 待辦</h5><p>☐ 查週六天氣　☐ 訂午餐餐廳</p><h5>📜 逐字稿</h5><p style="color:var(--sub)">嗯……這週末我在想說……</p></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>錄音中<br><span style="color:var(--pur)">還能問問題</span></h2>
+  <div class="rows"><div class="card"><span class="e">🗣️</span><div><b>說「Hey Scribe」</b><small>接著問問題</small></div></div><div class="card"><span class="e">💡</span><div><b>答案自動補進筆記</b><small>忘了的名詞也能查</small></div></div><div class="card"><span class="e">⏸️</span><div><b>可以暫停、繼續</b><small>不會中斷</small></div></div></div><div class="tip">💡 也能處理<b>之前錄好的音檔</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>摘要格式<br><span style="color:var(--pur)">自己決定</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📄</div><b>自訂範本</b><small>寫自己的提示詞</small></div><div class="card"><div class="e">🔀</div><b>Mermaid 圖</b><small>想法畫成圖</small></div><div class="card"><div class="e">🌍</div><b>多國語言</b><small>選語言錄音</small></div><div class="card"><div class="e">📱</div><b>手機也能用</b><small>隨時錄</small></div></div><div class="tip">✨ 轉錄、摘要用 <b>OpenAI 等 AI 服務</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🚶</div><b>通勤</b><small>邊走邊記</small></div><div class="card"><div class="e">💡</div><b>發想</b><small>點子不漏</small></div><div class="card"><div class="e">👥</div><b>會議</b><small>自動摘要</small></div><div class="card"><div class="e">📔</div><b>語音日記</b><small>說完就整理</small></div></div>
+  <div class="tip">💡 只要轉文字看 <b>#146 Whisper</b>；<br>內建錄音看 <b>#295 Audio Recorder</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">開始語音筆記</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>申請 <b>OpenAI API 金鑰</b>，填進設定</p></div><div class="card"><div class="num">2</div><p>允許 Obsidian 使用麥克風</p></div><div class="card"><div class="num">3</div><p>點左側欄按鈕開始錄音 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 錄音會<b>傳給 AI 服務</b>轉錄，依用量付費；<br>私密內容可在設定關掉 AI 轉錄</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">用說的<br>筆記自己整理好 🎙️</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">HelpMate<br>側邊欄看外掛說明 🆘</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你習慣用說的嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
