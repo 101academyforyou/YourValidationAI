@@ -388,7 +388,8 @@
 | #384 | HiNote | 螢光筆段落加評論 | ✅ 完成 |
 | #385 | Better Search Views | 搜尋結果變大綱 | ✅ 完成 |
 | #386 | TimeStamper | 一鍵插入時間戳記 | ✅ 完成 |
-| #387 | Open vault in VS Code | 一鍵用 VS Code 開金庫 | 待製作 |
+| #387 | Open vault in VS Code | 一鍵用 VS Code 開金庫 | ✅ 完成 |
+| #388 | Persistent Graph | 關聯圖位置記起來 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
