@@ -422,7 +422,8 @@
 | #418 | Daily Named Folder | 每天一個日記資料夾 | ✅ 完成 |
 | #419 | Influx | 反向連結附上前後文 | ✅ 完成 |
 | #420 | Optimize Canvas Connections | 白板連線自動整理 | ✅ 完成 |
-| #421 | OneDrive Sync | 金庫同步到 OneDrive | 待製作 |
+| #421 | OneDrive Sync | 金庫同步到 OneDrive | ✅ 完成 |
+| #422 | PanGu | 中英文之間自動加空格 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
