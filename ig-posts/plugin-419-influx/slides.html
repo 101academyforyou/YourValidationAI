@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.ix{background:#fff;border-radius:14px;border-left:8px solid var(--pur);padding:14px 20px;margin:12px 0;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.ix b{display:block;font-size:30px !important;color:var(--pur)}.ix div{font-size:32px !important;color:var(--ink);margin-top:6px;line-height:1.5}.ix mark{background:#e5dbff}
+.hd7{font-size:32px;font-weight:700;color:var(--sub);border-top:3px solid #eee;padding-top:12px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #419</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Influx</span><br>反向連結<br><span class="hl">附上前後文</span> 🌊</h1>
+  <p style="margin-top:40px;font-size:44px">誰提到這篇<br>提到時說了什麼，一起顯示</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">重視連結必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>反向連結<br><span style="color:var(--pur)">只有一串檔名</span> 🤔</h2>
+  <div class="pain"><div class="card">🔗 知道誰連到這篇，不知道為什麼連</div><div class="card">🖱️ 要一篇篇點開，才看得到內容</div><div class="card">🧩 散在各處的想法，拼不起來</div></div>
+  <div class="tip">💡 Influx <b>反向連結直接顯示前後文</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>筆記底部<br><span style="color:var(--pur)">出現提到這篇的段落</span></h2>
+  <div class="hd7">🌊 提到「習慣疊加」的地方</div><div class="ix"><b>📄 12/10 日記</b><div>今天試了<mark>習慣疊加</mark>，刷牙後做伸展，很容易就做到。</div></div><div class="ix"><b>📄 讀書會筆記</b><div>大家最有感的是<mark>習慣疊加</mark>，把新習慣接在舊習慣後面。</div></div><div class="ix"><b>📄 健身計畫</b><div>用<mark>習慣疊加</mark>：喝完咖啡就做 10 個深蹲。</div></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>不用點開<br><span style="color:var(--pur)">就看懂關係</span></h2>
+  <div class="rows"><div class="card"><span class="e">📝</span><div><b>看到摘錄</b><small>不只是標題</small></div></div><div class="card"><span class="e">🗂️</span><div><b>自動分組</b><small>依階層整理</small></div></div><div class="card"><span class="e">🔢</span><div><b>控制數量</b><small>最多顯示幾則</small></div></div></div><div class="tip">💡 一個概念的<b>所有想法</b>，集中在同一頁</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>顯示方式<br><span style="color:var(--pur)">自己調</span></h2>
+  <div class="grid2"><div class="card"><div class="e">📏</div><b>摘錄長度</b><small>建議 150 字元</small></div><div class="card"><div class="e">🔃</div><b>排序</b><small>依設定排列</small></div><div class="card"><div class="e">🧭</div><b>篩選</b><small>只看想看的</small></div><div class="card"><div class="e">🪶</div><b>裝了就有</b><small>筆記底部自動出現</small></div></div><div class="tip">✨ 適合<b>卡片盒筆記、研究、寫小說</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🧠</div><b>卡片盒</b><small>概念串連</small></div><div class="card"><div class="e">🔬</div><b>研究</b><small>追蹤想法</small></div><div class="card"><div class="e">✍️</div><b>小說</b><small>角色出場</small></div><div class="card"><div class="e">🗓️</div><b>日記派</b><small>主題回顧</small></div></div>
+  <div class="tip">💡 內建反向連結看 <b>#266 Backlinks</b>；<br>搜尋結果變大綱看 <b>#385 Better Search Views</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">看到前後文</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Influx</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>打開有反向連結的筆記</p></div><div class="card"><div class="num">3</div><p>捲到底部看前後文 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 沒看到的話，<b>重開 Obsidian</b>，或確認這篇有被連結；<br>反向連結很多時，先限制顯示數量</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">誰提到你<br>說了什麼都知道 🌊</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Optimize Canvas Connections<br>白板連線自動整理 🪢</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你常用反向連結嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>
