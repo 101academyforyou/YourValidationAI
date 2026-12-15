@@ -18,6 +18,6 @@ Pixel Perfect Image 右鍵圖片就能精準調大小：
 
 👉 先收藏 🔖，等等來裝
 💬 留言告訴我：你的筆記常貼截圖嗎？
-下一個外掛：Customizable Menu 右鍵選單加指令 🖱️ 追蹤 @ai.help.365 每集一個好用外掛 ✨
+下一個外掛：Daily Named Folder 每天一個日記資料夾 🗃️ 追蹤 @ai.help.365 每集一個好用外掛 ✨
 
 #Obsidian #Obsidian外掛 #圖片 #截圖 #排版 #右鍵選單 #小工具 #第二大腦 #筆記術 #數位筆記 #知識管理 #生產力工具 #PKM #Obsidian教學
