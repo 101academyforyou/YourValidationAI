@@ -446,7 +446,8 @@
 | #442 | Reference Map | 文獻引用關係圖 | ✅ 完成 |
 | #443 | Draw in Canvas | 白板上手繪 | ✅ 完成 |
 | #444 | Bulk Rename | 檔名批次改名 | ✅ 完成 |
-| #445 | Leader Hotkeys | 連續按鍵快捷鍵 | 待製作 |
+| #445 | Leader Hotkeys | 連續按鍵快捷鍵 | ✅ 完成 |
+| #446 | Dangling links | 找出還沒建立的連結 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
