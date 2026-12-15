@@ -404,7 +404,8 @@
 | #400 | Cornell Marginalia | 康乃爾筆記側邊註記 | ✅ 完成 |
 | #401 | Continuous Mode | 分頁連成一長頁 | ✅ 完成 |
 | #402 | Claudian | Claude Code 搬進筆記 | ✅ 完成 |
-| #403 | File Explorer++ | 檔案總管釘選、隱藏 | 待製作 |
+| #403 | File Explorer++ | 檔案總管釘選、隱藏 | ✅ 完成 |
+| #404 | Gemini Scribe | 用 Gemini 聊你的筆記 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
