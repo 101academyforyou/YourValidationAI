@@ -418,7 +418,8 @@
 | #414 | MathLive | 看得見的數學公式編輯 | ✅ 完成 |
 | #415 | Hide Sidebars on Window Resize | 視窗變窄自動收側邊欄 | ✅ 完成 |
 | #416 | Toggl Track | Toggl 計時同步 | ✅ 完成 |
-| #417 | Pixel Perfect Image | 圖片原尺寸顯示 | 待製作 |
+| #417 | Pixel Perfect Image | 圖片原尺寸顯示 | ✅ 完成 |
+| #418 | Customizable Menu | 右鍵選單加指令 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
