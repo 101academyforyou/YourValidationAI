@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+.s.mid{justify-content:center;padding-bottom:150px}
+.pain{display:flex;flex-direction:column;gap:26px}
+.pain .card{padding:34px 42px;font-size:40px;color:var(--ink)}
+.code{font-size:38px !important;line-height:1.6;padding:24px 32px;white-space:pre;font-variant-ligatures:none}
+.code .cc{color:#b8afd4;font-family:'Noto Sans TC',sans-serif;font-size:32px}.code .g{color:#8ce99a}.code .y{color:#ffd43b}.code .b{color:#74c0fc}.code .r{color:#ff8787}.code .m{color:#7f7699}
+.arrow{font-size:40px;text-align:center;color:var(--pur);margin:10px 0;font-weight:700}
+.box{background:#fff;border-radius:20px;border:3px solid var(--pur2);box-shadow:0 12px 40px rgba(124,77,255,.15);padding:26px 34px}
+.box .lb{font-size:30px;color:var(--sub);margin-bottom:10px}
+.box .tx{font-size:40px;color:var(--ink);line-height:1.6}
+.rows{display:flex;flex-direction:column;gap:16px}
+.rows .card{display:flex;align-items:center;gap:20px;padding:24px 32px;font-size:38px;color:var(--ink)}
+.rows .card .e{font-size:46px;flex:none}
+.rows .card b{display:block;font-size:38px;color:var(--ink)}
+.rows .card small{display:block;font-size:30px;color:var(--sub);margin-top:4px}
+.rows .card .rt{margin-left:auto;color:var(--pur);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{padding:28px;text-align:center}
+.grid2 .e{font-size:54px}
+.grid2 b{display:block;font-size:38px;margin-top:8px;color:var(--ink)}
+.grid2 small{display:block;font-size:30px;color:var(--sub);margin-top:6px}
+.menu{background:#fff;border-radius:16px;box-shadow:0 10px 36px rgba(0,0,0,.18);border:2px solid #eee;overflow:hidden}
+.menu div{padding:20px 30px;font-size:36px;color:var(--ink);border-bottom:2px solid #f3f0fa}
+.menu div:last-child{border-bottom:0}
+.menu .on{background:#f0eaff;color:var(--pur);font-weight:700}
+.hl2{background:#f0eaff;color:var(--pur);font-weight:700;border-radius:8px;padding:0 8px}
+.uses{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.uses .card{padding:24px;text-align:center}
+.uses .e{font-size:48px}
+.uses b{display:block;font-size:33px;margin-top:8px;color:var(--ink)}
+.uses small{display:block;font-size:27px;color:var(--sub);margin-top:6px}
+.steps{display:flex;flex-direction:column;gap:18px}
+.steps .card{display:flex;align-items:center;gap:26px;padding:22px 34px}
+.num{flex:none;width:60px;height:60px;border-radius:50%;background:var(--pur);color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;justify-content:center}
+.steps p{font-size:34px;color:var(--ink);line-height:1.4}
+.steps small{display:block;font-size:27px;color:var(--sub)}
+.mas{columns:3;column-gap:12px}
+.dc2{break-inside:avoid;background:#fff;border-radius:14px;border:2px solid var(--pur2);overflow:hidden;margin-bottom:12px}
+.dc2 b{display:block;font-size:30px !important;color:var(--ink);padding:10px 12px 0}.dc2 small{display:block;font-size:24px !important;color:var(--sub);padding:4px 12px 12px}</style></head><body>
+
+<section class="s" style="background:linear-gradient(160deg,#f6f2ff 0%,#e7dcff 100%)">
+  <span class="tag">🧩 Obsidian 好用外掛 #406</span>
+  <h1 style="margin-top:70px"><span style="color:var(--pur)">Dynamic Views</span><br>Bases<br><span class="hl">變成卡片牆</span> 🧱</h1>
+  <p style="margin-top:40px;font-size:44px">格狀、瀑布流排版<br>封面、預覽一次看到</p>
+  <div class="card" style="position:absolute;left:84px;bottom:150px;padding:30px 38px"><p style="font-size:34px;color:var(--ink)">👉 往左滑<br><span style="color:var(--sub);font-size:30px">用 Bases 必看</span></p></div>
+  <div class="av" style="position:absolute;right:84px;bottom:140px;width:360px;height:360px"></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>Salima 老師</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">你是不是也這樣？</span>
+  <h2>Bases 的卡片檢視<br><span style="color:var(--pur)">想要更多變化</span> 🤔</h2>
+  <div class="pain"><div class="card">🖼️ 想要瀑布流，像 Pinterest 那樣</div><div class="card">📝 卡片上看不到筆記內容</div><div class="card">🎨 卡片顏色、圖片位置不能調</div></div>
+  <div class="tip">💡 Dynamic Views <b>給 Bases 更漂亮的卡片排版</b>！</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>2 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">它怎麼運作？</span>
+  <h2>Bases 新增檢視<br><span style="color:var(--pur)">選瀑布流或格狀</span></h2>
+  <div class="mas"><div class="dc2"><div class="im2" style="height:180px;background:linear-gradient(135deg,#ffa94d,#e8590c)"></div><b>九份老街</b><small>山城、紅燈籠…</small></div><div class="dc2"><div class="im2" style="height:110px;background:linear-gradient(135deg,#74c0fc,#1c7ed6)"></div><b>淡水夕陽</b><small>傍晚的河岸…</small></div><div class="dc2"><div class="im2" style="height:150px;background:linear-gradient(135deg,#8ce99a,#2f9e44)"></div><b>陽明山</b><small>步道、芒草…</small></div><div class="dc2"><div class="im2" style="height:120px;background:linear-gradient(135deg,#e599f7,#ae3ec9)"></div><b>花蓮海岸</b><small>清水斷崖…</small></div><div class="dc2"><div class="im2" style="height:160px;background:linear-gradient(135deg,#ffe066,#f59f00)"></div><b>台南小吃</b><small>牛肉湯、碗粿…</small></div><div class="dc2"><div class="im2" style="height:100px;background:linear-gradient(135deg,#a5d8ff,#4dabf7)"></div><b>日月潭</b><small>環湖自行車…</small></div></div><div class="tip" style="margin-top:8px">✨ 卡片上<b>直接預覽筆記內容</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>3 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 01 ⭐ 最實用</span>
+  <h2>圖片<br><span style="color:var(--pur)">好幾種擺法</span></h2>
+  <div class="grid2"><div class="card"><div class="e">🖼️</div><b>縮圖</b><small>小圖在旁邊</small></div><div class="card"><div class="e">🎬</div><b>封面</b><small>大圖在上面</small></div><div class="card"><div class="e">📽️</div><b>海報</b><small>直式大圖</small></div><div class="card"><div class="e">🌄</div><b>背景</b><small>圖片鋪滿卡片</small></div></div><div class="tip">💡 一篇有好幾張圖，<b>可以在卡片上翻</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>4 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 02</span>
+  <h2>細節<br><span style="color:var(--pur)">都能調</span></h2>
+  <div class="rows"><div class="card"><span class="e">🎨</span><div><b>卡片、文字顏色</b><small>自己配色</small></div></div><div class="card"><span class="e">🏷️</span><div><b>屬性排法</b><small>名稱在上、並排、隱藏</small></div></div><div class="card"><span class="e">🔀</span><div><b>隨機打開、打亂順序</b><small>找靈感用</small></div></div></div><div class="tip">✨ 網頁剪藏、影片縮圖<b>也能顯示</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>5 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">功能 03 · 適合拿來</span>
+  <h2>這些人<br><span style="color:var(--pur)">都派得上用場</span></h2>
+  <div class="uses"><div class="card"><div class="e">🧳</div><b>旅行</b><small>照片牆</small></div><div class="card"><div class="e">📚</div><b>書影音</b><small>媒體庫</small></div><div class="card"><div class="e">🎨</div><b>設計</b><small>靈感板</small></div><div class="card"><div class="e">📰</div><b>剪藏</b><small>網頁收藏</small></div></div>
+  <div class="tip">💡 Bases 基本用法看 <b>#55 Bases</b>；<br>自動設封面看 <b>#393 Featured Image</b></div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>6 / 8</span></div>
+</section>
+
+<section class="s mid">
+  <span class="step">安裝 + 開始用</span>
+  <h2>3 步驟<br><span style="color:var(--pur)">做卡片牆</span></h2>
+  <div class="steps"><div class="card"><div class="num">1</div><p>社群外掛搜尋 <b>Dynamic Views</b><small>安裝 → 啟用</small></p></div><div class="card"><div class="num">2</div><p>打開 Bases，新增檢視</p></div><div class="card"><div class="num">3</div><p>選瀑布流或格狀版面 🎉</p></div></div>
+  <div class="tip" style="margin-top:22px;font-size:30px">⚠️ 要先會用<b>核心外掛 Bases</b>；<br>圖片要放在屬性或筆記裡才抓得到</div>
+  <div class="foot"><span class="h">@ai.help.365</span><span>7 / 8</span></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c4dff 0%,#5b2fd6 100%);color:#fff;align-items:center;text-align:center">
+  <div class="av" style="margin-top:40px;width:340px;height:340px"></div>
+  <h2 style="color:#fff;margin-top:50px">資料庫<br>變成漂亮卡片牆 🧱</h2>
+  <p style="color:#e6dcff;font-size:38px">下一個外掛：<b style="color:#fff">Imagine<br>圖片管理一站搞定 🖼️</b></p>
+  <div style="display:flex;gap:24px;margin-top:50px">
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">🔖 收藏<br>等等來裝</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">💬 留言<br>你有在用 Bases 嗎</div>
+    <div class="card" style="padding:28px 34px;color:var(--ink);font-size:34px;font-weight:700">➕ 追蹤<br>每集一個外掛</div>
+  </div>
+  <div class="foot" style="color:#e6dcff;justify-content:center"><span style="color:#fff;font-weight:700">@ai.help.365 ｜ Salima 老師</span></div>
+</section>
+
+</body></html>

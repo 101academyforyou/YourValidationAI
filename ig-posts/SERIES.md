@@ -407,7 +407,8 @@
 | #403 | File Explorer++ | 檔案總管釘選、隱藏 | ✅ 完成 |
 | #404 | Gemini Scribe | 用 Gemini 聊你的筆記 | ✅ 完成 |
 | #405 | Hearth | 自訂首頁控制台 | ✅ 完成 |
-| #406 | Dynamic Views | Bases 變成卡片牆 | 待製作 |
+| #406 | Dynamic Views | Bases 變成卡片牆 | ✅ 完成 |
+| #407 | Imagine | 圖片管理一站搞定 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
