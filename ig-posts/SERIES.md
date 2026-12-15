@@ -412,7 +412,8 @@
 | #408 | Smart Context | 筆記一鍵複製給 AI | ✅ 完成 |
 | #409 | Show Current File Path | 狀態列顯示檔案路徑 | ✅ 完成 |
 | #410 | Link Exploder | 筆記連結攤成白板 | ✅ 完成 |
-| #411 | Jump to link | 鍵盤跳到任何連結 | 待製作 |
+| #411 | Jump to link | 鍵盤跳到任何連結 | ✅ 完成 |
+| #412 | Widgets | 筆記裡放時鐘倒數 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
