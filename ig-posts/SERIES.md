@@ -398,7 +398,8 @@
 | #394 | Task Collector | 快捷鍵切換任務狀態 | ✅ 完成 |
 | #395 | Soundscapes | 專注背景音樂 | ✅ 完成 |
 | #396 | Theme Picker | 主題快速預覽切換 | ✅ 完成 |
-| #397 | Second Window | 圖片、筆記開新視窗 | 待製作 |
+| #397 | Second Window | 圖片、筆記開新視窗 | ✅ 完成 |
+| #398 | Rewarder | 完成任務抽獎勵 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
