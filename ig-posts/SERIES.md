@@ -391,7 +391,8 @@
 | #387 | Open vault in VS Code | 一鍵用 VS Code 開金庫 | ✅ 完成 |
 | #388 | Persistent Graph | 關聯圖位置記起來 | ✅ 完成 |
 | #389 | Markwhen | 文字寫時間軸、甘特圖 | ✅ 完成 |
-| #390 | Creases | 摺疊狀態存進筆記 | 待製作 |
+| #390 | Creases | 摺疊狀態存進筆記 | ✅ 完成 |
+| #391 | Fullscreen Mode | 單篇筆記全螢幕 | 待製作 |
 
 共用素材：`shared/style.css`、`shared/avatar.png`
 
